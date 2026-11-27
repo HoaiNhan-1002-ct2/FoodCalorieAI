@@ -1,0 +1,148 @@
+
+# ==========================================
+# FoodCalorieAI - Git Ignore
+# ==========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js and frontend
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Training datasets
+/dataset/
+/dataset_sources/
+
+# AI training generated files
+/runs/
+*.onnx
+*.tflite
+*.engine
+*.bin
+*.ckpt
+
+# Ignore model weights by default
+*.pt
+*.pth
+
+# Official FoodCalorieAI models - Git LFS
+!/models/foodcalorie_yolo26n_50classes_best.pt
+!/models/efficientnet_b0_weight_v2_best.pth
+!/models/resnet18_weight_best.pth
+
+# Backups and temporary files
+/backups/
+*.bak
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# User uploaded images
+uploads/
+uploaded_images/
+static/uploads/
+media/uploads/
+
+# Local test credentials and JWT tokens
+tests/.local/
+
+# Database backups and local databases
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local test images
+/test_images/
+/food.jpg
+/test_food.png
+
+# ==========================================
+# End of Git Ignore
+# ==========================================
+
+# ==========================================
+# STEP GIT.5.6.4 - Research Data Protection
+# ==========================================
+
+# Raw nutrition reference datasets
+/data/usda_sr_legacy/
+/data/VTN_FCT_2007.pdf
+
+# Nutrition data backups
+/data/*_before_*.csv
+/data/*_backup.csv
+
+# Local test images
+/data/test_food.png
+/evaluation/
+
+# Dataset image previews and quarantine
+/dataset_reports/duplicate_group_previews/
+/dataset_reports/label_mismatch_previews/
+/dataset_reports/near_duplicate_previews/
+/dataset_reports/quarantine_v3/
+/dataset_reports/roboflow_previews/
+/reports/yolo_visualization/
+
+# Training dataset sample images
+/training_results/**/train_batch*.jpg
+/training_results/**/val_batch*.jpg
+
+# Local authentication and database backups
+history_test_auth.json
+*_test_auth.json
+*.sql.bak

@@ -1,0 +1,34 @@
+﻿ingredient_id,ingredient_name,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,source,source_food,fdc_id
+beef_broth,beef broth,7.0,1.14,0.04,0.22,USDA FoodData Central,"Soup, beef broth or bouillon canned, ready-to-serve",171538
+beef_cooked,beef cooked,196,30.46,0,8.25,USDA FoodData Central,"Beef, steak, tenderloin",2705841
+candied_fruit,candied fruit,322,0.34,82.7,0.07,USDA FoodData Central,Candied fruit,167781
+chili_sauce,chili sauce,92.0,2.5,19.8,0.3,USDA FoodData Central,"Sauce, tomato chili sauce, bottled, with salt",171595
+coconut_water,coconut water,18,0.22,4.24,0,USDA FoodData Central,"Coconut water, unsweetened",2707572
+crab_meat_cooked,crab meat cooked,83.0,17.9,0.0,0.74,USDA FoodData Central,"Crustaceans, crab, blue, cooked, moist heat",174205
+egg,egg,143,12.4,0.96,9.96,USDA FoodData Central,"Egg, whole, raw",2707152
+fried_shallots,fried shallots,372.0,4.55,30.55,27.45,FoodCalorieAI - illustrative recipe estimate,100g raw shallots (USDA FDC 170499) + 15g retained olive oil (USDA FDC 171413); 55g finished product; assumed quantities,
+fried_tofu,fried tofu,270.0,18.8,8.86,20.2,USDA FoodData Central,"Tofu, fried",172451
+garlic,garlic,149.0,6.36,33.1,0.5,USDA FoodData Central,"Garlic, raw",169230
+ginger,ginger,80.0,1.82,17.8,0.75,USDA FoodData Central,"Ginger root, raw",169231
+leafy_vegetables,leafy vegetables,15.0,1.36,2.87,0.15,USDA FoodData Central - representative ingredient,"Lettuce, green leaf, raw",169249
+lemongrass,lemongrass,99.0,1.82,25.3,0.49,USDA FoodData Central,"Lemon grass (citronella), raw",168573
+mixed_nuts,mixed nuts,594,17.3,25.35,51.45,USDA FoodData Central SR Legacy,"Nuts, mixed nuts, dry roasted, with peanuts, with salt added",168599
+mixed_vegetables,mixed vegetables,60,2.86,13.09,0.15,USDA FoodData Central SR Legacy,"Vegetables, mixed, frozen, cooked, boiled, drained, with salt",170142
+mung_beans_dry,mung beans dry,347.0,23.9,62.6,1.15,USDA FoodData Central,"Mung beans, mature seeds, raw",174256
+oil,oil,884.0,0.0,0.0,100.0,USDA FoodData Central,"Oil, olive, salad or cooking",171413
+pasta_cooked,pasta cooked,158,5.8,30.86,0.93,USDA FoodData Central SR Legacy,"Pasta, cooked, unenriched, without added salt",168928
+pork_cooked,pork cooked,235,26.07,0,13.66,USDA FoodData Central SR Legacy,"Pork, fresh, composite of trimmed retail cuts (loin and shoulder blade), separable lean and fat, cooked",167906
+pork_raw,pork raw,211,18.22,0,14.79,USDA FoodData Central SR Legacy,"Pork, fresh, composite of trimmed leg, loin, shoulder, and spareribs, (includes cuts to be cured), separable lean and fat, raw",167810
+pork_sausage,pork sausage,325,18.53,1.42,27.25,USDA FoodData Central SR Legacy,"Pork sausage, link/patty, cooked, pan-fried",174578
+rice_flour_dry,rice flour dry,366.0,5.95,80.1,1.42,USDA FoodData Central,"Rice flour, white, unenriched",169714
+rice_noodles_cooked,rice noodles cooked,108,1.79,24.01,0.2,USDA FoodData Central SR Legacy,"Rice noodles, cooked",168914
+rice_paper_dry,rice paper dry,333,4.0,78.9,0.2,Vietnam Food Composition Table 2007,Banh da nem - Rice paper for rollers; representative for rice_paper_dry; PDF page 23; food code 1010,
+scallion,scallion,32.0,1.83,7.34,0.19,USDA FoodData Central,"Onions, spring or scallions (includes tops and bulb), raw",170005
+shrimp_cooked,shrimp cooked,99,23.98,0.2,0.28,USDA FoodData Central SR Legacy,"Crustaceans, shrimp, cooked",175180
+shrimp_paste,shrimp paste,73,14.8,0.0,1.5,Vietnam Food Composition Table 2007,Mam tom dac - Shrimp sauce concentrate; food code 13011; PDF page 536,
+snail_meat_cooked,snail meat cooked,84,11.9,7.6,0.7,Vietnam Food Composition Table 2007 - proxy estimate,"Oc nhoi - Snail large, edible; food code 8043; PDF page 431; proxy for snail_meat_cooked; cooked state not confirmed",
+sticky_rice_dry,sticky rice dry,370.0,6.81,81.7,0.55,USDA FoodData Central,"Rice, white, glutinous, unenriched, uncooked",168883
+sugar,sugar,387,0,99.98,0,USDA FoodData Central SR Legacy,"Sugars, granulated",169655
+tapioca_starch_dry,tapioca starch dry,358,0.19,88.69,0.02,USDA FoodData Central SR Legacy - proxy estimate,"Tapioca, pearl, dry; FDC 169717; proxy for tapioca_starch_dry; not a direct measurement of pure tapioca starch",169717
+water_spinach_cooked,water spinach cooked,25,3.2,2.1,0.4,Vietnam Food Composition Table 2007 - proxy estimate,Rau muong - Water spinach; food code 4083; PDF page 185; proxy for water_spinach_cooked; cooked state not confirmed,
+wheat_flour,wheat flour,364,10.33,76.31,0.98,USDA FoodData Central SR Legacy,"Wheat flour, white, all-purpose, unenriched",169761

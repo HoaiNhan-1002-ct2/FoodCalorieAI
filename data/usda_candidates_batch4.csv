@@ -1,0 +1,31 @@
+﻿ingredient_id,search_query,rank,fdc_id,description,data_type,calories,protein,carbs,fat
+mung_beans_dry,Mung beans mature seeds raw,1,174256,"Mung beans, mature seeds, raw",SR Legacy,347,23.9,62.6,1.15
+mung_beans_dry,Mung beans mature seeds raw,2,169957,"Mung beans, mature seeds, sprouted, raw",SR Legacy,30.0,3.04,5.94,0.18
+mung_beans_dry,Mung beans mature seeds raw,3,175255,"Mung beans, mature seeds, cooked, boiled, with salt",SR Legacy,105,7.02,19.2,0.38
+mung_beans_dry,Mung beans mature seeds raw,4,173727,"Beans, adzuki, mature seeds, raw",SR Legacy,329,19.9,62.9,0.53
+mung_beans_dry,Mung beans mature seeds raw,5,173734,"Beans, black, mature seeds, raw",SR Legacy,341,21.6,62.4,1.42
+mung_beans_dry,Mung beans mature seeds raw,6,173738,"Beans, french, mature seeds, raw",SR Legacy,343,18.8,64.1,2.02
+mung_beans_dry,Mung beans mature seeds raw,7,173745,"Beans, navy, mature seeds, raw",SR Legacy,337,22.3,60.8,1.5
+mung_beans_dry,Mung beans mature seeds raw,8,173748,"Beans, pink, mature seeds, raw",SR Legacy,343,21.0,64.2,1.13
+mung_beans_dry,Mung beans mature seeds raw,9,175202,"Beans, white, mature seeds, raw",SR Legacy,333,23.4,60.3,0.85
+mung_beans_dry,Mung beans mature seeds raw,10,173751,"Beans, yellow, mature seeds, raw",SR Legacy,345,22.0,60.7,2.6
+sticky_rice_dry,Rice glutinous raw,1,1104867,"Flour, rice, glutinous",Foundation,358,6.69,80.1,1.16
+sticky_rice_dry,Rice glutinous raw,2,2708422,"Rice, white, cooked, glutinous",Survey (FNDDS),96,2.01,20.97,0.19
+sticky_rice_dry,Rice glutinous raw,3,2708345,Cake made with glutinous rice,Survey (FNDDS),279,2.49,53.57,6.51
+sticky_rice_dry,Rice glutinous raw,4,169711,"Rice, white, glutinous, unenriched, cooked",SR Legacy,97.0,2.02,21.1,0.19
+sticky_rice_dry,Rice glutinous raw,5,168883,"Rice, white, glutinous, unenriched, uncooked",SR Legacy,370,6.81,81.7,0.55
+sticky_rice_dry,Rice glutinous raw,6,2708348,Cake made with glutinous rice and dried beans,Survey (FNDDS),185,7.76,36.09,0.6
+sticky_rice_dry,Rice glutinous raw,7,169726,"Wild rice, raw",SR Legacy,357,14.7,74.9,1.08
+sticky_rice_dry,Rice glutinous raw,8,2710825,"Rice, black, unenriched, raw",Foundation,,7.57,77.2,3.44
+sticky_rice_dry,Rice glutinous raw,9,2710821,"Wild rice, dry, raw",Foundation,,12.8,75.7,1.7
+sticky_rice_dry,Rice glutinous raw,10,2710838,"Rice, red, unenriched, dry, raw",Foundation,,8.56,76.2,3.44
+rice_flour_dry,Rice flour,1,1104812,"Flour, rice, brown",Foundation,365,7.19,75.5,3.85
+rice_flour_dry,Rice flour,2,1104867,"Flour, rice, glutinous",Foundation,358,6.69,80.1,1.16
+rice_flour_dry,Rice flour,3,168898,"Rice flour, brown",SR Legacy,363,7.23,76.5,2.78
+rice_flour_dry,Rice flour,4,790214,"Flour, rice, white, unenriched",Foundation,359,6.94,79.8,1.3
+rice_flour_dry,Rice flour,5,169714,"Rice flour, white, unenriched",SR Legacy,366,5.95,80.1,1.42
+rice_flour_dry,Rice flour,6,2708050,"Pastry, Chinese, made with rice flour",Survey (FNDDS),242,2.78,45.05,6
+rice_flour_dry,Rice flour,7,2779263,"White rice, flour, pre-gelatinized",Foundation,,8.75,83.8,1.01
+rice_flour_dry,Rice flour,8,173265,"Pasta, gluten-free, corn and rice flour, cooked",SR Legacy,179,3.2,38.0,1.0
+rice_flour_dry,Rice flour,9,171863,"Rolls, gluten-free, white, made with brown rice flour, tapioca starch, and sorghum flour",SR Legacy,257,5.65,40.2,8.2
+rice_flour_dry,Rice flour,10,174099,"Bread, gluten-free, white, made with potato extract, rice starch, and rice flour",SR Legacy,320,3.13,52.8,10.7

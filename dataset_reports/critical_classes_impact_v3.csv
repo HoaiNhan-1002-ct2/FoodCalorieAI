@@ -1,0 +1,22 @@
+﻿split,class_id,class_name,images_before,images_after,boxes_before,boxes_after,images_removed
+train,4,fried rice,466,466,476,476,0
+train,20,beef stew,145,144,152,151,1
+train,27,steamed bun,300,300,1042,1042,0
+train,28,steamed pork belly with taro,124,120,201,197,4
+train,29,steamed chicken with lime leaves,151,151,156,156,0
+train,31,vietnamese baguette sandwich,372,370,476,474,2
+train,49,xoi_xeo,160,159,195,194,1
+val,4,fried rice,94,39,95,40,55
+val,20,beef stew,17,16,21,20,1
+val,27,steamed bun,65,10,215,16,55
+val,28,steamed pork belly with taro,12,7,13,8,5
+val,29,steamed chicken with lime leaves,17,13,18,14,4
+val,31,vietnamese baguette sandwich,66,5,91,6,61
+val,49,xoi_xeo,42,30,50,36,12
+test,4,fried rice,70,32,70,32,38
+test,20,beef stew,12,9,14,11,3
+test,27,steamed bun,34,5,114,17,29
+test,28,steamed pork belly with taro,14,10,17,13,4
+test,29,steamed chicken with lime leaves,20,18,20,18,2
+test,31,vietnamese baguette sandwich,46,11,51,11,35
+test,49,xoi_xeo,22,19,27,24,3

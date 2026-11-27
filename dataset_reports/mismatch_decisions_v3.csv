@@ -1,0 +1,5 @@
+﻿group_id,decision_status,preferred_split,proposed_quarantine_split,reason
+111,REVIEW,train,test,Train has an additional salad annotation; review its bounding box
+193,PROPOSED,test,train,Test class 30 matches stuffed squid; train class 31 is incorrect
+298,REVIEW,,,Chicken rice versus fried rice; confirm class definition
+384,PROPOSED,val,train,Validation class 4 matches fried rice; train class 24 is incorrect

@@ -1,0 +1,31 @@
+﻿ingredient_id,search_query,rank,fdc_id,description,data_type,calories,protein,carbs,fat
+crab_meat_cooked,crab meat cooked,1,2706568,Imitation crab meat,Survey (FNDDS),95,7.62,15,0.46
+crab_meat_cooked,crab meat cooked,2,2708943,Macaroni or pasta salad with crab meat,Survey (FNDDS),201,6.48,20.94,9.9
+crab_meat_cooked,crab meat cooked,3,2708707,"Puffs, fried, crab meat and cream cheese filled",Survey (FNDDS),314,9.4,35.09,15.12
+crab_meat_cooked,crab meat cooked,4,174205,"Crustaceans, crab, blue, cooked, moist heat",SR Legacy,83.0,17.9,0.0,0.74
+crab_meat_cooked,crab meat cooked,5,172007,"Crustaceans, crab, dungeness, cooked, moist heat",SR Legacy,110,22.3,0.95,1.24
+crab_meat_cooked,crab meat cooked,6,172008,"Crustaceans, crab, queen, cooked, moist heat",SR Legacy,115,23.7,0.0,1.51
+crab_meat_cooked,crab meat cooked,7,174202,"Crustaceans, crab, alaska king, cooked, moist heat",SR Legacy,97.0,19.4,0.0,1.54
+crab_meat_cooked,crab meat cooked,8,2706344,Crab,Survey (FNDDS),83,17.88,0,0.74
+crab_meat_cooked,crab meat cooked,9,173639,"Chicken, roasting, dark meat, meat only, cooked, roasted",SR Legacy,178,23.2,0.0,8.75
+crab_meat_cooked,crab meat cooked,10,173637,"Chicken, roasting, light meat, meat only, cooked, roasted",SR Legacy,153,27.1,0.0,4.07
+egg,egg whole,1,748967,"Eggs, Grade A, Large, egg whole",Foundation,148,12.4,0.96,9.96
+egg,egg whole,2,172188,"Egg, whole, dried",SR Legacy,592,48.0,1.13,43.9
+egg,egg whole,3,329490,"Egg, whole, dried",Foundation,575,48.1,1.87,39.8
+egg,egg whole,4,2707167,"Egg, whole, pickled",Survey (FNDDS),154,12.49,1.11,10.54
+egg,egg whole,5,2707152,"Egg, whole, raw",Survey (FNDDS),143,12.4,0.96,9.96
+egg,egg whole,6,2707154,"Egg, whole, boiled or poached",Survey (FNDDS),143,12.4,0.96,9.96
+egg,egg whole,7,173423,"Egg, whole, cooked, fried",SR Legacy,196,13.6,0.83,14.8
+egg,egg whole,8,172185,"Egg, whole, cooked, omelet",SR Legacy,154,10.6,0.64,11.7
+egg,egg whole,9,172186,"Egg, whole, cooked, poached",SR Legacy,143,12.5,0.71,9.47
+egg,egg whole,10,172187,"Egg, whole, cooked, scrambled",SR Legacy,149,9.99,1.61,11.0
+fried_shallots,shallots fried,1,170499,"Shallots, raw",SR Legacy,72.0,2.5,16.8,0.1
+fried_shallots,shallots fried,2,170082,"Shallots, freeze-dried",SR Legacy,348,12.3,80.7,0.5
+fried_shallots,shallots fried,3,2727586,"Shallots, bulb, peeled, root removed, raw",Foundation,,1.38,,
+fried_shallots,shallots fried,4,2706334,"Calamari, fried",Survey (FNDDS),234,13.76,14.06,13.22
+fried_shallots,shallots fried,5,2706341,"Clams, fried",Survey (FNDDS),230,13.07,14.43,12.9
+fried_shallots,shallots fried,6,2706347,"Crayfish, fried",Survey (FNDDS),223,14.06,11.72,12.89
+fried_shallots,shallots fried,7,2706148,"Dove, fried",Survey (FNDDS),223,23.06,1.46,13.84
+fried_shallots,shallots fried,8,2709656,Fried broccoli,Survey (FNDDS),223,4.28,22.41,12.88
+fried_shallots,shallots fried,9,2710042,Fried cauliflower,Survey (FNDDS),218,4.02,21.9,12.86
+fried_shallots,shallots fried,10,2710048,Fried eggplant,Survey (FNDDS),218,3.66,22.33,12.82

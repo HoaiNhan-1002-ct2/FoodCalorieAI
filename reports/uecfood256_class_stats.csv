@@ -1,0 +1,257 @@
+﻿class_id,class_name,images,annotations
+1,rice,620,626
+2,eels on rice,130,130
+3,pilaf,115,115
+4,chicken-'n'-egg on rice,121,121
+5,pork cutlet on rice,150,151
+6,beef curry,246,253
+7,sushi,153,161
+8,chicken rice,100,100
+9,fried rice,169,169
+10,tempura bowl,136,136
+11,bibimbap,112,112
+12,toast,218,224
+13,croissant,120,121
+14,roll bread,107,120
+15,raisin bread,101,101
+16,chip butty,148,170
+17,hamburger,233,242
+18,pizza,134,134
+19,sandwiches,163,164
+20,udon noodle,152,154
+21,tempura udon,106,106
+22,soba noodle,163,163
+23,ramen noodle,353,353
+24,beef noodle,139,139
+25,tensin noodle,112,112
+26,fried noodle,131,131
+27,spaghetti,151,151
+28,Japanese-style pancake,137,137
+29,takoyaki,134,134
+30,gratin,115,115
+31,sauteed vegetables,120,120
+32,croquette,126,127
+33,grilled eggplant,102,102
+34,sauteed spinach,102,102
+35,vegetable tempura,115,116
+36,miso soup,728,731
+37,potage,113,113
+38,sausage,118,118
+39,oden,112,112
+40,omelet,107,107
+41,ganmodoki,113,113
+42,jiaozi,167,173
+43,stew,106,106
+44,teriyaki grilled fish,105,105
+45,fried fish,121,121
+46,grilled salmon,116,116
+47,salmon meuniere,104,104
+48,sashimi,124,125
+49,grilled pacific saury,181,183
+50,sukiyaki,122,122
+51,sweet and sour pork,105,105
+52,lightly roasted fish,102,102
+53,steamed egg hotchpotch,108,108
+54,tempura,118,118
+55,fried chicken,154,154
+56,sirloin cutlet,140,140
+57,nanbanzuke,102,102
+58,boiled fish,109,109
+59,seasoned beef with potatoes,116,116
+60,hambarg steak,135,136
+61,steak,108,108
+62,dried fish,110,110
+63,ginger pork saute,117,117
+64,spicy chili-flavored tofu,120,120
+65,yakitori,111,112
+66,cabbage roll,107,107
+67,omelet,131,131
+68,egg sunny-side up,224,241
+69,natto,147,147
+70,cold tofu,158,159
+71,egg roll,109,110
+72,chilled noodle,117,117
+73,stir-fried beef and peppers,107,107
+74,simmered pork,109,109
+75,boiled chicken and vegetables,105,105
+76,sashimi bowl,147,147
+77,sushi bowl,111,111
+78,fish-shaped pancake with bean jam,122,123
+79,shrimp with chill source,118,118
+80,roast chicken,110,110
+81,steamed meat dumpling,115,123
+82,omelet with fried rice,126,126
+83,cutlet curry,142,142
+84,spaghetti meat sauce,125,125
+85,fried shrimp,115,115
+86,potato salad,128,131
+87,green salad,342,350
+88,macaroni salad,109,109
+89,Japanese tofu and vegetable chowder,115,116
+90,pork miso soup,117,119
+91,chinese soup,165,168
+92,beef bowl,167,170
+93,kinpira-style sauteed burdock,111,111
+94,rice ball,108,189
+95,pizza toast,105,107
+96,dipping noodles,126,134
+97,hot dog,102,114
+98,french fries,153,156
+99,mixed rice,138,142
+100,goya chanpuru,104,104
+101,green curry,100,100
+102,okinawa soba,108,108
+103,mango pudding,103,103
+104,almond jelly,104,104
+105,jjigae,107,107
+106,dak galbi,105,105
+107,dry curry,101,101
+108,kamameshi,101,101
+109,rice vermicelli,101,101
+110,paella,105,105
+111,tanmen,111,111
+112,kushikatu,102,102
+113,yellow curry,104,104
+114,pancake,105,105
+115,champon,106,106
+116,crape,101,101
+117,tiramisu,102,102
+118,waffle,102,102
+119,rare cheese cake,112,112
+120,shortcake,103,103
+121,chop suey,100,100
+122,twice cooked pork,113,113
+123,mushroom risotto,114,114
+124,samul,108,108
+125,zoni,117,117
+126,french toast,102,102
+127,fine white noodles,118,118
+128,minestrone,104,104
+129,pot au feu,114,114
+130,chicken nugget,103,103
+131,namero,111,111
+132,french bread,105,105
+133,rice gruel,116,116
+134,broiled eel bowl,115,115
+135,clear soup,115,115
+136,yudofu,118,118
+137,mozuku,101,101
+138,inarizushi,111,111
+139,pork loin cutlet,115,115
+140,pork fillet cutlet,115,115
+141,chicken cutlet,113,113
+142,ham cutlet,114,114
+143,minced meat cutlet,107,107
+144,thinly sliced raw horsemeat,110,110
+145,bagel,105,105
+146,scone,103,103
+147,tortilla,102,102
+148,tacos,106,106
+149,nachos,104,104
+150,meat loaf,113,113
+151,scrambled egg,101,101
+152,rice gratin,109,109
+153,lasagna,111,111
+154,Caesar salad,104,104
+155,oatmeal,117,117
+156,fried pork dumplings served in soup,116,116
+157,oshiruko,108,108
+158,muffin,112,112
+159,popcorn,116,116
+160,cream puff,108,108
+161,doughnut,112,112
+162,apple pie,101,101
+163,parfait,100,100
+164,fried pork in scoop,113,113
+165,lamb kebabs,115,115
+166,"dish consisting of stir-fried potato, eggplant and green pepper",119,119
+167,roast duck,116,116
+168,hot pot,107,107
+169,pork belly,107,107
+170,xiao long bao,114,114
+171,moon cake,104,104
+172,custard tart,101,101
+173,beef noodle soup,118,118
+174,pork cutlet,103,103
+175,minced pork rice,111,111
+176,fish ball soup,119,119
+177,oyster omelette,102,102
+178,glutinous oil rice,114,114
+179,trunip pudding,105,105
+180,stinky tofu,103,103
+181,lemon fig jelly,109,109
+182,khao soi,118,118
+183,Sour prawn soup,108,108
+184,Thai papaya salad,119,119
+185,"boned, sliced Hainan-style chicken with marinated rice",112,112
+186,"hot and sour, fish and vegetable ragout",111,111
+187,stir-fried mixed vegetables,112,112
+188,beef in oyster sauce,107,107
+189,pork satay,113,113
+190,spicy chicken salad,103,103
+191,noodles with fish curry,100,100
+192,Pork Sticky Noodles,120,120
+193,Pork with lemon,100,100
+194,stewed pork leg,106,106
+195,charcoal-boiled pork neck,115,115
+196,fried mussel pancakes,103,103
+197,Deep Fried Chicken Wing,113,113
+198,Barbecued red pork in sauce with rice,112,112
+199,Rice with roast duck,107,107
+200,Rice crispy pork,117,117
+201,Wonton soup,118,118
+202,Chicken Rice Curry With Coconut,104,104
+203,Crispy Noodles,100,100
+204,Egg Noodle In Chicken Yellow Curry,110,110
+205,coconut milk soup,111,111
+206,pho,117,117
+207,Hue beef rice vermicelli soup,114,114
+208,Vermicelli noodles with snails,101,101
+209,Fried spring rolls,104,104
+210,Steamed rice roll,105,105
+211,Shrimp patties,104,104
+212,ball shaped bun with pork,114,114
+213,Coconut milk-flavored crepes with shrimp and beef,111,111
+214,Small steamed savory rice pancake,106,106
+215,Glutinous Rice Balls,106,106
+216,loco moco,112,112
+217,haupia,103,103
+218,malasada,114,114
+219,laulau,106,106
+220,spam musubi,111,111
+221,oxtail soup,119,119
+222,adobo,114,114
+223,lumpia,110,110
+224,brownie,108,108
+225,churro,115,115
+226,jambalaya,109,109
+227,nasi goreng,110,110
+228,ayam goreng,103,103
+229,ayam bakar,114,114
+230,bubur ayam,108,108
+231,gulai,102,102
+232,laksa,103,103
+233,mie ayam,107,107
+234,mie goreng,104,104
+235,nasi campur,117,117
+236,nasi padang,109,109
+237,nasi uduk,106,106
+238,babi guling,108,108
+239,kaya toast,114,114
+240,bak kut teh,107,107
+241,curry puff,113,113
+242,chow mein,116,116
+243,zha jiang mian,110,110
+244,kung pao chicken,111,111
+245,crullers,111,111
+246,eggplant with garlic sauce,113,113
+247,three cup chicken,117,117
+248,bean curd family style,105,105
+249,salt & pepper fried shrimp with shell,119,119
+250,baked salmon,109,109
+251,braised pork meat ball with napa cabbage,118,118
+252,winter melon soup,118,118
+253,steamed spareribs,116,116
+254,chinese pumpkin pie,102,102
+255,eight treasure rice,115,115
+256,hot & sour soup,117,117

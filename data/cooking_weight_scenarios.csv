@@ -1,0 +1,6 @@
+﻿food_name,ingredient_input_grams,scenario_retention,estimated_final_grams,scenario_description,evidence_status,approval_status
+banh_trang_nuong,135.0,0.9,121.5,Grilling moisture-loss scenario,hypothetical_not_measured,pending_review
+banh_trung_thu,165.0,0.9,148.5,Baking moisture-loss scenario,hypothetical_not_measured,pending_review
+nui_xao,340.0,0.95,323.0,Small cooking-weight-change scenario,hypothetical_not_measured,pending_review
+rau_muong_xao,200.0,0.95,190.0,Stir-frying moisture-loss scenario,hypothetical_not_measured,pending_review
+thit_kho_tau,415.0,0.9,373.5,Braising weight-change scenario,hypothetical_not_measured,pending_review

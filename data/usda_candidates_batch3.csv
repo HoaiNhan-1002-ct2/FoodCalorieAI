@@ -1,0 +1,51 @@
+﻿ingredient_id,search_query,rank,fdc_id,description,data_type,calories,protein,carbs,fat
+fried_tofu,Tofu fried,1,172451,"Tofu, fried",SR Legacy,270,18.8,8.86,20.2
+fried_tofu,Tofu fried,2,174304,"Tofu, fried, prepared with calcium sulfate",SR Legacy,270,18.8,8.86,20.2
+fried_tofu,Tofu fried,3,167722,Tofu yogurt,SR Legacy,94.0,3.5,16.0,1.8
+fried_tofu,Tofu fried,4,167695,"Mayonnaise, made with tofu",SR Legacy,322,5.95,3.06,31.8
+fried_tofu,Tofu fried,5,2707455,"Soup, miso or tofu",Survey (FNDDS),24,2.21,2.3,0.85
+fried_tofu,Tofu fried,6,2706844,"Fish, tofu, and vegetables, tempura",Survey (FNDDS),177,4.01,4.53,16
+fried_tofu,Tofu fried,7,172450,"Tofu, dried-frozen (koyadofu)",SR Legacy,477,52.5,10.0,30.3
+fried_tofu,Tofu fried,8,174291,"Tofu, hard, prepared with nigari",SR Legacy,145,12.7,4.39,9.99
+fried_tofu,Tofu fried,9,174280,"Tofu, salted and fermented (fuyu)",SR Legacy,116,8.92,4.38,8.0
+fried_tofu,Tofu fried,10,173788,HOUSE FOODS Premium Firm Tofu,SR Legacy,85.0,10.9,0.97,4.19
+garlic,Garlic raw,1,2709786,"Garlic, raw",Survey (FNDDS),143,6.62,28.2,0.38
+garlic,Garlic raw,2,1104647,"Garlic, raw",Foundation,143,6.62,28.2,0.38
+garlic,Garlic raw,3,169230,"Garlic, raw",SR Legacy,149,6.36,33.1,0.5
+garlic,Garlic raw,4,167782,"Abiyuch, raw",SR Legacy,69.0,1.5,17.6,0.1
+garlic,Garlic raw,5,2709164,"Clementine, raw",Survey (FNDDS),53,0.81,13.34,0.31
+garlic,Garlic raw,6,2709215,"Apple, raw",Survey (FNDDS),61,0.17,14.8,0.15
+garlic,Garlic raw,7,2709221,"Apricot, raw",Survey (FNDDS),48,1.4,11.12,0.39
+garlic,Garlic raw,8,171697,"Apricots, raw",SR Legacy,48.0,1.4,11.1,0.39
+garlic,Garlic raw,9,169203,"Arrowhead, raw",SR Legacy,99.0,5.33,20.2,0.29
+garlic,Garlic raw,10,168490,"Arrowroot, raw",SR Legacy,65.0,4.24,13.4,0.2
+ginger,Ginger root raw,1,169231,"Ginger root, raw",SR Legacy,80.0,1.82,17.8,0.75
+ginger,Ginger root raw,2,2710082,"Ginger root, pickled",Survey (FNDDS),20,0.33,4.83,0.1
+ginger,Ginger root raw,3,169974,"Burdock root, raw",SR Legacy,72.0,1.53,17.3,0.15
+ginger,Ginger root raw,4,169993,"Chicory roots, raw",SR Legacy,72.0,1.4,17.5,0.2
+ginger,Ginger root raw,5,169250,"Lotus root, raw",SR Legacy,74.0,2.6,17.2,0.1
+ginger,Ginger root raw,6,168583,"Wasabi, root, raw",SR Legacy,109,4.8,23.5,0.63
+ginger,Ginger root raw,7,167608,"Mashu roots, raw (Alaska Native)",SR Legacy,135,5.8,22.6,2.4
+ginger,Ginger root raw,8,169765,"Ginger root, pickled, canned, with artificial sweetener",SR Legacy,20.0,0.33,4.83,0.1
+ginger,Ginger root raw,9,2727584,"Leeks, bulb and greens, root removed, raw",Foundation,,1.47,,
+ginger,Ginger root raw,10,2727586,"Shallots, bulb, peeled, root removed, raw",Foundation,,1.38,,
+leafy_vegetables,Vegetables mixed leafy raw,1,169224,"Cowpeas, leafy tips, raw",SR Legacy,29.0,4.1,4.82,0.25
+leafy_vegetables,Vegetables mixed leafy raw,2,168391,"Balsam-pear (bitter gourd), leafy tips, raw",SR Legacy,30.0,5.3,3.29,0.69
+leafy_vegetables,Vegetables mixed leafy raw,3,2709763,"Raw vegetable, NFS",Survey (FNDDS),30,1.19,5.83,0.26
+leafy_vegetables,Vegetables mixed leafy raw,4,169277,"Salsify, (vegetable oyster), raw",SR Legacy,82.0,3.3,18.6,0.2
+leafy_vegetables,Vegetables mixed leafy raw,5,172283,"Babyfood, vegetables, mix vegetables junior",SR Legacy,36.0,1.4,8.2,0.4
+leafy_vegetables,Vegetables mixed leafy raw,6,173515,"Babyfood, vegetables, mix vegetables strained",SR Legacy,36.0,1.0,8.25,0.5
+leafy_vegetables,Vegetables mixed leafy raw,7,2706753,"Beef and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, gravy",Survey (FNDDS),122,8.11,6.47,7.34
+leafy_vegetables,Vegetables mixed leafy raw,8,2706729,"Beef and vegetables excluding carrots, broccoli, and dark-green leafy; no potatoes, no sauce",Survey (FNDDS),121,10.03,5.16,7.09
+leafy_vegetables,Vegetables mixed leafy raw,9,2706752,"Beef and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes, gravy",Survey (FNDDS),115,8.06,4.5,7.34
+leafy_vegetables,Vegetables mixed leafy raw,10,2706728,"Beef and vegetables including carrots, broccoli, and/or dark-green leafy; no potatoes, no sauce",Survey (FNDDS),116,11.41,3,6.73
+lemongrass,Lemongrass raw,1,171184,"SMART SOUP, Vietnamese Carrot Lemongrass",SR Legacy,44.0,1.3,8.2,1.06
+lemongrass,Lemongrass raw,2,2709164,"Clementine, raw",Survey (FNDDS),53,0.81,13.34,0.31
+lemongrass,Lemongrass raw,3,167782,"Abiyuch, raw",SR Legacy,69.0,1.5,17.6,0.1
+lemongrass,Lemongrass raw,4,2709215,"Apple, raw",Survey (FNDDS),61,0.17,14.8,0.15
+lemongrass,Lemongrass raw,5,2709221,"Apricot, raw",Survey (FNDDS),48,1.4,11.12,0.39
+lemongrass,Lemongrass raw,6,171697,"Apricots, raw",SR Legacy,48.0,1.4,11.1,0.39
+lemongrass,Lemongrass raw,7,169203,"Arrowhead, raw",SR Legacy,99.0,5.33,20.2,0.29
+lemongrass,Lemongrass raw,8,168490,"Arrowroot, raw",SR Legacy,65.0,4.24,13.4,0.2
+lemongrass,Lemongrass raw,9,169387,"Arugula, raw",SR Legacy,25.0,2.58,3.65,0.66
+lemongrass,Lemongrass raw,10,168389,"Asparagus, raw",SR Legacy,20.0,2.2,3.88,0.12

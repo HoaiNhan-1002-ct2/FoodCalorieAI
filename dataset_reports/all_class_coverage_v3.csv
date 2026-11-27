@@ -1,0 +1,51 @@
+﻿class_id,class_name,train_before,train_after,val_before,val_after,test_before,test_after
+0,rice,422,422,75,72,95,91
+1,pork cutlet on rice,106,106,19,17,23,22
+2,beef curry,156,155,40,39,49,47
+3,sushi,94,94,29,29,28,27
+4,fried rice,466,466,94,39,70,32
+5,toast,152,152,28,25,27,26
+6,hamburger,156,156,37,31,31,30
+7,pizza,90,90,25,24,19,19
+8,sandwiches,118,118,24,24,19,19
+9,udon noodle,109,109,21,21,19,19
+10,soba noodle,109,109,27,22,27,24
+11,ramen noodle,238,238,54,52,52,49
+12,spaghetti,103,103,25,23,20,18
+13,jiaozi,113,113,25,25,27,27
+14,fried chicken,110,110,23,23,20,18
+15,steak,77,77,14,14,17,17
+16,egg sunny-side up,168,168,32,32,24,24
+17,green salad,242,242,45,45,49,49
+18,beef bowl,118,118,28,28,17,16
+19,french fries,102,102,20,19,25,25
+20,beef stew,145,144,17,16,12,9
+21,bitter melon soup,171,171,26,22,23,19
+22,caramelized fish in clay pot,133,133,17,16,20,20
+23,chicken rice with oily scallion topping,175,175,26,22,25,24
+24,chinese sausage,90,89,7,7,11,11
+25,pumpkin soup,129,129,18,17,16,16
+26,sizzling beef steak,156,156,17,16,18,16
+27,steamed bun,300,300,65,10,34,5
+28,steamed pork belly with taro,124,120,12,7,14,10
+29,steamed chicken with lime leaves,151,151,17,13,20,18
+30,stuffed squid with pork,148,147,18,16,14,12
+31,vietnamese baguette sandwich,372,370,66,5,46,11
+32,vietnamese beef noodle soup,161,161,22,22,28,27
+33,vietnamese savory pancake,173,173,28,28,22,22
+34,banh_beo,143,143,40,40,20,20
+35,banh_bot_loc,116,116,32,32,16,16
+36,banh_chung,106,106,31,31,15,15
+37,banh_tet,160,160,44,43,22,22
+38,banh_trang_nuong,141,141,36,34,18,18
+39,banh_trung_thu,143,143,40,40,20,20
+40,bun_bo_hue,171,171,40,40,22,21
+41,bun_dau_mam_tom,138,138,36,36,19,19
+42,com_lam,107,104,30,27,15,13
+43,cua_hap,106,106,28,28,14,13
+44,goi_cuon,144,143,41,39,20,19
+45,nui_xao,97,97,27,26,14,14
+46,oc_buoi_hap,114,114,30,27,15,13
+47,rau_muong_xao,164,164,42,42,22,22
+48,thit_kho_tau,153,152,42,40,21,20
+49,xoi_xeo,160,159,42,30,22,19

@@ -1,0 +1,82 @@
+{
+  "0": {
+    "uec_id": 1,
+    "name": "rice"
+  },
+  "1": {
+    "uec_id": 5,
+    "name": "pork cutlet on rice"
+  },
+  "2": {
+    "uec_id": 6,
+    "name": "beef curry"
+  },
+  "3": {
+    "uec_id": 7,
+    "name": "sushi"
+  },
+  "4": {
+    "uec_id": 9,
+    "name": "fried rice"
+  },
+  "5": {
+    "uec_id": 12,
+    "name": "toast"
+  },
+  "6": {
+    "uec_id": 17,
+    "name": "hamburger"
+  },
+  "7": {
+    "uec_id": 18,
+    "name": "pizza"
+  },
+  "8": {
+    "uec_id": 19,
+    "name": "sandwiches"
+  },
+  "9": {
+    "uec_id": 20,
+    "name": "udon noodle"
+  },
+  "10": {
+    "uec_id": 22,
+    "name": "soba noodle"
+  },
+  "11": {
+    "uec_id": 23,
+    "name": "ramen noodle"
+  },
+  "12": {
+    "uec_id": 27,
+    "name": "spaghetti"
+  },
+  "13": {
+    "uec_id": 42,
+    "name": "jiaozi"
+  },
+  "14": {
+    "uec_id": 55,
+    "name": "fried chicken"
+  },
+  "15": {
+    "uec_id": 61,
+    "name": "steak"
+  },
+  "16": {
+    "uec_id": 68,
+    "name": "egg sunny-side up"
+  },
+  "17": {
+    "uec_id": 87,
+    "name": "green salad"
+  },
+  "18": {
+    "uec_id": 92,
+    "name": "beef bowl"
+  },
+  "19": {
+    "uec_id": 98,
+    "name": "french fries"
+  }
+}

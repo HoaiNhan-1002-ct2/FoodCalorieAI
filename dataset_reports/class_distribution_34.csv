@@ -1,0 +1,35 @@
+﻿Class ID,Class Name,Train Boxes,Val Boxes,Test Boxes,Total Boxes
+0,rice,424,77,97,598
+1,pork cutlet on rice,106,20,23,149
+2,beef curry,160,42,50,252
+3,sushi,100,31,28,159
+4,fried rice,319,51,48,418
+5,toast,157,29,27,213
+6,hamburger,160,40,33,233
+7,pizza,90,25,19,134
+8,sandwiches,119,24,19,162
+9,udon noodle,109,23,19,151
+10,soba noodle,109,27,27,163
+11,ramen noodle,238,54,52,344
+12,spaghetti,103,25,20,148
+13,jiaozi,119,25,27,171
+14,fried chicken,110,23,20,153
+15,steak,77,14,17,108
+16,egg sunny-side up,185,32,24,241
+17,green salad,245,46,53,344
+18,beef bowl,121,28,17,166
+19,french fries,104,21,25,150
+20,beef stew,152,21,14,187
+21,bitter melon soup,185,26,23,234
+22,caramelized fish in clay pot,133,18,20,171
+23,chicken rice with oily scallion topping,231,27,30,288
+24,chinese sausage,140,17,24,181
+25,pumpkin soup,133,20,16,169
+26,sizzling beef steak,192,21,20,233
+27,steamed bun,271,38,25,334
+28,steamed pork belly with taro,201,13,17,231
+29,steamed chicken with lime leaves,156,18,20,194
+30,stuffed squid with pork,239,24,26,289
+31,vietnamese baguette sandwich,247,23,25,295
+32,vietnamese beef noodle soup,169,22,32,223
+33,vietnamese savory pancake,182,34,26,242

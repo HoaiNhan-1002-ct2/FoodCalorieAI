@@ -1,0 +1,21 @@
+﻿yolo_id,uec_id,class_name,train_boxes,val_boxes,test_boxes,total_boxes
+0,1,rice,435,84,107,626
+1,5,pork cutlet on rice,108,20,23,151
+2,6,beef curry,161,42,50,253
+3,7,sushi,100,32,29,161
+4,9,fried rice,120,29,20,169
+5,12,toast,164,30,30,224
+6,17,hamburger,166,41,35,242
+7,18,pizza,90,25,19,134
+8,19,sandwiches,120,24,20,164
+9,20,udon noodle,110,23,21,154
+10,22,soba noodle,109,27,27,163
+11,23,ramen noodle,244,56,53,353
+12,27,spaghetti,104,26,21,151
+13,42,jiaozi,120,26,27,173
+14,55,fried chicken,110,24,20,154
+15,61,steak,77,14,17,108
+16,68,egg sunny-side up,185,32,24,241
+17,87,green salad,248,48,54,350
+18,92,beef bowl,123,28,19,170
+19,98,french fries,107,23,26,156

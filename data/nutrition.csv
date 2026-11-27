@@ -1,0 +1,51 @@
+﻿food_name,calories_per_100g,protein_per_100g,carbs_per_100g,fat_per_100g,source,source_food,fdc_id
+rice,129,2.67,28.0,0.28,USDA FoodData Central,"Rice, white, cooked, no added fat",2708408
+pork cutlet on rice,143,6.73,16.8,4.99,USDA FoodData Central,"Ham or pork and rice, no sauce",2706515
+beef curry,113,7.57,6.53,6.57,USDA FoodData Central,Beef curry,2706388
+sushi,94.0,2.92,18.4,0.67,USDA FoodData Central,"Sushi, NFS",2708959
+fried rice,174,3.84,32.5,3.19,USDA FoodData Central,"Rice, fried, NFS",2708952
+toast,293,10.4,54.1,3.94,USDA FoodData Central,"Bread, white, toasted",2707599
+hamburger,288,17.5,20.7,14.4,USDA FoodData Central,"Hamburger, NFS",2706920
+pizza,274,12.2,30.0,11.6,USDA FoodData Central,"Pizza, cheese, stuffed crust",2708618
+sandwiches,287,12.8,33.8,12.0,USDA FoodData Central,"Sandwich, NFS",2706880
+udon noodle,137,4.51,25.0,2.06,USDA FoodData Central,"Noodles, cooked",2708352
+soba noodle,99.0,5.06,21.44,0.1,USDA FoodData Central,"Noodles, japanese, soba, cooked",168907
+ramen noodle,127,7.13,14.0,4.57,USDA FoodData Central,"Ramen bowl, NFS",2709153
+spaghetti,157,5.76,30.7,0.92,USDA FoodData Central,"Pasta, cooked",2708357
+jiaozi,113,6.9,11.1,4.6,USDA FoodData Central,"Wonton, dumpling or pot sticker, steamed",2708708
+fried chicken,243,21.5,6.01,14.1,USDA FoodData Central,"Chicken breast, fried, coated, skin / coating eaten, from raw",2705973
+steak,229,27.0,0.0,12.9,USDA FoodData Central,"Beef, steak, NFS",2705824
+egg sunny-side up,185,11.6,0.91,15.0,USDA FoodData Central,"Egg, whole, fried, NS as to fat",2707155
+green salad,21.0,1.31,3.43,0.21,USDA FoodData Central,"Mixed salad greens, raw",2709792
+beef bowl,146,7.27,17.2,5.0,USDA FoodData Central,"Beef and rice, no sauce",2706489
+french fries,225,2.5,23.2,14.1,USDA FoodData Central,"Potato, french fries, NFS",2709456
+vietnamese beef noodle soup,77,5.81,5.6,3.33,USDA FoodData Central (proxy estimate),"Soup, pho, with meat",2707124
+pumpkin soup,72,1.1,6.86,4.7,USDA FoodData Central,"Soup, pumpkin",2709718
+beef stew,85,4.24,7.2,4.24,USDA FoodData Central (proxy estimate),BEEF STEW - Hormel Foods Corporation,1958884
+vietnamese baguette sandwich,183,9.96,21.99,5.39,USDA FoodData Central (proxy estimate),Chicken banh mi style sandwich,2463885
+sizzling beef steak,229,27,0,12.9,USDA FoodData Central (proxy estimate),"Beef, steak, NFS - beef only",2705824
+steamed bun,273,11.2,39.8,7.58,USDA FoodData Central (proxy estimate),Bao bun,2708724
+bitter melon soup,74.7,5.83,1.38,5.08,USDA FoodData Central (ingredient-based estimate),Bitter melon 150g + cooked ground pork 100g + broth 250g; assumed final weight 500g,2709878+167903+2707132
+caramelized fish in clay pot,92.11,17.59,4.6,0.5,USDA FoodData Central (ingredient-based estimate),Cooked fish 200g + fish sauce 15g + brown sugar 10g; assumed final weight 225g; excludes added oil,2710783+2706457+2710260
+chicken rice with oily scallion topping,168.07,12.72,16.78,5.03,USDA FoodData Central (ingredient-based estimate),Cooked rice 200g + cooked chicken breast 120g + canola oil 12g + scallions 3g; assumed final weight 335g,2708402+171477+172336+170005
+chinese sausage,487,18.42,7.89,42.11,USDA FoodData Central (branded product proxy),Chinese Style Sausage - Venus Foods Inc.,2618479
+steamed pork belly with taro,272.5,14.09,13.8,17.58,USDA FoodData Central (ingredient-based estimate),Pork belly 150g + cooked taro 150g; assumed final weight 300g; excludes sauce and seasonings,2705901+2709567
+steamed chicken with lime leaves,233.5,29.97,0,11.71,USDA FoodData Central (ingredient-based estimate),Cooked stewed chicken meat 200g + lime leaves 3g; assumed final weight 203g; lime leaves nutrients excluded,172403
+stuffed squid with pork,174,19.62,1.85,9.14,USDA FoodData Central (ingredient-based estimate),Raw squid 150g + cooked ground pork 100g; assumed final weight 250g; excludes seasonings and cooking weight loss,174223+167903
+vietnamese savory pancake,179.89,9.95,23.95,5.25,USDA FoodData Central (ingredient-based estimate),Rice flour 100g + cooked shrimp 50g + cooked pork loin 50g + mung bean sprouts 50g + canola oil 15g; added water 150g; assumed evaporation 65g; final weight 350g,1850618+175180+168254+169957+172336
+banh_beo,186.68,5.86,31.83,3.74,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+banh_bot_loc,191.83,7.16,30.44,4.47,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+banh_chung,185.76,7.25,33.42,2.22,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+banh_tet,185.75,6.90,34.06,2.06,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+banh_trang_nuong,258.31,10.36,23.22,13.92,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_cooking_weight_change,
+banh_trung_thu,504.04,9.48,62.57,25.32,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_cooking_weight_change,
+bun_bo_hue,74.31,6.11,7.72,1.97,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_from_ingredient_sum,
+bun_dau_mam_tom,160.53,11.50,11.58,7.95,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_from_ingredient_sum,
+com_lam,185.00,3.40,40.85,0.28,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+cua_hap,83.00,17.90,0.00,0.74,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_edible_portion,
+goi_cuon,138.98,11.16,17.35,2.59,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,
+nui_xao,176.97,11.40,20.03,5.69,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_cooking_weight_change,
+oc_buoi_hap,84.00,11.90,7.60,0.70,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_edible_portion,
+rau_muong_xao,78.05,3.37,3.73,5.67,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_cooking_weight_change,
+thit_kho_tau,161.30,12.17,5.63,9.79,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_cooking_weight_change,
+xoi_xeo,214.10,5.59,36.50,4.96,FoodCalorieAI recipe-based estimate,Proposed Vietnamese recipe; assumed final cooked weight; not experimentally verified; assumed_water_absorption,

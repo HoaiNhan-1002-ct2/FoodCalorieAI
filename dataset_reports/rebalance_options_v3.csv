@@ -1,0 +1,266 @@
+﻿group_id,class_id,class_name,candidate_split,image_path
+2,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_115_jpg.rf.77a611e0fe185e8ac22e670cee8eb699.jpg
+2,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_130_jpg.rf.2862d636581969888b4bb2e19412c7ac.jpg
+3,28,steamed pork belly with taro,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_de5005cf49b22221.jpg
+4,28,steamed pork belly with taro,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_3b0e00828ab4a205.jpg
+13,20,beef stew,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_9efedbf8d592808d.jpg
+15,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_100_jpg.rf.6f6aecb9f19e91b5b4392829970dfbe1.jpg
+16,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_100_jpg.rf.74e9cffad1ebab802816d3787ec1afd4.jpg
+17,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_101_jpg.rf.10117b9c02ae2569978fd5f4e3637068.jpg
+19,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_101_jpg.rf.5f0a48134026bcce855192e4237b89ab.jpg
+20,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_102_jpg.rf.a08773c97625fc58303e6cdff4a1698d.jpg
+21,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_102_jpg.rf.c78233023c6344d7dc9738b0758dd8aa.jpg
+23,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_103_jpg.rf.fecfea6f6483d08646b6ee042528daa3.jpg
+25,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_104_jpg.rf.ca482817f89f5553919c2d2ed644d26c.jpg
+26,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_104_jpg.rf.ce3c4ce742dea2ce685e0c6ed7e6627c.jpg
+27,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_105_jpg.rf.29668ed4112f3c6455558fdcb10c5257.jpg
+28,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_105_jpg.rf.6fa9be65c6ff1c76a3e56b11e65f1d79.jpg
+29,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_106_jpg.rf.0350a92307c3b49b9e6771b03629d96b.jpg
+30,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_106_jpg.rf.aa4e8e3621e67e3843696ecdbcd03fd1.jpg
+32,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_107_jpg.rf.0223805570be66849d38be366269fc04.jpg
+33,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_107_jpg.rf.1c8c44ea233596d107f11036f1ff522a.jpg
+36,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_108_jpg.rf.162be31e8cc0b1ad143abd81ac96c100.jpg
+40,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_109_jpg.rf.bb9552e2be0a6c5f21e3913bf9854ae3.jpg
+41,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_10_jpg.rf.9c1403e7edfa325e03276f01f025600d.jpg
+44,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_110_jpg.rf.281a9895fa4cdb3b726cb2eebdd46504.jpg
+46,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_111_jpg.rf.b30b62fc4acb03fe5d9cb166f9c4113f.jpg
+47,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_111_jpg.rf.f4e8ef684cdf3170feedfdddea5b9a95.jpg
+48,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_112_jpg.rf.156005a7fdaf9e28759f8113da1d89c5.jpg
+49,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_112_jpg.rf.64e5385b8bf99191cc34959d05ad313b.jpg
+51,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_113_jpg.rf.16e581716fd6257cd06aaea9eebba2d2.jpg
+54,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_114_jpg.rf.5c375be7f412520a60e75961e6e64d08.jpg
+55,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_116_jpg.rf.f008437944d38afd1446222205957aa6.jpg
+56,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_117_jpg.rf.d247821aa5c78ea2568ab5b6f9408978.jpg
+58,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_119_jpg.rf.63a0fef031fbaca9849158b182c3abc1.jpg
+59,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_11_jpg.rf.43dc1bbc2b2f43d9c36263579c042774.jpg
+60,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_11_jpg.rf.b9022a59b642bd639c11e82859f3b291.jpg
+61,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_122_jpg.rf.48df0904f5ee61dc0ce1f38434ecc537.jpg
+62,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_123_jpg.rf.005bd711c04d61b842ac9573476ecbed.jpg
+63,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_123_jpg.rf.91aa07abcb94e80a6e7874221d5d9423.jpg
+64,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_12_jpg.rf.5d2fa693ba8699ab4c7d8185ef6f95d4.jpg
+65,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_133_jpg.rf.0634822cea9a917c72ecd1be539ee180.jpg
+66,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_138_jpg.rf.e795a3b93b3ed918a24b87f76ff09e47.jpg
+67,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_155_jpg.rf.74201101f3388183a3bf9cd5c720707b.jpg
+68,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_15_jpg.rf.b9f1d9b692e07952af2351421d287b54.jpg
+69,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_165_jpg.rf.06344f44538832812ed0fd5d55dd9e09.jpg
+71,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_181_jpg.rf.3cbd7aadc569b5962066387fc2de0bd5.jpg
+73,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_1_jpg.rf.b72cd4abbc7707d3f001f28d45c3ef06.jpg
+74,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_1_jpg.rf.d461f881966a5a9b121078ecf58802be.jpg
+76,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_209_jpg.rf.b214e03db7227680e2c9f517e2b8d33d.jpg
+77,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_225_jpg.rf.1074dbfb0421302f07fe7cfe69645919.jpg
+78,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_230_jpg.rf.d1628303c6aa3792fe4da46798e44a5f.jpg
+79,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_231_jpg.rf.a6fb9ccfe0b2f120d110c1d9a44f6c5c.jpg
+80,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_235_jpg.rf.bd760376a77f7a717558551d8c6781c0.jpg
+81,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_3_jpg.rf.2849a76cb73b187406320991d2b52f7c.jpg
+82,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_59_jpg.rf.1a6ccf5ad0be067a22e6da552d03f780.jpg
+83,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_89_jpg.rf.774b2de375139b9f0f4b09053048769d.jpg
+84,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_93_jpg.rf.706cec1c90ea65f3eaf3910043c58067.jpg
+85,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_98_jpg.rf.b95029b3cfe8e3e7d44d26143331acaf.jpg
+86,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\rf3_image_99_jpg.rf.55703318182fec40a9e7372e084b92b1.jpg
+88,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_uec_11c873dba065f5a9.jpg
+97,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_uec_5e5bff9558ea64b3.jpg
+114,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_009864d2cffdef78.jpg
+118,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_0a542e2766a549a5.jpg
+123,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_0cf740928dc84f08.jpg
+124,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_0db8c267eccd7aae.jpg
+125,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_122c971c1fad01b0.jpg
+126,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_14ea03dc117d053d.jpg
+129,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_2dd767407b53829b.jpg
+130,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_302d09815a6c0c4f.jpg
+132,28,steamed pork belly with taro,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_3329e31daf309465.jpg
+135,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_398822f01985dde0.jpg
+137,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_3d3797642a578069.jpg
+138,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_3d4b922bcbcc2fad.jpg
+139,20,beef stew,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_40bb732d4f71edb3.jpg
+140,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_466cab18b502fe39.jpg
+143,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_4c999f4c8585473f.jpg
+144,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_4e0af74b9b4293c9.jpg
+145,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_50329b30ca0a380e.jpg
+146,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_575642cd4dcac25a.jpg
+147,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_58a0be59668789b4.jpg
+148,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_5c98965efab2fe55.jpg
+150,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_650eea1c3171e66c.jpg
+151,28,steamed pork belly with taro,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_68e68cf2419a012d.jpg
+153,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_6d5c7b45a9949d5b.jpg
+154,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_6faad4c62e24497d.jpg
+156,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_7281acc0db11a2a2.jpg
+157,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_736f0580dfc2d5d7.jpg
+158,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_74c4076774e587a7.jpg
+159,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_765ab2db896c0a4b.jpg
+161,28,steamed pork belly with taro,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_78113c1b7dbb5078.jpg
+163,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_7ff253f3b514911f.jpg
+166,20,beef stew,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_9c867b990ebfb3cf.jpg
+167,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_a29dbfb37d9d9df7.jpg
+168,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_a6807414fa280fd3.jpg
+169,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_aa4875be0f7723ed.jpg
+170,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_aafbcdd37636216f.jpg
+171,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_ab7ff9e8f3b78d8a.jpg
+172,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_ac3a64ed6c2a6916.jpg
+173,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_ad330fcf161aacd5.jpg
+174,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_b38025b95a734621.jpg
+175,28,steamed pork belly with taro,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_b462ac63306a8625.jpg
+176,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_b508f0c59f2cd8a9.jpg
+178,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_b8f4017bc218bac9.jpg
+181,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_ca10b2565a3cfc0e.jpg
+182,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_d14280d24d00f394.jpg
+183,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_d76a10ad313494a1.jpg
+184,27,steamed bun,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_da361761e3b26aa0.jpg
+185,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_da3bf9afe808e48e.jpg
+186,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_daae79c3efb34cae.jpg
+189,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_e53674b48534f691.jpg
+190,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_e861842af1da769a.jpg
+191,20,beef stew,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_ee64700023c87369.jpg
+192,4,fried rice,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_f4c379142be43657.jpg
+194,31,vietnamese baguette sandwich,test,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\test\v2_viet_f5c4b7290a3ad114.jpg
+196,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_8f0413fb9cdaa185.jpg
+197,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_2908d5e40f7b1a46.jpg
+199,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_34dc9ff9599d0591.jpg
+200,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_f752e96aa5fa8bd0.jpg
+201,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_6b198608feeda774.jpg
+202,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_63803510730bf838.jpg
+203,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_04c3f3da3ad1f406.jpg
+204,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_c7987f78d09b33bb.jpg
+205,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_4f3d3cf90d0a3619.jpg
+206,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_e802a1c5ba34049e.jpg
+207,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_ebd8d06fafa1ced3.jpg
+208,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_fdc97ab2f2db40a6.jpg
+209,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_b617f61a85c9bdd8.jpg
+210,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_59ed02893d49e0b5.jpg
+212,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_81b5384cdcd3f018.jpg
+214,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_2146936570b89a9f.jpg
+217,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_88297d60efb5fb31.jpg
+218,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_25da9325c03d2f2e.jpg
+219,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_989a144d78dc7f5c.jpg
+220,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_a959acd1219bae4e.jpg
+221,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_6c3f3d5b748dda80.jpg
+222,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_3f9d7811ff18e63f.jpg
+223,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_3a3e2b661bf7bdb4.jpg
+225,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_2043da674446f032.jpg
+226,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_7a4200face492b6b.jpg
+227,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_9a27a1f4060db906.jpg
+229,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_cb334ec6d7701548.jpg
+230,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_36add6c7e40ff3e3.jpg
+232,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_f2689c3021edc498.jpg
+234,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_e24f0547de0dca1e.jpg
+235,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_8cfae7a2e29bccd1.jpg
+236,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_205d0bedceb6783b.jpg
+237,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_418532772db36dfe.jpg
+238,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_5eebaff1232692e8.jpg
+240,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_6c06595ae231bd5f.jpg
+241,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_4e4c9380339bebb0.jpg
+242,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_27ee193f5cc0ca30.jpg
+243,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_0ff92d4a2e6c93ce.jpg
+244,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_75c659fcadd25404.jpg
+245,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_8eca8eb4d48367a8.jpg
+246,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_2d9d5e3f82d91d26.jpg
+248,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_d0455bfcd6765e61.jpg
+249,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_203200a02563cace.jpg
+254,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_ca571918ba89016c.jpg
+255,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_538143262f1bc799.jpg
+278,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_222_jpg.rf.e9298482ea308c4c27104c9e8f22aa89.jpg
+279,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_124_jpg.rf.ef84b6125e9fb181cf59b1672a321aa6.jpg
+280,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_106_jpg.rf.7de6a15a6892c54907a80bc76c3acc92.jpg
+281,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_182_jpg.rf.4e76beff795c1b16a91cf9d4cd782d0e.jpg
+282,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_161_jpg.rf.a4ef83827623d2fd8829376d205f34a5.jpg
+283,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_13_jpg.rf.70877285d282253de97d622cad7099e4.jpg
+285,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_137_jpg.rf.71abefe3e7148d4d59c08b37194e3353.jpg
+286,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_152_jpg.rf.c8d8fe01f3922e3cbff99def0974d03d.jpg
+287,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_125_jpg.rf.6289c37574319f602d5168c0bf6545b0.jpg
+288,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_137_jpg.rf.7d62172197655d1f3460d1d24c8af271.jpg
+289,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_69_jpg.rf.a4fd77c969a024de2655021e84f55cf5.jpg
+290,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_20_jpg.rf.54920dfc43fdf3764f22a8e060ed910b.jpg
+291,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_164_jpg.rf.ff3a57558403bb84add9e47f238ee454.jpg
+292,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_116_jpg.rf.0b110d21b35121f1963f594eeb5dcb5e.jpg
+293,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_146_jpg.rf.3548eb18b8034c1243e612141dea2043.jpg
+294,28,steamed pork belly with taro,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_3d9fd094f15ecfd5.jpg
+295,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_135_jpg.rf.e25dd6a30ce1ae379ac4382e37474d02.jpg
+296,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_149_jpg.rf.a1523917ca019168e236efbe41684ad7.jpg
+297,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_126_jpg.rf.6be0c05ca950da2326fc2c6634ba47cb.jpg
+300,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_120_jpg.rf.a460a83ba554d632778e2af77bdeeed3.jpg
+301,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_117_jpg.rf.f2a870797eb966b090417d413ac41be2.jpg
+302,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_13_jpg.rf.cf35a27fcc225f8c284ab8e31c84575a.jpg
+303,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_160_jpg.rf.d9bfab1d376b378babc9c631ea29a3df.jpg
+304,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_207_jpg.rf.d5ff9f892b411d8e5fe4d0941e69524f.jpg
+305,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_105_jpg.rf.54542d2cbfaaf4664245024263947acc.jpg
+306,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_149_jpg.rf.c44102cf3e4d601d488abd191087a6fb.jpg
+307,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_119_jpg.rf.953717776cc1b81d0821d2102de2d214.jpg
+308,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_131_jpg.rf.506b2dfdc5e351d5ac168b698760a4e6.jpg
+309,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_142_jpg.rf.edfa65075afa2b7eabc8c165827b1111.jpg
+310,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_145_jpg.rf.ca7856c7f9f17aa58fe9a068d1b9f22d.jpg
+311,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_237_jpg.rf.b07b76b841fc74537eef16211e46bdb3.jpg
+312,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_127_jpg.rf.278592829ebb818854e87ac1ed5111d2.jpg
+313,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_138_jpg.rf.7d3b97009496e2a3f14e50ed62422644.jpg
+314,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_14_jpg.rf.7543c6b39ee25c5ca64314cd6cc3bc80.jpg
+315,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_223_jpg.rf.f47829d9e528f2f036004e54e5618650.jpg
+316,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_132_jpg.rf.f5ce719830a282d081515e88ea69f90d.jpg
+317,28,steamed pork belly with taro,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\v2_viet_9064ee54e4c5ddd3.jpg
+318,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_180_jpg.rf.336370a358aa9cd9fefa460cbc32eb32.jpg
+320,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_157_jpg.rf.118b92147004362ebba13b2843f2e6ff.jpg
+321,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_141_jpg.rf.f19e03bbb8107c9211e81763cc42c54b.jpg
+322,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_173_jpg.rf.5d44f173ca60b040d974a2fb3a4b7700.jpg
+324,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_44_jpg.rf.5ece283c5efa4e2af971e7ade72414e1.jpg
+325,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_136_jpg.rf.56366d19d0d5a57c1d478f72d73154bc.jpg
+326,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_143_jpg.rf.05e9c60ddc4cdd4f671a3c1f86a096e4.jpg
+327,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_131_jpg.rf.4b6156bf3e11db0fadeebad409daab84.jpg
+328,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_130_jpg.rf.8994ed0ebb097e5118b6ca1a0673e330.jpg
+329,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_140_jpg.rf.f0cb06877f5a03c7df8664d74b23d643.jpg
+331,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_156_jpg.rf.7b2e477afdccb393ef27f230608b0b45.jpg
+332,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_122_jpg.rf.e09fb5a420e7c88d403a431db5a11cc5.jpg
+333,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_142_jpg.rf.1d676b034b4c6cbd8090449957b66bd6.jpg
+334,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_121_jpg.rf.b70fabfee065a8d46909d197f4a2b978.jpg
+335,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_127_jpg.rf.65df6a440e7ad5bd7c713eb59d3faf1f.jpg
+336,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_58_jpg.rf.d5932b2383929477a4e5e3362bfb1259.jpg
+337,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_145_jpg.rf.dcf1e27f6a2358b90b9ebd8618b3aac5.jpg
+338,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_128_jpg.rf.1354a3611857319dac4a9ea48bec3dd1.jpg
+339,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_153_jpg.rf.87df3a5699a871bf4e8a9e6d82d412a2.jpg
+341,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_121_jpg.rf.d7fea65e938f328d7f6ebd832eb03292.jpg
+342,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_129_jpg.rf.f1777163ced817cbcc7f7afcc6fceeb5.jpg
+344,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_136_jpg.rf.e758a94dfa2b2150e7a19d152a17274b.jpg
+345,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_62_jpg.rf.ee2be200e86526761ea0cd9d3f0bcc39.jpg
+346,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_135_jpg.rf.583fa7abe0a24f06aa3fb953e76998f9.jpg
+347,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_18_jpg.rf.3f44c79e8c3bb05638e3889a3be4ae32.jpg
+348,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_151_jpg.rf.b0e8ede5a31a47f6e72da92eb2942bae.jpg
+349,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_150_jpg.rf.59d5f2eb9dd23f3ba6bd5d69ce6fca8a.jpg
+351,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_144_jpg.rf.fd5db5f11785a0aa4b424d3fd5cf38d3.jpg
+352,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_138_jpg.rf.ac7e974a6adf4f527b1f686b70123993.jpg
+353,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_126_jpg.rf.78ea98a59185156f135bb61997be99b5.jpg
+354,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_239_jpg.rf.52f62073b99bca4b64d311ec2343c697.jpg
+355,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_147_jpg.rf.d1be7deb120b7c2444ed21f47bc1dc3f.jpg
+356,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_143_jpg.rf.42edcf257b83a559316d3f6e22648789.jpg
+357,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_120_jpg.rf.dec3323ecb69d71c7a86ef5aa7b1fb5c.jpg
+358,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_65_jpg.rf.b1f450075884f45642b1cb6557893e87.jpg
+359,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_91_jpg.rf.7bc1a661c4f6dd4c7b052759bff2716a.jpg
+361,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_140_jpg.rf.cffb0e78b54cc898165e7662e7276d47.jpg
+363,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_118_jpg.rf.4b266a5fa765fea4b72e11e11a601d68.jpg
+364,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_15_jpg.rf.97dd14e6a92885861e4451ec2b7559aa.jpg
+365,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_154_jpg.rf.d5665cf373609a9438d06a783ff71f1f.jpg
+366,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_158_jpg.rf.6f358760e1e9c2c56e4fbe41ed6d10d4.jpg
+367,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_139_jpg.rf.026d0b2131e451f96a220fd3f226a217.jpg
+369,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_150_jpg.rf.071a44300d18eedf2d1f913328c9bfba.jpg
+370,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_141_jpg.rf.26c1d887a72555c6b05e342910467eb7.jpg
+371,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_16_jpg.rf.72c1508ea0e4b79cac71c45f378419aa.jpg
+372,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_134_jpg.rf.ddbb6c3681c949d3aa7ec5b2dd662220.jpg
+373,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_135_jpg.rf.eae3348f714b116a5be28568c3901d27.jpg
+374,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_34_jpg.rf.fa13f733e4e4cd63a84856792e35f29d.jpg
+376,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_144_jpg.rf.b9ac6e2a1dfe1469842ca8faba57daba.jpg
+377,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_51_jpg.rf.7609709ada1691ef14955d20e9a754d4.jpg
+378,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_240_jpg.rf.66caa8f6e3f78204ae192fc40ae4fc87.jpg
+379,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_154_jpg.rf.85869afa73e7401827d1c1bb99e408a6.jpg
+380,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_19_jpg.rf.da38dce091ce8f16174deb4a552f9db5.jpg
+382,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_147_jpg.rf.15c6a96e7e1ccde7b1127be44e72052c.jpg
+383,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_14_jpg.rf.1799e1c1e528213d3ab79c0b0d22e4c3.jpg
+384,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_88_jpg.rf.9b0f9798df3e0a194fb6ef401bb3bef5.jpg
+385,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_155_jpg.rf.773f6d941577f5bf0ae14798ff90c17a.jpg
+386,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_154_jpg.rf.a25bf914a3f6f4bff4317041837ed30c.jpg
+387,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_184_jpg.rf.68ae2f1f972429ed51212d8e85124d42.jpg
+388,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_124_jpg.rf.1c5ef9f100587cc3802141c2fe419097.jpg
+389,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_139_jpg.rf.f00ba91232046eaf4919741b40822496.jpg
+391,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_118_jpg.rf.9cf8fc6f5ffff846a203776c2e7d51ae.jpg
+392,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_152_jpg.rf.0dadd5efcef29bb2a9925d56266beb72.jpg
+393,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_148_jpg.rf.89991aa3bf1381956325ace62bd93ed4.jpg
+394,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_108_jpg.rf.d3835a4a8a233c5c8d2ec827620e55ec.jpg
+395,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_129_jpg.rf.b9fe8e1e1aaf9c7952b44f19c8a0d5af.jpg
+396,31,vietnamese baguette sandwich,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_163_jpg.rf.80a41717dd8b388bce990e1c4f734c36.jpg
+397,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_12_jpg.rf.72333f87f2d4bf29949d6ed8bcd1b8b9.jpg
+398,27,steamed bun,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_156_jpg.rf.c70bdd17a9fba65fdc9634864100e78b.jpg
+399,4,fried rice,val,D:\FoodCalorieAI\dataset\foodcalorie_v3\images\val\rf3_image_84_jpg.rf.9fe38e5073baf7c54b1e56e51ceb02f1.jpg

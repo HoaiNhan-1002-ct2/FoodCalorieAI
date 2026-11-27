@@ -1,0 +1,17 @@
+﻿food_name,ingredient_input_grams,final_dish_grams,weight_status,processing_notes,weight_method,weight_source
+banh_beo,95.0,155.0,assumed_water_absorption,Rice flour absorbs water during steaming,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
+banh_bot_loc,115.0,175.0,assumed_water_absorption,Tapioca starch absorbs water during cooking,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
+banh_chung,350.0,620.0,assumed_water_absorption,Dry sticky rice absorbs water during boiling,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
+banh_tet,330.0,590.0,assumed_water_absorption,Dry sticky rice absorbs water during boiling,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
+banh_trang_nuong,135.0,121.5,assumed_cooking_weight_change,Moisture may evaporate during grilling,cooking_weight_change,Hypothetical cooking-weight retention scenario; not experimentally measured; retention=0.9
+banh_trung_thu,165.0,148.5,assumed_cooking_weight_change,Moisture may evaporate during baking,cooking_weight_change,Hypothetical cooking-weight retention scenario; not experimentally measured; retention=0.9
+bun_bo_hue,580.0,580,assumed_from_ingredient_sum,Broth is included; verify final serving weight,assembled_or_pre_cooked,Assumed all listed cooked ingredients and broth are served; no measured final weight
+bun_dau_mam_tom,400.0,400,assumed_from_ingredient_sum,Mostly assembled cooked ingredients,assembled_or_pre_cooked,Assumed all listed prepared ingredients are served; no measured final weight
+com_lam,100.0,200.0,assumed_water_absorption,Dry sticky rice absorbs water during cooking,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
+cua_hap,150.0,150,assumed_edible_portion,Cooked edible crab meat; verify serving weight,assembled_or_pre_cooked,150g cooked edible crab meat only; excludes shell; no measured whole-crab yield
+goi_cuon,210.0,225,assumed_water_absorption,Rice paper is hydrated before serving,assembled_or_pre_cooked,Scenario assumption: 30g dry rice paper absorbs 15g water; not experimentally verified
+nui_xao,340.0,323.0,assumed_cooking_weight_change,Cooking may change moisture and oil retention,cooking_weight_change,Hypothetical cooking-weight retention scenario; not experimentally measured; retention=0.95
+oc_buoi_hap,165.0,150,assumed_edible_portion,Verify cooked edible snail meat weight,assembled_or_pre_cooked,Scenario assumption: only 150g cooked snail meat consumed; lemongrass and ginger excluded from edible nutrition
+rau_muong_xao,200.0,190.0,assumed_cooking_weight_change,Water loss and oil retention during stir-frying,cooking_weight_change,Hypothetical cooking-weight retention scenario; not experimentally measured; retention=0.95
+thit_kho_tau,415.0,373.5,assumed_cooking_weight_change,Cooking changes water content and meat weight,cooking_weight_change,Hypothetical cooking-weight retention scenario; not experimentally measured; retention=0.9
+xoi_xeo,165.0,305.0,assumed_water_absorption,Dry sticky rice and mung beans absorb water,water_absorption,Hypothetical water absorption scenario; not experimentally measured; factor=1.0
