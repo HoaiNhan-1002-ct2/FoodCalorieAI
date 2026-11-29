@@ -11,11 +11,11 @@ from sqlalchemy import select
 from io import BytesIO
 
 from fastapi import APIRouter, UploadFile, File, HTTPException, Query
-from PIL import Image, UnidentifiedImageError
+from PIL import Image, ImageOps, UnidentifiedImageError
 
 from backend.services.model_service import predict_food
 from backend.services.nutrition_service import calculate_nutrition
-from backend.services.weight_service import weight_service
+from backend.services.portion_estimation_service import estimate_food_portions
 from backend.core.config import (
     ALLOWED_IMAGE_TYPES,
     MAX_IMAGE_SIZE,
@@ -136,14 +136,6 @@ async def predict(
 @router.post("/api/predict-nutrition")
 async def predict_nutrition(
     file: UploadFile = File(...),
-    grams: float | None = Query(
-        default=None,
-        gt=0,
-        description=(
-            "Khối lượng tổng (gram). "
-            "Để trống để AI tự ước lượng."
-        )
-    ),
     confidence: float = Query(
         default=0.25,
         ge=0.01,
@@ -166,21 +158,33 @@ async def predict_nutrition(
         detected_foods = prediction.get("foods", [])
         total_detected = len(detected_foods)
 
-        # 2. Chỉ ước lượng cân nặng khi có món ăn
+        # 2. Automatic portion estimation
         total_grams = None
         weight_source = None
+        food_grams = []
 
         if total_detected > 0:
-            if grams is None:
-                image = Image.open(
-                    BytesIO(image_bytes)
+            with Image.open(BytesIO(image_bytes)) as original:
+                image = ImageOps.exif_transpose(
+                    original
                 ).convert("RGB")
 
-                total_grams = weight_service.predict(image)
-                weight_source = "ai"
-            else:
-                total_grams = round(grams, 2)
-                weight_source = "manual"
+            if image.size != (
+                prediction["image_width"],
+                prediction["image_height"]
+            ):
+                raise ValueError(
+                    "Image dimensions do not match detection."
+                )
+
+            portion_result = estimate_food_portions(
+                image=image,
+                detected_foods=detected_foods
+            )
+
+            total_grams = portion_result["total_grams"]
+            food_grams = portion_result["food_grams"]
+            weight_source = portion_result["weight_source"]
 
     except (ValueError, UnidentifiedImageError) as error:
         raise HTTPException(
@@ -195,49 +199,37 @@ async def predict_nutrition(
     total_carbs = 0.0
     total_fat = 0.0
 
-    nutrition_status = "not_calculated"
-
-    # 3. Chỉ tính dinh dưỡng khi nhận diện đúng 1 món
-    if total_detected == 1:
-        food = detected_foods[0]
-
-        nutrition = (
-            calculate_nutrition(
-                food_name=food["name"],
-                grams=total_grams
-            )
-            if total_grams is not None and total_grams > 0
-            else None
-        )
-
-        if nutrition is not None:
-            total_calories = nutrition.get("calories", 0) or 0
-            total_protein = nutrition.get("protein", 0) or 0
-            total_carbs = nutrition.get("carbs", 0) or 0
-            total_fat = nutrition.get("fat", 0) or 0
-
-            nutrition_status = "calculated"
-        else:
-            nutrition_status = "nutrition_unavailable"
-
-        foods.append({
-            **food,
-            "estimated_grams": total_grams,
-            "nutrition": nutrition
-        })
+    # 3. Automatic nutrition calculation
+    if total_detected == 0:
+        nutrition_status = "no_food_detected"
 
     else:
-        for food in detected_foods:
+        nutrition_status = "calculated"
+
+        for food, estimated_grams in zip(
+            detected_foods,
+            food_grams,
+            strict=True
+        ):
+            nutrition = calculate_nutrition(
+                food_name=food["name"],
+                grams=estimated_grams
+            )
+
+            if nutrition is None:
+                nutrition_status = "nutrition_unavailable"
+
+            else:
+                total_calories += nutrition["calories"]
+                total_protein += nutrition["protein"]
+                total_carbs += nutrition["carbs"]
+                total_fat += nutrition["fat"]
+
             foods.append({
                 **food,
-                "estimated_grams": None,
-                "nutrition": None
+                "estimated_grams": estimated_grams,
+                "nutrition": nutrition
             })
-
-        if total_detected > 1:
-            nutrition_status = "multiple_foods_need_portions"
-        else:
-            nutrition_status = "no_food_detected"
 
     # 4. Đóng gói kết quả
     result = {
