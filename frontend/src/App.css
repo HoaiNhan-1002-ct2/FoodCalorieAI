@@ -4066,3 +4066,15 @@ button:focus-visible {
 .admin-detail-retry:hover {
   background: #166534;
 }
+
+
+/* STICKY HEADER */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+}

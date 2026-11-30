@@ -7,6 +7,7 @@ import Home from "./components/Home";
 import AuthForm from "./components/AuthForm";
 import AnalysisHistory from "./components/AnalysisHistory";
 import NutritionDiary from "./components/NutritionDiary";
+import NutritionGoals from "./components/NutritionGoals";
 import AdminDashboard from "./components/AdminDashboard";
 import Profile from "./components/Profile";
 
@@ -319,6 +320,10 @@ function App() {
 
         {activePage === "history" && (
           <AnalysisHistory />
+        )}
+
+        {activePage === "goals" && (
+          <NutritionGoals />
         )}
 
         {activePage === "diary" && (

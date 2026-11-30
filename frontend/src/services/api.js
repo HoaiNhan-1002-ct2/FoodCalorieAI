@@ -608,3 +608,80 @@ export async function searchFoodNames(query = "") {
     `/api/foods/search?${params.toString()}`
   );
 }
+
+
+// ============================================
+// NUTRITION GOALS
+// ============================================
+
+export async function getNutritionGoal() {
+  return authenticatedRequest("/api/goals");
+}
+
+export async function saveNutritionGoal(data) {
+  return authenticatedRequest("/api/goals", {
+    method: "PUT",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(data),
+  });
+}
+
+export async function getNutritionGoalProgress(mealDate) {
+  const params = new URLSearchParams();
+
+  if (mealDate) {
+    params.set("meal_date", mealDate);
+  }
+
+  return authenticatedRequest(
+    `/api/goals/progress?${params.toString()}`
+  );
+}
+
+
+// ============================================
+// ADMIN STATISTICS
+// ============================================
+
+export async function getAdminDashboard(days = 7) {
+  const params = new URLSearchParams({
+    days: String(days),
+  });
+
+  return authenticatedRequest(
+    `/api/admin/dashboard?${params.toString()}`
+  );
+}
+
+export async function getAdminGoals({
+  search = "",
+  page = 1,
+  pageSize = 10,
+} = {}) {
+  const params = new URLSearchParams({
+    page: String(page),
+    page_size: String(pageSize),
+  });
+
+  if (search.trim()) {
+    params.set("search", search.trim());
+  }
+
+  return authenticatedRequest(
+    `/api/admin/goals?${params.toString()}`
+  );
+}
+
+export async function getAdminGoalDetail(userId, mealDate) {
+  const params = new URLSearchParams();
+
+  if (mealDate) {
+    params.set("meal_date", mealDate);
+  }
+
+  return authenticatedRequest(
+    `/api/admin/goals/${encodeURIComponent(userId)}?${params.toString()}`
+  );
+}

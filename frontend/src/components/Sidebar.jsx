@@ -5,6 +5,7 @@ const menuItems = [
   { id: "analyze", icon: "◈", label: "Phân tích món ăn" },
   { id: "history", icon: "◷", label: "Lịch sử phân tích" },
   { id: "diary", icon: "▤", label: "Nhật ký dinh dưỡng" },
+  { id: "goals", icon: "◎", label: "Mục tiêu dinh dưỡng" },
   { id: "profile", icon: "♙", label: "Hồ sơ cá nhân" },
 ];
 

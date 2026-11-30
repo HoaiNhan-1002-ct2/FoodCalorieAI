@@ -29,15 +29,6 @@ router = APIRouter(
     response_model=list[UserResponse],
 )
 
-@router.get(
-    "/users",
-    response_model=list[UserResponse],
-)
-
-@router.get(
-    "/users",
-    response_model=list[UserResponse],
-)
 def get_all_users(
     search: str | None = Query(
         default=None,
