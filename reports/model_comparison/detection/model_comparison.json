@@ -1,0 +1,58 @@
+{
+    "device": "cpu",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "torch": "2.14.1+cpu",
+    "ultralytics": "8.4.171",
+    "threads": 4,
+    "image_size": 640,
+    "confidence": 0.25,
+    "iou": 0.7,
+    "seed": 42,
+    "warmup": 5,
+    "repeats": 3,
+    "available_test_images": 1043,
+    "accuracy_source": {
+        "YOLO11n": ".\\training_results\\yolo11n_50classes\\yolo11n_test_metrics.json",
+        "YOLO26n": "Previously recorded Kaggle test metrics"
+    },
+    "results": [
+        {
+            "model": "YOLO11n",
+            "classes": 50,
+            "parameters": 2616790,
+            "size_mib": 5.261743545532227,
+            "precision": 0.8474540825995969,
+            "recall": 0.8361551350810985,
+            "mAP50": 0.8829029087330958,
+            "mAP50_95": 0.679375859780379,
+            "images": 30,
+            "runs": 90,
+            "mean_ms": 46.89505222356982,
+            "median_ms": 45.8348001120612,
+            "p95_ms": 62.85617997637017,
+            "min_ms": 31.31189988926053,
+            "max_ms": 136.29289995878935,
+            "fps": 21.324211245837834,
+            "mean_detections": 4.266666666666667
+        },
+        {
+            "model": "YOLO26n",
+            "classes": 50,
+            "parameters": 2557700,
+            "size_mib": 5.233342170715332,
+            "precision": 0.848141,
+            "recall": 0.814696,
+            "mAP50": 0.869594,
+            "mAP50_95": 0.670519,
+            "images": 30,
+            "runs": 90,
+            "mean_ms": 47.487412217176626,
+            "median_ms": 45.37439998239279,
+            "p95_ms": 69.79958510491996,
+            "min_ms": 31.944199930876493,
+            "max_ms": 125.79800002276897,
+            "fps": 21.05821213054627,
+            "mean_detections": 4.8
+        }
+    ]
+}

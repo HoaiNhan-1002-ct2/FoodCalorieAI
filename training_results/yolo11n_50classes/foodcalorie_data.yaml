@@ -1,0 +1,56 @@
+path: /kaggle/input/datasets/hoainhaan/foodcalorie-v3-50classes
+train: images/train
+val: images/val
+test: images/test
+nc: 50
+names:
+- rice
+- pork cutlet on rice
+- beef curry
+- sushi
+- fried rice
+- toast
+- hamburger
+- pizza
+- sandwiches
+- udon noodle
+- soba noodle
+- ramen noodle
+- spaghetti
+- jiaozi
+- fried chicken
+- steak
+- egg sunny-side up
+- green salad
+- beef bowl
+- french fries
+- beef stew
+- bitter melon soup
+- caramelized fish in clay pot
+- chicken rice with oily scallion topping
+- chinese sausage
+- pumpkin soup
+- sizzling beef steak
+- steamed bun
+- steamed pork belly with taro
+- steamed chicken with lime leaves
+- stuffed squid with pork
+- vietnamese baguette sandwich
+- vietnamese beef noodle soup
+- vietnamese savory pancake
+- banh_beo
+- banh_bot_loc
+- banh_chung
+- banh_tet
+- banh_trang_nuong
+- banh_trung_thu
+- bun_bo_hue
+- bun_dau_mam_tom
+- com_lam
+- cua_hap
+- goi_cuon
+- nui_xao
+- oc_buoi_hap
+- rau_muong_xao
+- thit_kho_tau
+- xoi_xeo

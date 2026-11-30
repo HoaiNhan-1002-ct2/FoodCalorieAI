@@ -2,3 +2,4 @@
 models/foodcalorie_yolo26n_50classes_best.pt filter=lfs diff=lfs merge=lfs -text
 models/efficientnet_b0_weight_v2_best.pth filter=lfs diff=lfs merge=lfs -text
 models/resnet18_weight_best.pth filter=lfs diff=lfs merge=lfs -text
+models/foodcalorie_yolo11n_50classes_best.pt filter=lfs diff=lfs merge=lfs -text

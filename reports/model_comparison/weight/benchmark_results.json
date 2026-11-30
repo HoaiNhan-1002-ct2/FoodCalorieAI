@@ -1,0 +1,34 @@
+[
+    {
+        "model": "EfficientNet-B0",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "test_images": 20,
+        "inference_runs": 60,
+        "parameters": 4171645,
+        "checkpoint_mib": 48.2215,
+        "weights_mib": 16.0742,
+        "mean_ms": 28.4416,
+        "median_ms": 24.6442,
+        "p95_ms": 54.8639,
+        "min_ms": 17.8081,
+        "max_ms": 86.0419,
+        "fps": 35.1598
+    },
+    {
+        "model": "ResNet18",
+        "device": "cpu",
+        "cpu_threads": 4,
+        "test_images": 20,
+        "inference_runs": 60,
+        "parameters": 11242305,
+        "checkpoint_mib": 128.7904,
+        "weights_mib": 42.9228,
+        "mean_ms": 28.6569,
+        "median_ms": 29.1386,
+        "p95_ms": 33.6236,
+        "min_ms": 19.9298,
+        "max_ms": 40.3248,
+        "fps": 34.8956
+    }
+]
