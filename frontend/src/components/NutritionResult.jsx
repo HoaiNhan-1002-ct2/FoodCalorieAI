@@ -1,231 +1,30 @@
-﻿import { getVietnameseFoodName } from "../utils/foodNames";
+import { Flame, Beef, Wheat, Droplet, Scale, ScanLine, Utensils, CheckCircle, Info, LoaderCircle } from "lucide-react";
+import { getVietnameseFoodName } from "../utils/foodNames";
 import { formatNumber } from "../utils/formatters";
-
-function NutritionResult({ result }) {
-  const foods = result?.foods || [];
-  const nutritionStatus = result?.nutrition_status;
-
-  const nutrients = [
-    { label: "Năng lượng", key: "calories", unit: "kcal" },
-    { label: "Protein", key: "protein", unit: "g" },
-    { label: "Carbs", key: "carbs", unit: "g" },
-    { label: "Chất béo", key: "fat", unit: "g" },
-  ];
-
-  function displayValue(value) {
-    if (value == null || !Number.isFinite(Number(value))) {
-      return "—";
-    }
-
-    return formatNumber(Number(value));
-  }
-
-  return (
-    <section className="panel results-panel">
-      <div className="panel-heading">
-        <span className="analysis-eyebrow">
-          AI NUTRITION REPORT
-        </span>
-
-        <h2>Kết quả phân tích</h2>
-
-        <p>
-          Khối lượng và giá trị dinh dưỡng được
-          ước lượng tự động bằng AI.
-        </p>
-      </div>
-
-      {!result ? (
-        <div className="empty-state">
-          <div className="empty-icon">◈</div>
-          <h3>Chưa có kết quả</h3>
-
-          <p>
-            Chọn ảnh món ăn và bắt đầu phân tích
-            để xem thông tin dinh dưỡng tại đây.
-          </p>
-        </div>
-      ) : (
-        <div className="results-content">
-          <div className="weight-card">
-            <span>Tổng khối lượng ước tính</span>
-
-            <strong>
-              {result.total_estimated_grams == null
-                ? "—"
-                : `${displayValue(
-                    result.total_estimated_grams
-                  )} g`}
-            </strong>
-
-            <small>
-              {foods.length === 0
-                ? "Không có khối lượng để ước lượng"
-                : result.weight_source === "ai"
-                  ? "Ước lượng bằng EfficientNet-B0"
-                  : "Chưa xác định nguồn khối lượng"}
-            </small>
-          </div>
-
-          <div className="nutrition-section-header">
-            <h3>Thực phẩm nhận diện</h3>
-
-            <span className="nutrition-count">
-              {foods.length} món
-            </span>
-          </div>
-
-          {foods.length > 0 && (
-            <div className="nutrition-food-list">
-              {foods.map((food, index) => (
-                <div
-                  className="food-item nutrition-food-card"
-                  key={food.food_id ?? index}
-                >
-                  <div className="food-info">
-                    <div className="nutrition-food-heading">
-                      <span className="nutrition-food-number">
-                        {index + 1}
-                      </span>
-
-                      <strong>
-                        {getVietnameseFoodName(food.name)}
-                      </strong>
-                    </div>
-
-                    {getVietnameseFoodName(food.name) !==
-                      food.name && (
-                      <span>Tên gốc: {food.name}</span>
-                    )}
-
-                    {food.confidence != null &&
-                      Number.isFinite(
-                        Number(food.confidence)
-                      ) && (
-                        <span>
-                          Độ tin cậy nhận diện:{" "}
-                          {displayValue(
-                            Number(food.confidence) * 100
-                          )}
-                          %
-                        </span>
-                      )}
-
-                    <span>
-                      Khối lượng ước tính:{" "}
-                      <strong>
-                        {displayValue(food.estimated_grams)} g
-                      </strong>
-                    </span>
-
-                    {food.nutrition ? (
-                      <>
-                        <span className="nutrition-food-calories">
-                          {displayValue(
-                            food.nutrition.calories
-                          )} kcal
-                        </span>
-
-                        <span>
-                          Protein:{" "}
-                          {displayValue(
-                            food.nutrition.protein
-                          )} g
-                        </span>
-
-                        <span>
-                          Carbs:{" "}
-                          {displayValue(
-                            food.nutrition.carbs
-                          )} g
-                        </span>
-
-                        <span>
-                          Chất béo:{" "}
-                          {displayValue(
-                            food.nutrition.fat
-                          )} g
-                        </span>
-                      </>
-                    ) : (
-                      <span>
-                        Chưa có dữ liệu dinh dưỡng phù hợp.
-                      </span>
-                    )}
-                  </div>
-                </div>
-              ))}
-            </div>
-          )}
-
-          {nutritionStatus === "calculated" ||
-          nutritionStatus === "no_food_detected" ? (
-            <div className="nutrition-summary">
-              <div className="nutrition-section-header">
-                <h3>Tổng giá trị dinh dưỡng</h3>
-              </div>
-
-              <div className="nutrition-grid">
-                {nutrients.map((item) => (
-                  <div
-                    key={item.key}
-                    className={
-                      item.key === "calories"
-                        ? "nutrition-card calories"
-                        : "nutrition-card"
-                    }
-                  >
-                    <span>{item.label}</span>
-
-                    <strong>
-                      {displayValue(
-                        result[`total_${item.key}`]
-                      )}
-                    </strong>
-
-                    <small>{item.unit}</small>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ) : null}
-
-          {nutritionStatus === "no_food_detected" ? (
-            <p className="info-message">
-              Không phát hiện được món ăn.
-              Vui lòng thử ảnh khác.
-            </p>
-          ) : nutritionStatus === "nutrition_unavailable" ? (
-            <p className="info-message">
-              Một hoặc nhiều món chưa có dữ liệu
-              dinh dưỡng phù hợp.
-            </p>
-          ) : nutritionStatus !== "calculated" ? (
-            <p className="info-message">
-              Chưa đủ thông tin để tính dinh dưỡng.
-            </p>
-          ) : null}
-
-          {foods.length > 0 && (
-            <p className="info-message">
-              Khối lượng và giá trị dinh dưỡng được
-              ước lượng tự động. Kết quả mang tính
-              tham khảo và có thể khác với thực tế.
-            </p>
-          )}
-
-          {result.saved_to_history && (
-            <p
-              className="portion-saved-success"
-              role="status"
-            >
-              Kết quả phân tích đã được lưu vào lịch sử.
-            </p>
-          )}
-        </div>
-      )}
-    </section>
-  );
+const macros = [{key:"protein",label:"Protein",Icon:Beef},{key:"carbs",label:"Carbs",Icon:Wheat},{key:"fat",label:"Chất béo",Icon:Droplet}];
+function value(n) { return n == null || !Number.isFinite(Number(n)) ? "—" : formatNumber(Number(n)); }
+export default function NutritionResult({result, loading}) {
+ const foods = result?.foods || [];
+ const calculated = result?.nutrition_status === "calculated";
+ const empty = result?.nutrition_status === "no_food_detected";
+ return <section className="panel results-panel" aria-busy={loading}>
+ <div className="panel-heading"><span className="analysis-eyebrow">NUTRITION REPORT</span><h2>Kết quả dinh dưỡng</h2><p>Thông tin ước lượng tự động từ hình ảnh món ăn.</p></div>
+ {loading || !result || empty ? <div className="am-empty" role="status">
+ <div className="am-empty-icon">{loading ? <LoaderCircle className="am-spin" size={42}/> : <ScanLine size={42}/>}</div>
+ <h3>{loading ? "AI đang phân tích" : empty ? "Không phát hiện món ăn" : "Chưa có kết quả"}</h3>
+ <p>{loading ? "Đang nhận diện và ước lượng khối lượng món ăn." : empty ? "Hãy thử ảnh rõ hơn, đủ ánh sáng và nhìn thấy món ăn." : "Tải ảnh hoặc chụp ảnh để khám phá dinh dưỡng bữa ăn."}</p>
+ {empty && <small>0 món được nhận diện · Không có dữ liệu dinh dưỡng</small>}
+ </div> : <div className="am-results">
+ <div className="am-energy"><span><Flame size={22}/> Tổng năng lượng ước tính</span><strong>{calculated ? value(result.total_calories) : "—"} <small>kcal</small></strong><span><Scale size={18}/> Khối lượng: {value(result.total_estimated_grams)} g</span></div>
+ <div className="am-macros">{macros.map(({key,label,Icon}) => <div key={key} className={'am-macro '+key}><Icon size={22}/><span>{label}</span><strong>{calculated ? value(result['total_'+key]) : "—"} g</strong></div>)}</div>
+ <div className="am-list-heading"><h3>Món ăn nhận diện</h3><span>{foods.length} món</span></div>
+ {foods.map((food,index) => <article className="am-food" key={food.food_id ?? index}>
+ <div className="am-food-head"><div className="am-food-icon"><Utensils size={23}/></div><div><h4>{getVietnameseFoodName(food.name)}</h4><small>{value(food.estimated_grams)} g · Tin cậy {value(food.confidence == null ? null : food.confidence*100)}%</small></div><strong>{value(food.nutrition?.calories)} kcal</strong></div>
+ {food.nutrition ? <div className="am-food-macros">{macros.map(({key,label})=><div key={key}><small>{label}</small><b>{value(food.nutrition[key])} g</b></div>)}</div> : <p>Chưa có dữ liệu dinh dưỡng phù hợp.</p>}
+ </article>)}
+ {!calculated && <p className="am-note"><Info size={18}/> Chưa đủ dữ liệu để tính tổng dinh dưỡng.</p>}
+ <p className="am-note"><Info size={18}/> Kết quả chỉ mang tính ước lượng, có thể khác với thực tế.</p>
+ </div>}
+ {!loading && result?.saved_to_history && <p className="am-saved"><CheckCircle size={18}/> Đã lưu vào lịch sử phân tích.</p>}
+ </section>;
 }
-
-export default NutritionResult;

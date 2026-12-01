@@ -1,14 +1,12 @@
 
 import {
-  createContext,
   useCallback,
-  useContext,
   useEffect,
   useRef,
   useState,
 } from "react";
 
-const NotificationContext = createContext(null);
+import { NotificationContext } from "./useNotification";
 
 export function NotificationProvider({ children }) {
   const [toast, setToast] = useState(null);
@@ -167,16 +165,4 @@ export function NotificationProvider({ children }) {
       )}
     </NotificationContext.Provider>
   );
-}
-
-export function useNotification() {
-  const context = useContext(NotificationContext);
-
-  if (!context) {
-    throw new Error(
-      "useNotification phải được sử dụng bên trong NotificationProvider."
-    );
-  }
-
-  return context;
 }

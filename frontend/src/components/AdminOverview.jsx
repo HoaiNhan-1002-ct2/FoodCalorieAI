@@ -12,11 +12,11 @@ import {
 } from "recharts";
 import { getAdminDashboard } from "../services/api";
 import { getVietnameseFoodName } from "../utils/foodNames";
-import { formatGoalNumber } from "./NutritionGoals";
+import { formatGoalNumber } from "./nutritionGoalUtils";
 
 const METRICS = [
   ["total_users", "Tổng tài khoản", Users, "#15803d"],
-  ["active_users", "Tài khoản hoạt động", UserCheck, "#16a34a"],
+  ["active_users", "Tài khoản được mở khóa", UserCheck, "#16a34a"],
   ["locked_users", "Tài khoản bị khóa", Lock, "#dc2626"],
   ["total_analyses", "Lượt phân tích", ScanLine, "#2563eb"],
   ["total_detected_foods", "Món được nhận diện", Utensils, "#d97706"],
@@ -105,7 +105,7 @@ export default function AdminOverview() {
           <div className="as-metrics">
             {METRICS.map(([key, label, Icon, color]) => (
               <div className="ng-card as-metric" key={key}>
-                <span className="ng-icon" style={{ color }}>
+                <span className="ng-icon" style={{ color, backgroundColor: `${color}14` }}>
                   <Icon size={24} />
                 </span>
                 <span className="ng-muted">{label}</span>

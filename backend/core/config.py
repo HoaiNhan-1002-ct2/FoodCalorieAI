@@ -1,3 +1,5 @@
+from dotenv import load_dotenv
+import os
 
 from pathlib import Path
 
@@ -7,6 +9,8 @@ from pathlib import Path
 # ============================================
 
 BASE_DIR = Path(__file__).resolve().parents[2]
+
+load_dotenv(BASE_DIR / ".env")
 
 
 # ============================================
@@ -48,8 +52,12 @@ NUTRITION_CSV_PATH = (
 # ============================================
 
 ALLOWED_ORIGINS = [
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
+    origin.strip().rstrip("/")
+    for origin in os.getenv(
+        "ALLOWED_ORIGINS",
+        "http://localhost:5173,http://127.0.0.1:5173"
+    ).split(",")
+    if origin.strip()
 ]
 
 ALLOWED_IMAGE_TYPES = {

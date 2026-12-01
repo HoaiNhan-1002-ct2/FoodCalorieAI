@@ -1,101 +1,200 @@
+import {
+  ArrowRight,
+  ScanLine,
+  Scale,
+  Flame,
+  Target,
+  BookOpen,
+  Camera,
+  Sparkles,
+  ChartNoAxesCombined,
+  CheckCircle2,
+} from "lucide-react";
+
+import "./HomeModern.css";
+
+const features = [
+  {
+    icon: ScanLine,
+    title: "Nhận diện món ăn",
+    description:
+      "Nhận diện 50 lớp món ăn bằng mô hình YOLO26n.",
+  },
+  {
+    icon: Scale,
+    title: "Ước lượng khối lượng",
+    description:
+      "Tự động ước lượng khối lượng món ăn với EfficientNet-B0.",
+  },
+  {
+    icon: Flame,
+    title: "Phân tích dinh dưỡng",
+    description:
+      "Tính toán calories, protein, carbohydrate và chất béo.",
+  },
+  {
+    icon: BookOpen,
+    title: "Nhật ký dinh dưỡng",
+    description:
+      "Ghi lại và theo dõi các bữa ăn hằng ngày.",
+  },
+  {
+    icon: Target,
+    title: "Mục tiêu cá nhân",
+    description:
+      "Thiết lập và theo dõi mục tiêu dinh dưỡng của bạn.",
+  },
+  {
+    icon: ChartNoAxesCombined,
+    title: "Lịch sử phân tích",
+    description:
+      "Lưu trữ và xem lại kết quả phân tích món ăn.",
+  },
+];
+
+const steps = [
+  {
+    icon: Camera,
+    title: "Chọn hình ảnh",
+    description: "Tải ảnh món ăn hoặc chụp bằng camera.",
+  },
+  {
+    icon: ScanLine,
+    title: "AI phân tích",
+    description: "Nhận diện và tự động ước lượng khối lượng.",
+  },
+  {
+    icon: CheckCircle2,
+    title: "Nhận kết quả",
+    description: "Xem thông tin dinh dưỡng của từng món ăn.",
+  },
+];
+
 function Home({ onStart }) {
   return (
-    <div className="home-page">
-      <section className="home-hero">
-        <div className="home-hero-overlay" />
-
-        <div className="home-hero-content">
-          <span className="home-badge">
+    <div className="modern-home">
+      <section className="mh-hero">
+        <div className="mh-hero-content">
+          <div className="mh-badge">
+            <Sparkles size={16} />
             AI POWERED NUTRITION
-          </span>
+          </div>
 
           <h1>
-            Hiểu rõ dinh dưỡng
-            <br />
-            <span>trong từng bữa ăn</span>
+            Ăn thông minh,
+            <span>sống khỏe mỗi ngày.</span>
           </h1>
 
           <p>
-            FoodCalorieAI ứng dụng trí tuệ nhân tạo
-            để nhận diện món ăn, ước lượng khối lượng
-            và tính toán calories, protein, carbs
-            cùng chất béo từ hình ảnh.
+            Khám phá dinh dưỡng trong từng bữa ăn.
+            FoodCalorieAI giúp bạn nhận diện món ăn,
+            tự động ước lượng khối lượng và phân tích
+            dinh dưỡng chỉ từ một hình ảnh.
           </p>
 
           <button
             type="button"
-            className="home-start-button"
+            className="mh-primary"
             onClick={onStart}
           >
-            Bắt đầu phân tích
-            <span aria-hidden="true">→</span>
+            <ScanLine size={21} />
+            Phân tích ngay
+            <ArrowRight size={20} />
           </button>
+
+          <div className="mh-hero-note">
+            <CheckCircle2 size={16} />
+            Không cần nhập khối lượng thủ công
+          </div>
+        </div>
+
+        <div className="mh-hero-visual">
+          <img
+            src="/images/hero-food.jpeg"
+            alt="Bữa ăn đa dạng thực phẩm"
+            fetchPriority="high"
+          />
+
+          <div className="mh-scan-frame">
+            <div className="mh-scan-line" />
+          </div>
+
+
         </div>
       </section>
 
-      <section className="home-features">
-        <div className="home-section-heading">
-          <span>KHÁM PHÁ FOODCALORIEAI</span>
-          <h2>Những tính năng nổi bật</h2>
+
+      <section className="mh-section">
+        <div className="mh-heading">
+          <span>KHÁM PHÁ TÍNH NĂNG</span>
+          <h2>Trợ lý dinh dưỡng thông minh</h2>
           <p>
-            Công cụ hỗ trợ tìm hiểu thành phần
-            dinh dưỡng của bữa ăn một cách thuận tiện.
+            Công nghệ AI hỗ trợ bạn hiểu rõ hơn
+            về những món ăn mỗi ngày.
           </p>
         </div>
 
-        <div className="home-feature-grid">
-          <article className="home-feature-card">
-            <div className="home-feature-icon">📸</div>
-            <h3>Nhận diện món ăn</h3>
-            <p>
-              Sử dụng YOLO11n để phát hiện và
-              phân loại món ăn trong hình ảnh.
-            </p>
-          </article>
+        <div className="mh-feature-grid">
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
 
-          <article className="home-feature-card">
-            <div className="home-feature-icon">⚖️</div>
-            <h3>Ước lượng khối lượng</h3>
-            <p>
-              Ứng dụng EfficientNet-B0 để dự đoán
-              tổng khối lượng thực phẩm từ ảnh.
-            </p>
-          </article>
-
-          <article className="home-feature-card">
-            <div className="home-feature-icon">🥗</div>
-            <h3>Phân tích dinh dưỡng</h3>
-            <p>
-              Tính toán calories, protein,
-              carbohydrate và chất béo dựa trên
-              dữ liệu dinh dưỡng tham khảo.
-            </p>
-          </article>
-
-          <article className="home-feature-card">
-            <div className="home-feature-icon">📊</div>
-            <h3>Lịch sử phân tích</h3>
-            <p>
-              Lưu trữ và xem lại kết quả phân tích
-              các bữa ăn trước đó.
-            </p>
-          </article>
+            return (
+              <article
+                className="mh-feature"
+                key={feature.title}
+                style={{
+                  animationDelay: `${index * 70}ms`,
+                }}
+              >
+                <div className="mh-feature-icon">
+                  <Icon size={27} strokeWidth={1.8} />
+                </div>
+                <h3>{feature.title}</h3>
+                <p>{feature.description}</p>
+              </article>
+            );
+          })}
         </div>
       </section>
 
-      <section className="home-bottom-cta">
-        <h2>Sẵn sàng khám phá bữa ăn của bạn?</h2>
-        <p>
-          Tải lên hình ảnh món ăn và bắt đầu
-          phân tích bằng trí tuệ nhân tạo.
-        </p>
+      <section className="mh-section mh-process">
+        <div className="mh-heading">
+          <span>CÁCH THỨC HOẠT ĐỘNG</span>
+          <h2>Chỉ với 3 bước đơn giản</h2>
+        </div>
 
+        <div className="mh-steps">
+          {steps.map((step, index) => {
+            const Icon = step.icon;
+
+            return (
+              <article className="mh-step" key={step.title}>
+                <span className="mh-step-number">
+                  0{index + 1}
+                </span>
+                <Icon size={34} strokeWidth={1.7} />
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="mh-cta">
+        <Sparkles size={36} />
+        <h2>Bắt đầu hành trình dinh dưỡng của bạn</h2>
+        <p>
+          Hiểu rõ bữa ăn hôm nay để xây dựng
+          thói quen ăn uống tốt hơn mỗi ngày.
+        </p>
         <button
           type="button"
-          className="home-start-button"
+          className="mh-primary"
           onClick={onStart}
         >
-          Phân tích ngay →
+          Bắt đầu phân tích
+          <ArrowRight size={20} />
         </button>
       </section>
     </div>

@@ -1,11 +1,8 @@
 import { useEffect, useState } from "react";
-import { Target, Search, RefreshCw, ArrowLeft } from "lucide-react";
+import { Target, Search, RefreshCw, ArrowLeft, Eye } from "lucide-react";
 import { getAdminGoals, getAdminGoalDetail } from "../services/api";
-import {
-  GoalProgressCards,
-  formatGoalNumber,
-  vietnamToday,
-} from "./NutritionGoals";
+import { GoalProgressCards } from "./NutritionGoals";
+import { formatGoalNumber, vietnamToday } from "./nutritionGoalUtils";
 
 export default function AdminGoals() {
   const [searchInput, setSearchInput] = useState("");
@@ -260,7 +257,7 @@ export default function AdminGoals() {
                             setSelectedId(item.user_id);
                           }}
                         >
-                          Chi tiết
+                          <Eye size={16} /> Chi tiết
                         </button>
                       </td>
                     </tr>

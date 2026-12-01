@@ -1,7 +1,14 @@
+import {
+  ScanLine, Mail, LockKeyhole, UserRound,
+  Eye, EyeOff, ShieldCheck, Sparkles
+} from "lucide-react";
+import "./AccountModern.css";
+
 import { useState } from "react";
 
 function AuthForm({ onLogin, onRegister }) {
   const [mode, setMode] = useState("login");
+  const [showPassword, setShowPassword] = useState(false);
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -13,6 +20,7 @@ function AuthForm({ onLogin, onRegister }) {
 
   function changeMode(nextMode) {
     setMode(nextMode);
+    setShowPassword(false);
     setPassword("");
     setConfirmPassword("");
     setError("");
@@ -70,12 +78,34 @@ function AuthForm({ onLogin, onRegister }) {
   }
 
   return (
-    <main className="auth-page">
+    <main className="auth-page modern-auth">
+      <aside className="am-visual">
+        <div className="am-visual-content">
+          <div className="am-brand">
+            <ScanLine size={26} />
+            FoodCalorieAI
+          </div>
+
+          <div className="am-intro">
+            <span><Sparkles size={16} /> AI NUTRITION</span>
+            <h2>Hiểu bữa ăn.<br />Sống khỏe hơn.</h2>
+            <p>
+              Khám phá dinh dưỡng và xây dựng
+              thói quen ăn uống tốt hơn mỗi ngày.
+            </p>
+          </div>
+
+          <div className="am-security">
+            <ShieldCheck size={22} />
+            Không gian dinh dưỡng cá nhân
+          </div>
+        </div>
+      </aside>
       <div className="auth-card">
         <div className="auth-heading">
-          <div className="auth-logo">✦</div>
+          <div className="auth-logo"><ScanLine size={30} /></div>
 
-          <h1>FoodCalorieAI</h1>
+          <h1>{isRegister ? "Tạo tài khoản" : "Chào mừng trở lại!"}</h1>
 
           <p>
             {isRegister
@@ -108,7 +138,9 @@ function AuthForm({ onLogin, onRegister }) {
           {isRegister && (
             <div className="auth-field">
               <label htmlFor="auth-full-name">Họ và tên</label>
-              <input
+              <div className="am-input-wrap">
+<UserRound size={19} className="am-input-icon" />
+<input
                 id="auth-full-name"
                 type="text"
                 placeholder="Nhập họ và tên"
@@ -118,12 +150,15 @@ function AuthForm({ onLogin, onRegister }) {
                 maxLength={100}
                 required
               />
+</div>
             </div>
           )}
 
           <div className="auth-field">
             <label htmlFor="auth-email">Email</label>
-            <input
+            <div className="am-input-wrap">
+<Mail size={19} className="am-input-icon" />
+<input
               id="auth-email"
               type="email"
               placeholder="example@gmail.com"
@@ -132,13 +167,16 @@ function AuthForm({ onLogin, onRegister }) {
               autoComplete="email"
               required
             />
+</div>
           </div>
 
           <div className="auth-field">
             <label htmlFor="auth-password">Mật khẩu</label>
-            <input
+            <div className="am-input-wrap">
+<LockKeyhole size={19} className="am-input-icon" />
+<input
               id="auth-password"
-              type="password"
+              type={showPassword ? "text" : "password"}
               placeholder="Nhập mật khẩu"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
@@ -147,6 +185,16 @@ function AuthForm({ onLogin, onRegister }) {
               }
               required
             />
+          <button
+            type="button"
+            className="am-password-toggle"
+            aria-label={showPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
+            onClick={() => setShowPassword(value => !value)}
+          >
+            {showPassword ? <EyeOff size={19} /> : <Eye size={19} />}
+          </button>
+
+</div>
           </div>
 
           {isRegister && (
@@ -154,15 +202,27 @@ function AuthForm({ onLogin, onRegister }) {
               <label htmlFor="auth-confirm-password">
                 Xác nhận mật khẩu
               </label>
-              <input
+              <div className="am-input-wrap">
+<LockKeyhole size={19} className="am-input-icon" />
+<input
                 id="auth-confirm-password"
-                type="password"
+                type={showPassword ? "text" : "password"}
                 placeholder="Nhập lại mật khẩu"
                 value={confirmPassword}
                 onChange={(e) => setConfirmPassword(e.target.value)}
                 autoComplete="new-password"
                 required
               />
+          <button
+            type="button"
+            className="am-password-toggle"
+            aria-label={showPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
+            onClick={() => setShowPassword(value => !value)}
+          >
+            {showPassword ? <EyeOff size={19} /> : <Eye size={19} />}
+          </button>
+
+</div>
             </div>
           )}
 

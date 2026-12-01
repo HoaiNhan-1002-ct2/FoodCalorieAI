@@ -147,3 +147,14 @@ tests/.local/
 history_test_auth.json
 *_test_auth.json
 *.sql.bak
+
+
+# Local development artifacts
+/tests/.local/
+/step_*.txt
+/step_*.py
+
+# Frontend environment configuration
+/frontend/.env
+/frontend/.env.*
+!/frontend/.env.example

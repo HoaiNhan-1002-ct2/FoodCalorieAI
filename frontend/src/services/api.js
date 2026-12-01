@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/+$/, "");
 
 const TOKEN_KEY = "foodcalorieai_access_token";
 
@@ -684,4 +684,67 @@ export async function getAdminGoalDetail(userId, mealDate) {
   return authenticatedRequest(
     `/api/admin/goals/${encodeURIComponent(userId)}?${params.toString()}`
   );
+}
+
+// ============================================
+// PERSONAL PROFILE
+// ============================================
+
+export async function uploadMyAvatar(file) {
+  const allowedTypes = [
+    "image/jpeg",
+    "image/png",
+    "image/webp",
+  ];
+
+  if (!file || !allowedTypes.includes(file.type)) {
+    throw new Error("Chỉ hỗ trợ ảnh JPG, PNG hoặc WEBP.");
+  }
+
+  if (file.size > 5 * 1024 * 1024) {
+    throw new Error("Ảnh đại diện không được vượt quá 5 MB.");
+  }
+
+  const formData = new FormData();
+  formData.append("file", file);
+
+  return authenticatedRequest("/api/auth/me/avatar", {
+    method: "POST",
+    body: formData,
+  });
+}
+
+export async function getMyAvatar(signal) {
+  const token = getAccessToken();
+
+  if (!token) {
+    throw new Error("Bạn chưa đăng nhập.");
+  }
+
+  const response = await fetch(
+    `${API_URL}/api/auth/me/avatar`,
+    {
+      headers: {
+        Authorization: `Bearer ${token}`,
+      },
+      cache: "no-store",
+      signal,
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error("Không thể tải ảnh đại diện.");
+  }
+
+  return response.blob();
+}
+
+export async function deleteMyAvatar() {
+  return authenticatedRequest("/api/auth/me/avatar", {
+    method: "DELETE",
+  });
+}
+
+export async function getMyProfileStatistics() {
+  return authenticatedRequest("/api/auth/me/statistics");
 }

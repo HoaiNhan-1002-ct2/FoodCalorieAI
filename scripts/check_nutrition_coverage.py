@@ -12,7 +12,7 @@ def main():
     missing = []
     matched = []
 
-    print("=== KIEM TRA DU LIEU DINH DUONG 34 LOP ===")
+    print(f"=== KIEM TRA DU LIEU DINH DUONG {len(model.names)} LOP ===")
     print(f"Model: {YOLO_MODEL_PATH}")
     print(f"So lop YOLO: {len(model.names)}")
     print(f"So mon trong CSV: {len(nutrition_data)}")
@@ -38,7 +38,7 @@ def main():
         for class_id, food_name in missing:
             print(f"{class_id:02d}: {food_name}")
     else:
-        print("\nTAT CA 34 LOP DEU CO DU LIEU DINH DUONG!")
+        print(f"\nTAT CA {len(model.names)} LOP DEU CO DU LIEU DINH DUONG!")
 
     return len(missing)
 

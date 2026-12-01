@@ -1,7 +1,0 @@
-﻿food_name,ingredient_input_grams,dry_ingredient_grams,water_absorption_factor,assumed_absorbed_water_grams,estimated_final_grams,evidence_status,approval_status
-banh_beo,95.0,60.0,1.0,60.0,155.0,hypothetical_not_measured,pending_review
-banh_bot_loc,115.0,60.0,1.0,60.0,175.0,hypothetical_not_measured,pending_review
-banh_chung,350.0,270.0,1.0,270.0,620.0,hypothetical_not_measured,pending_review
-banh_tet,330.0,260.0,1.0,260.0,590.0,hypothetical_not_measured,pending_review
-com_lam,100.0,100.0,1.0,100.0,200.0,hypothetical_not_measured,pending_review
-xoi_xeo,165.0,140.0,1.0,140.0,305.0,hypothetical_not_measured,pending_review

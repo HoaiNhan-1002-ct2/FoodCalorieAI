@@ -1,0 +1,463 @@
+/* STEP 135.8 - Nutrition goals redesign */
+
+.ng-page.gm-page {
+    width: 100%;
+    max-width: 1320px;
+    margin: 24px auto;
+    padding: 0;
+    color: #123c37;
+    background: transparent;
+}
+
+.gm-page .ng-hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 32px;
+    margin-bottom: 24px;
+    border: none;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #064e3b, #15803d);
+    color: #fff;
+    text-align: left;
+    box-shadow: 0 12px 32px #064e3b12;
+}
+
+.gm-page .gm-hero-content {
+    flex: 1 1 340px;
+    min-width: 0;
+}
+
+.gm-page .ng-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #dcfce7;
+}
+
+.gm-page .ng-hero h1 {
+    margin: 12px 0;
+    font-size: clamp(26px, 4vw, 40px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: white;
+}
+
+.gm-page .ng-hero p {
+    color: #dcfce7;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.gm-page .gm-date {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 14px;
+    background: #ffffff18;
+}
+
+.gm-page .gm-date input {
+    width: 155px;
+    min-width: 0;
+    height: 42px;
+    margin: 0;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 9px;
+    background: #fff;
+    color: #123c37;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.gm-page .gm-date button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    min-width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    padding: 8px 12px;
+    border: 1px solid #ffffff55;
+    border-radius: 9px;
+    background: #ffffff20;
+    color: white;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .2s, transform .2s;
+}
+
+.gm-page .gm-date button:hover:not(:disabled) {
+    background: #ffffff40;
+    transform: translateY(-2px);
+}
+
+.gm-page .gm-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.gm-page .gm-date-caption {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #166534;
+}
+
+.gm-page .gm-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #123c37;
+    font-size: 23px;
+    font-weight: 750;
+    margin: 0 0 20px;
+}
+
+.gm-page .gm-section-title svg {
+    color: #15803d;
+    flex-shrink: 0;
+}
+
+.gm-page .ng-progress-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.gm-page .ng-card {
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid #dce8e0;
+    border-radius: 20px;
+    background: white;
+    box-shadow: 0 6px 24px #123c3708;
+}
+
+.gm-page .ng-progress-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform .25s, box-shadow .25s;
+}
+
+.gm-page .ng-progress-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #123c3712;
+}
+
+.gm-page .ng-progress-heading {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.gm-page .ng-progress-heading strong {
+    font-size: 14px;
+    flex: 1;
+}
+
+.gm-page .ng-progress-heading > span:last-child {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.gm-page .ng-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+    background: #f1f7f3;
+    flex-shrink: 0;
+}
+
+.gm-page .ng-progress-value {
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 800;
+    color: #123c37;
+    overflow-wrap: anywhere;
+}
+
+.gm-page .ng-progress-value small {
+    font-size: 13px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.gm-page .ng-progress-track {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 99px;
+    background: #edf2ef;
+}
+
+.gm-page .ng-progress-track > div {
+    height: 100%;
+    border-radius: inherit;
+}
+
+.gm-page .ng-muted {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.gm-page .ng-progress-card p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.gm-page .ng-exceeded {
+    color: #dc2626;
+    font-weight: 700;
+}
+
+.gm-page .ng-notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 18px;
+    margin: 16px 0 24px;
+    border: 1px solid #dce8e0;
+    border-radius: 12px;
+    background: #f4faf6;
+    color: #426555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.gm-page .ng-notice svg {
+    flex-shrink: 0;
+    color: #15803d;
+}
+
+.gm-page .gm-settings {
+    padding: 28px;
+    margin-top: 24px;
+}
+
+.gm-page .gm-settings .ng-section-title,
+.gm-page .gm-settings .gm-section-title {
+    margin-bottom: 8px;
+}
+
+.gm-page .ng-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.gm-page .gm-field {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid #dce8e0;
+    border-top: 3px solid var(--gm-accent);
+    border-radius: 16px;
+    background: #fbfdfb;
+    transition: box-shadow .2s;
+}
+
+.gm-page .gm-field:focus-within {
+    box-shadow: 0 0 0 3px #15803d12;
+}
+
+.gm-page .ng-field-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gm-accent);
+    font-weight: 750;
+    font-size: 14px;
+}
+
+.gm-page .gm-field-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: #edf3ef;
+}
+
+.gm-page .ng-field-label small {
+    display: block;
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.gm-page .gm-field input {
+    width: 100%;
+    min-width: 0;
+    height: 52px;
+    padding: 12px;
+    border: 1px solid #dce8e0;
+    border-radius: 10px;
+    background: white;
+    color: var(--gm-accent);
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.gm-page .gm-field input:focus {
+    outline: none;
+    border-color: var(--gm-accent);
+}
+
+.gm-page .ng-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    background: #15803d;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.gm-page .ng-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px #15803d25;
+}
+
+.gm-page .ng-button.ng-secondary {
+    border-color: #dce8e0;
+    background: white;
+    color: #166534;
+}
+
+.gm-page .gm-settings button[type="submit"] {
+    min-height: 48px;
+    padding-inline: 26px;
+}
+
+.gm-page button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.gm-page button:focus-visible {
+    outline: 2px solid #22c55e;
+    outline-offset: 3px;
+}
+
+.gm-page .ng-state {
+    padding: 40px 24px;
+    border: 1px solid #dce8e0;
+    border-radius: 20px;
+    background: white;
+    text-align: center;
+}
+
+.gm-page .ng-error {
+    color: #dc2626;
+}
+
+.gm-page .gm-footnote {
+    padding: 18px;
+    margin-top: 20px;
+    border-left: 3px solid #86c99a;
+    border-radius: 8px;
+    background: #edf7ef;
+}
+
+@media (max-width: 1100px) {
+    .gm-page .ng-progress-grid,
+    .gm-page .ng-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .gm-page .ng-hero {
+        padding: 22px;
+        gap: 20px;
+    }
+
+    .gm-page .gm-hero-content {
+        flex-basis: 100%;
+    }
+
+    .gm-page .gm-date {
+        width: 100%;
+        max-width: 100%;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .gm-page .gm-date input {
+        width: 135px;
+    }
+
+    .gm-page .gm-date button {
+        min-width: 34px;
+        padding: 8px;
+    }
+
+    .gm-page .ng-progress-grid,
+    .gm-page .ng-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .gm-page .ng-card,
+    .gm-page .gm-settings {
+        padding: 18px;
+    }
+
+    .gm-page .gm-settings button[type="submit"] {
+        width: 100%;
+    }
+
+    .gm-page .gm-section-title {
+        font-size: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gm-page * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+/* Dynamic date label */
+.gm-page .gm-date button:last-child {
+    min-width: 110px;
+}

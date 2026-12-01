@@ -1,3 +1,7 @@
+"""Legacy USDA nutrition builder for 20 classes.
+Research reference only. Does not overwrite the production nutrition.csv.
+"""
+
 from pathlib import Path
 import csv
 import os
@@ -15,7 +19,7 @@ API_KEY = os.getenv("USDA_API_KEY")
 OUTPUT_FILE = (
     PROJECT_ROOT
     / "data"
-    / "nutrition.csv"
+    / "nutrition_legacy_20classes.csv"
 )
 
 FOOD_DETAIL_URL = (

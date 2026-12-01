@@ -32,6 +32,7 @@ class UserResponse(BaseModel):
     role: Literal["admin", "user"]
     is_active: bool
     created_at: datetime
+    avatar_path: str | None = None
 
     model_config = ConfigDict(from_attributes=True)
 

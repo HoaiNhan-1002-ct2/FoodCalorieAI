@@ -1,0 +1,59 @@
+/* STEP 135.9: scoped admin theme */
+.as-shell { max-width:1320px; width:100%; margin:0 auto; color:#123c37; }
+.as-shell .am-hero { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:32px; border:0; border-radius:24px; background:linear-gradient(120deg,#064e3b,#15803d); color:white; box-shadow:0 12px 30px #064e3b16; }
+.as-shell .am-hero h1 { color:white; font-size:clamp(26px,4vw,40px); margin:12px 0; }
+.as-shell .am-hero p,.as-shell .am-hero .ng-eyebrow { color:#dcfce7; }
+.as-shell .am-hero>svg { flex-shrink:0; color:#bbf7d0; }
+.as-shell .as-tabs { background:#e9f3ed; padding:8px; border-radius:16px; }
+.as-shell .as-tab { border-radius:12px; min-height:50px; }
+.as-shell .as-tab.active { background:#15803d; color:white; box-shadow:0 5px 14px #15803d25; }
+.as-shell .ng-card,.as-shell .admin-stat-card { background:white; border:1px solid #dce8e0; border-radius:20px; padding:24px; box-shadow:0 6px 20px #123c3708; min-width:0; }
+.as-shell .as-metric .ng-icon { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:14px; }
+.as-shell .as-metric strong { font-size:clamp(24px,3vw,34px); color:#123c37; overflow-wrap:anywhere; }
+.as-shell .as-period-summary span { padding:10px 14px; background:#f0f8f3; border-radius:10px; }
+.as-shell .as-chart { height:320px; }
+.as-shell .ng-toolbar { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+.as-shell .ng-toolbar label { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.as-shell .as-search,.as-shell .admin-filters { padding:18px; border:1px solid #dce8e0; border-radius:16px; background:white; }
+.as-shell input,.as-shell select { border:1px solid #dce8e0; border-radius:10px; padding:10px 12px; background:white; color:#123c37; min-height:42px; box-sizing:border-box; }
+.as-shell .ng-button,.as-shell .admin-heading button,.as-shell .admin-filter-actions button,.as-shell .admin-row-actions button,.as-shell .admin-detail-footer button { display:inline-flex; align-items:center; justify-content:center; gap:7px; border-radius:10px; min-height:40px; cursor:pointer; }
+.as-shell button:disabled { opacity:.55; cursor:not-allowed; }
+.as-shell button:focus-visible,.as-shell input:focus-visible,.as-shell select:focus-visible { outline:2px solid #22c55e; outline-offset:3px; }
+.as-shell .admin-dashboard { width:100%; max-width:none; padding:0; margin:0; background:transparent; border:0; box-shadow:none; }
+.as-shell .admin-heading,.as-shell .admin-users-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:20px; }
+.as-shell .admin-heading h2 { color:#123c37; margin:0 0 8px; }
+.as-shell .admin-heading button,.as-shell .admin-filter-submit,.as-shell .admin-detail-footer button { background:#15803d; color:white; border:0; padding:10px 16px; }
+.as-shell .admin-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-bottom:24px; }
+.as-shell .admin-stat-card { display:flex; flex-direction:column; align-items:flex-start; gap:12px; color:#15803d; }
+.as-shell .admin-stat-card:nth-child(2) { color:#2563eb; }
+.as-shell .admin-stat-card:nth-child(3) { color:#9333ea; }
+.as-shell .admin-stat-card strong { font-size:32px; color:inherit; }
+.as-shell .admin-filter-fields { display:flex; align-items:flex-end; flex-wrap:wrap; gap:12px; }
+.as-shell .admin-filter-group { flex:1; min-width:140px; display:flex; flex-direction:column; gap:8px; }
+.as-shell .admin-search-group { flex:2; min-width:200px; }
+.as-shell .admin-filter-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:14px; flex-wrap:wrap; }
+.as-shell .admin-table-wrapper,.as-shell .as-table-wrap { overflow-x:auto; background:white; border:1px solid #dce8e0; border-radius:18px; padding:0; margin-top:16px; }
+.as-shell .admin-users-table,.as-shell .as-table { width:100%; border-collapse:collapse; white-space:nowrap; font-size:14px; text-align:left; }
+.as-shell .admin-users-table th,.as-shell .as-table th { background:#eaf5ee; color:#166534; padding:16px 14px; }
+.as-shell .admin-users-table td,.as-shell .as-table td { padding:16px 14px; border-bottom:1px solid #e8efea; }
+.as-shell .admin-users-table tr:hover td,.as-shell .as-table tr:hover td { background:#f5faf7; }
+.as-shell .admin-row-actions { display:flex; gap:8px; align-items:center; }
+.as-shell .admin-action-button { padding:8px 12px; border:1px solid transparent; }
+.as-shell .admin-action-detail,.as-shell .admin-action-unlock { background:#e9f8ef; color:#166534; border-color:#ccebd7; }
+.as-shell .admin-action-lock { background:#fff1f2; color:#be123c; border-color:#fecdd3; }
+.as-shell .admin-role,.as-shell .admin-status { display:inline-flex; padding:6px 10px; border-radius:99px; font-size:12px; font-weight:700; }
+.as-shell .admin-role-admin { background:#f3e8ff; color:#7e22ce; }
+.as-shell .admin-role-user { background:#eff6ff; color:#1d4ed8; }
+.as-shell .admin-status-active { background:#dcfce7; color:#166534; }
+.as-shell .admin-status-inactive { background:#ffe4e6; color:#be123c; }
+.as-shell .admin-pagination { padding:16px; }
+.as-shell .admin-detail-overlay { position:fixed; inset:0; z-index:2000; display:flex; align-items:center; justify-content:center; padding:20px; background:#0f292580; }
+.as-shell .admin-detail-modal { width:min(900px,100%); max-height:90vh; overflow:auto; background:white; border-radius:24px; padding:24px; box-shadow:0 24px 80px #0003; }
+.as-shell .admin-detail-header { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; padding-bottom:16px; border-bottom:1px solid #dce8e0; }
+.as-shell .admin-detail-close { display:grid; place-items:center; width:40px; height:40px; border:0; border-radius:10px; background:#edf6f0; color:#166534; cursor:pointer; }
+.as-shell .admin-detail-info-grid,.as-shell .admin-detail-stat-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.as-shell .admin-detail-info-grid>div,.as-shell .admin-detail-stat-card { display:flex; flex-direction:column; gap:8px; background:#f4f9f6; padding:16px; border-radius:12px; overflow-wrap:anywhere; }
+.as-shell .admin-detail-footer { display:flex; justify-content:flex-end; margin-top:20px; }
+@media(max-width:1000px){.as-shell .as-metrics{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:650px){.as-shell .am-hero{padding:22px}.as-shell .am-hero>svg{display:none}.as-shell .admin-stats,.as-shell .admin-detail-info-grid,.as-shell .admin-detail-stat-grid,.as-shell .as-chart-grid{grid-template-columns:1fr}.as-shell .ng-card,.as-shell .admin-stat-card{padding:16px}.as-shell .as-table-wrap{padding:0}.as-shell .admin-detail-modal{padding:16px}.as-shell .as-chart{height:280px}}
+@media(prefers-reduced-motion:reduce){.as-shell *{transition:none!important;animation:none!important}}

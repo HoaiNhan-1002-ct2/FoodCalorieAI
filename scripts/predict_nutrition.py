@@ -1,3 +1,7 @@
+"""Legacy CLI demo with manually entered grams.
+The web application uses automatic weight estimation instead.
+"""
+
 from pathlib import Path
 
 from ultralytics import YOLO
@@ -9,11 +13,8 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 MODEL_PATH = (
     PROJECT_ROOT
-    / "runs"
-    / "detect"
-    / "foodcalorie_yolo11n"
-    / "weights"
-    / "best.pt"
+    / "models"
+    / "foodcalorie_yolo26n_50classes_best.pt"
 )
 
 

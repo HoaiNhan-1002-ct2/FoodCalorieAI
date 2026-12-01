@@ -1,34 +1,15 @@
 import { useEffect, useState } from "react";
-import { Target, Flame, Beef, Wheat, Droplets, Save, RefreshCw } from "lucide-react";
+import { Target, Save, RefreshCw, ChevronLeft, ChevronRight, CalendarDays, ChartNoAxesCombined, Settings2, Info } from "lucide-react";
 import { motion } from "motion/react";
 import {
   getNutritionGoalProgress,
   saveNutritionGoal,
 } from "../services/api";
-import { useNotification } from "./NotificationProvider";
+import { useNotification } from "./useNotification";
 import "./NutritionGoals.css";
+import "./GoalsModern.css";
 
-export const NUTRIENTS = [
-  { key: "calories", label: "Năng lượng", unit: "kcal", max: 10000, color: "#16a34a", Icon: Flame },
-  { key: "protein", label: "Protein", unit: "g", max: 1000, color: "#2563eb", Icon: Beef },
-  { key: "carbs", label: "Carbohydrate", unit: "g", max: 2000, color: "#d97706", Icon: Wheat },
-  { key: "fat", label: "Chất béo", unit: "g", max: 1000, color: "#9333ea", Icon: Droplets },
-];
-
-export function vietnamToday() {
-  return new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Ho_Chi_Minh",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-  }).format(new Date());
-}
-
-export function formatGoalNumber(value) {
-  return Number(value ?? 0).toLocaleString("vi-VN", {
-    maximumFractionDigits: 2,
-  });
-}
+import { NUTRIENTS, vietnamToday, formatGoalNumber } from "./nutritionGoalUtils";
 
 function goalToForm(goal) {
   return Object.fromEntries(
@@ -141,6 +122,38 @@ export default function NutritionGoals() {
     };
   }, [mealDate, refreshKey]);
 
+  function shiftDate(offset) {
+    setMealDate((current) => {
+      const date = new Date(current + "T12:00:00Z");
+      date.setUTCDate(date.getUTCDate() + offset);
+      return date.toISOString().slice(0, 10);
+    });
+  }
+
+  function getSelectedDateLabel() {
+    const today = vietnamToday();
+
+    const yesterday = new Date(today + "T12:00:00Z");
+    yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+
+    const tomorrow = new Date(today + "T12:00:00Z");
+    tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+
+    if (mealDate === today) {
+      return "Hôm nay";
+    }
+
+    if (mealDate === yesterday.toISOString().slice(0, 10)) {
+      return "Hôm qua";
+    }
+
+    if (mealDate === tomorrow.toISOString().slice(0, 10)) {
+      return "Ngày mai";
+    }
+
+    return mealDate.split("-").reverse().join("/");
+  }
+
   async function handleSave(event) {
     event.preventDefault();
     if (saving || loading) return;
@@ -179,24 +192,39 @@ export default function NutritionGoals() {
 
   return (
     <motion.section
-      className="ng-page"
+      className="ng-page gm-page"
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
     >
       <div className="ng-hero">
-        <div>
-          <span className="ng-eyebrow">NUTRITION TRACKER</span>
-          <h1>Mục tiêu dinh dưỡng</h1>
-          <p>Theo dõi lượng dinh dưỡng trong từng bữa ăn mỗi ngày.</p>
-        </div>
-        <Target size={64} strokeWidth={1.4} />
-      </div>
+        <div className="gm-hero-content">
+          <span className="ng-eyebrow">
+            <Target size={18} />
+            KẾ HOẠCH DINH DƯỠNG
+          </span>
 
-      <div className="ng-toolbar">
-        <label>
-          Ngày theo dõi
+          <h1>Mục tiêu dinh dưỡng</h1>
+
+          <p>
+            Thiết lập mục tiêu và theo dõi tiến độ
+            dinh dưỡng mỗi ngày.
+          </p>
+        </div>
+
+        <div className="gm-date">
+          <button
+            type="button"
+            aria-label="Ngày trước"
+            title="Ngày trước"
+            disabled={saving}
+            onClick={() => shiftDate(-1)}
+          >
+            <ChevronLeft size={20} />
+          </button>
+
           <input
             type="date"
+            aria-label="Ngày theo dõi"
             value={mealDate}
             disabled={saving}
             onChange={(event) => {
@@ -205,14 +233,43 @@ export default function NutritionGoals() {
               }
             }}
           />
-        </label>
+
+          <button
+            type="button"
+            aria-label="Ngày sau"
+            title="Ngày sau"
+            disabled={saving}
+            onClick={() => shiftDate(1)}
+          >
+            <ChevronRight size={20} />
+          </button>
+
+          <button
+            type="button"
+            disabled={saving}
+            onClick={() => setMealDate(vietnamToday())}
+            title="Quay về ngày hôm nay"
+            aria-label="Quay về ngày hôm nay"
+          >
+            {getSelectedDateLabel()}
+          </button>
+        </div>
+      </div>
+
+      <div className="gm-toolbar">
+        <span className="gm-date-caption">
+          <CalendarDays size={18} />
+          Theo dõi dinh dưỡng hằng ngày
+        </span>
 
         <button
+          type="button"
           className="ng-button ng-secondary"
           disabled={loading || saving}
           onClick={() => setRefreshKey((value) => value + 1)}
         >
-          <RefreshCw size={17} /> Làm mới
+          <RefreshCw size={17} />
+          Làm mới
         </button>
       </div>
 
@@ -233,34 +290,34 @@ export default function NutritionGoals() {
       ) : data && (
         <>
           {!data.goal.is_configured && (
-            <div className="ng-notice">
+            <div className="ng-notice"><Info size={20} />
               Bạn chưa thiết lập mục tiêu. Hệ thống đang sử dụng
               các giá trị mặc định để tham khảo.
             </div>
           )}
 
-          <h2>Tiến độ dinh dưỡng</h2>
+          <h2 className="gm-section-title"><ChartNoAxesCombined size={24} /> Tiến độ dinh dưỡng</h2>
 
           <GoalProgressCards progress={data.progress} />
 
           {!data.has_diary_data && (
-            <div className="ng-notice">
+            <div className="ng-notice"><Info size={20} />
               Chưa có dữ liệu nhật ký ăn uống trong ngày đã chọn.
             </div>
           )}
 
-          <div className="ng-card">
-            <h2>Thiết lập mục tiêu hằng ngày</h2>
+          <div className="ng-card gm-settings">
+            <h2 className="gm-section-title"><Settings2 size={24} /> Thiết lập mục tiêu hằng ngày</h2>
             <p className="ng-muted">
               Điều chỉnh các chỉ tiêu phù hợp với nhu cầu của bạn.
             </p>
 
             <form onSubmit={handleSave}>
               <div className="ng-form-grid">
-                {NUTRIENTS.map(({ key, label, unit, max, Icon }) => (
-                  <label key={key}>
+                {NUTRIENTS.map(({ key, label, unit, max, color, Icon }) => (
+                  <label key={key} className="gm-field" style={{ "--gm-accent": color }}>
                     <span className="ng-field-label">
-                      <Icon size={18} /> {label} ({unit})
+                      <span className="gm-field-icon"><Icon size={23} /></span><span>{label}<small>Mục tiêu mỗi ngày ({unit})</small></span>
                     </span>
 
                     <input
@@ -293,7 +350,7 @@ export default function NutritionGoals() {
             </form>
           </div>
 
-          <p className="ng-muted">
+          <p className="ng-muted gm-footnote">
             Tiến độ được tính từ nhật ký ăn uống và mục tiêu
             hiện tại, không phải tổng lượng calo trong lịch sử phân tích.
             Các chỉ tiêu mặc định chỉ mang tính tham khảo.

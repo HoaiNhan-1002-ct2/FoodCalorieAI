@@ -1,12 +1,13 @@
 
 import { useEffect, useRef, useState } from "react";
+import { Users, UserRound, ShieldCheck, RefreshCw, Search, Eye, Lock, Unlock, X } from "lucide-react";
 import {
   getAdminUsers,
   updateAdminUserStatus,
   getAdminUserDetail,
   getAdminUserStatistics,
 } from "../services/api";
-import { useNotification } from "./NotificationProvider";
+import { useNotification } from "./useNotification";
 
 function formatDate(value) {
   if (!value) return "—";
@@ -301,7 +302,7 @@ function AdminUsers() {
     <section className="admin-dashboard">
       <div className="admin-heading">
         <div>
-          <h2>Quản trị hệ thống</h2>
+          <h2>Quản lý tài khoản</h2>
           <p>
             Quản lý và theo dõi tài khoản FoodCalorieAI.
           </p>
@@ -314,7 +315,7 @@ function AdminUsers() {
           }
           disabled={loading}
         >
-          {loading ? "Đang tải..." : "Làm mới"}
+          <RefreshCw size={17} /> {loading ? "Đang tải..." : "Làm mới"}
         </button>
       </div>
 
@@ -348,17 +349,17 @@ function AdminUsers() {
         <>
                 <div className="admin-stats">
             <div className="admin-stat-card">
-              <span>Tổng tài khoản</span>
+              <Users size={24} /><span>Tổng tài khoản</span>
               <strong>{totalUsers}</strong>
             </div>
 
             <div className="admin-stat-card">
-              <span>Người dùng</span>
+              <UserRound size={24} /><span>Người dùng</span>
               <strong>{userCount}</strong>
             </div>
 
             <div className="admin-stat-card">
-              <span>Quản trị viên</span>
+              <ShieldCheck size={24} /><span>Quản trị viên</span>
               <strong>{adminCount}</strong>
             </div>
           </div>
@@ -440,7 +441,7 @@ function AdminUsers() {
                 type="submit"
                 className="admin-filter-submit"
               >
-                Tìm kiếm
+                <Search size={17} /> Tìm kiếm
               </button>
             </div>
           </form>
@@ -517,7 +518,7 @@ function AdminUsers() {
                               setSelectedUserId(user.id);
                             }}
                           >
-                            Chi tiết
+                            <Eye size={16} /> Chi tiết
                           </button>
 
                           {user.role !== "admin" && (
@@ -531,6 +532,7 @@ function AdminUsers() {
                               disabled={updatingUserId !== null}
                               onClick={() => handleToggleUserStatus(user)}
                             >
+                              {user.is_active ? <Lock size={15} /> : <Unlock size={15} />}
                               {updatingUserId === user.id
                                 ? "Đang xử lý..."
                                 : user.is_active
@@ -599,7 +601,7 @@ function AdminUsers() {
                 aria-label="Đóng hộp thoại"
                 onClick={() => setSelectedUserId(null)}
               >
-                ×
+                <X size={22} />
               </button>
             </div>
 

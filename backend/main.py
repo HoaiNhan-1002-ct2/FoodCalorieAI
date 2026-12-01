@@ -9,6 +9,7 @@ from backend.routers.system import router as system_router
 from backend.routers.nutrition import router as nutrition_router
 from backend.routers.prediction import router as prediction_router
 from backend.routers.auth import router as auth_router
+from backend.routers.profile import router as profile_router
 from backend.routers.history import router as history_router
 from backend.routers.portion import router as portion_router
 from backend.routers.nutrition_diary import router as diary_router
@@ -55,3 +56,4 @@ app.include_router(diary_router)
 app.include_router(foods_router)
 app.include_router(nutrition_goal_router)
 app.include_router(admin_statistics_router)
+app.include_router(profile_router)

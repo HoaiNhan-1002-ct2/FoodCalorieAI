@@ -1,19 +1,18 @@
-
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { getVietnameseFoodName } from "../utils/foodNames";
 import { formatNumber } from "../utils/formatters";
 
-function FoodDetection({ preview, foods }) {
-  const [imageSize, setImageSize] = useState(null);
+function FoodDetection({ preview, foods, loading }) {
+  const [loadedImage, setImageSize] = useState(null);
 
-  useEffect(() => {
-    setImageSize(null);
-  }, [preview]);
+  const imageSize =
+    loadedImage?.preview === preview ? loadedImage : null;
 
   function handleImageLoad(event) {
     const image = event.currentTarget;
 
     setImageSize({
+      preview,
       width: image.naturalWidth,
       height: image.naturalHeight,
     });
@@ -22,12 +21,14 @@ function FoodDetection({ preview, foods }) {
   return (
     <div className="image-result-wrapper">
       <img
+        key={preview}
         src={preview}
         alt="Ảnh món ăn"
         className="preview-image"
         onLoad={handleImageLoad}
       />
 
+      {loading && <div className="am-scan" aria-hidden="true"/>}
       {imageSize &&
         imageSize.width > 0 &&
         imageSize.height > 0 &&
@@ -35,7 +36,7 @@ function FoodDetection({ preview, foods }) {
           <svg
             className="detection-overlay"
             viewBox={`0 0 ${imageSize.width} ${imageSize.height}`}
-            preserveAspectRatio="none"
+            preserveAspectRatio="xMidYMid meet"
             aria-label="Khung nhận diện món ăn bằng YOLO"
           >
             {foods.map((food, index) => {

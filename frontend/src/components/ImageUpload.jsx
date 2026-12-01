@@ -1,4 +1,4 @@
-
+import { Camera, Upload, ImagePlus, ScanLine, LoaderCircle } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import FoodDetection from "./FoodDetection";
 
@@ -209,7 +209,7 @@ function ImageUpload({
           onClick={openCamera}
           disabled={loading || cameraOpen}
         >
-          <span aria-hidden="true">📷</span>
+          <Camera size={20}/>
           Chụp ảnh
         </button>
 
@@ -219,7 +219,7 @@ function ImageUpload({
           onClick={() => fileInputRef.current?.click()}
           disabled={loading}
         >
-          <span aria-hidden="true">↑</span>
+          <Upload size={20}/>
           Tải ảnh lên
         </button>
       </div>
@@ -263,17 +263,18 @@ function ImageUpload({
       ) : (
         <div
           className={`upload-zone ${
-            !preview ? "upload-zone-empty" : ""
+            !preview ? "upload-zone-empty" : "has-image"
           }`}
         >
           {preview ? (
             <FoodDetection
               preview={preview}
               foods={result?.foods}
+              loading={loading}
             />
           ) : (
-            <div className="upload-placeholder">
-              <div className="upload-symbol">↑</div>
+            <button type="button" className="upload-placeholder am-pick" disabled={loading} onClick={() => fileInputRef.current?.click()}>
+              <div className="upload-symbol"><ImagePlus size={36}/></div>
 
               <strong>Chưa có ảnh món ăn</strong>
 
@@ -282,7 +283,7 @@ function ImageUpload({
               </span>
 
               <small>Dung lượng tối đa 10 MB</small>
-            </div>
+            </button>
           )}
         </div>
       )}
@@ -306,9 +307,8 @@ function ImageUpload({
         onClick={onAnalyze}
         disabled={!file || loading || cameraOpen}
       >
-        {loading
-          ? "AI đang phân tích..."
-          : "✦ Bắt đầu phân tích bằng AI"}
+        {loading ? <LoaderCircle className="am-spin" size={20}/> : <ScanLine size={20}/>}
+        {loading ? "AI đang phân tích..." : "Bắt đầu phân tích bằng AI"}
       </button>
 
       {loading && (

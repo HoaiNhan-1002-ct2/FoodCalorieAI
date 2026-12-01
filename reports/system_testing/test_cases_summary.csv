@@ -1,0 +1,12 @@
+﻿group,total,passed,failed,pass_rate_percent
+Authentication,10,10,0,100.0
+Security and authorization,22,22,0,100.0
+User profile,8,8,0,100.0
+Nutrition diary,10,10,0,100.0
+Nutrition goals,7,7,0,100.0
+Analysis history,5,5,0,100.0
+Administration,8,8,0,100.0
+Nutrition and system,7,7,0,100.0
+Schema validation,4,4,0,100.0
+AI pipeline,40,40,0,100.0
+TOTAL,121,121,0,100.0

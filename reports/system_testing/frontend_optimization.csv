@@ -1,0 +1,9 @@
+﻿metric,before,after,unit,reduction_percent
+Main JavaScript,955.16,270.13,kB,71.72
+Main JavaScript gzip,282.45,84.84,kB,69.96
+Main CSS,121.03,68.06,kB,43.77
+Main CSS gzip,20.89,12.67,kB,39.35
+Lint warnings,14,6,warnings,57.14
+Lint errors,0,0,errors,
+JavaScript chunks,1,12,chunks,-1100.0
+Build time,1.44,1.22,seconds,15.28

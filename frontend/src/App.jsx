@@ -1,19 +1,18 @@
-
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 
 import Sidebar from "./components/Sidebar";
 import Header from "./components/Header";
 import Home from "./components/Home";
 import AuthForm from "./components/AuthForm";
-import AnalysisHistory from "./components/AnalysisHistory";
-import NutritionDiary from "./components/NutritionDiary";
-import NutritionGoals from "./components/NutritionGoals";
-import AdminDashboard from "./components/AdminDashboard";
-import Profile from "./components/Profile";
+const AnalysisHistory = lazy(() => import("./components/AnalysisHistory"));
+const NutritionDiary = lazy(() => import("./components/NutritionDiary"));
+const NutritionGoals = lazy(() => import("./components/NutritionGoals"));
+const AdminDashboard = lazy(() => import("./components/AdminDashboard"));
+const Profile = lazy(() => import("./components/Profile"));
 
 import ImageUpload from "./components/ImageUpload";
 import NutritionResult from "./components/NutritionResult";
-import { useNotification } from "./components/NotificationProvider";
+import { useNotification } from "./components/useNotification";
 
 import {
   analyzeFood,
@@ -25,6 +24,49 @@ import {
 } from "./services/api";
 
 import "./App.css";
+import "./ModernTheme.css";
+import "./components/AnalysisModern.css";
+import { ScanLine, History } from "lucide-react";
+
+const NAVIGATION_KEY = "foodcalorieai_navigation";
+
+const VALID_PAGES = [
+  "home",
+  "analyze",
+  "history",
+  "diary",
+  "goals",
+  "profile",
+  "admin",
+];
+
+function readNavigation() {
+  try {
+    const saved = JSON.parse(
+      sessionStorage.getItem(NAVIGATION_KEY) || "null"
+    );
+
+    if (
+      saved &&
+      VALID_PAGES.includes(saved.page) &&
+      Array.isArray(saved.history)
+    ) {
+      return {
+        page: saved.page,
+        history: saved.history
+          .filter((page) => VALID_PAGES.includes(page))
+          .slice(-50),
+      };
+    }
+  } catch {
+    // Khôi phục mặc định nếu dữ liệu không hợp lệ.
+  }
+
+  return {
+    page: "home",
+    history: [],
+  };
+}
 
 function App() {
   // ==========================================
@@ -38,9 +80,40 @@ function App() {
   const [error, setError] = useState("");
   const [currentUser, setCurrentUser] = useState(null);
   const [checkingAuth, setCheckingAuth] = useState(true);
-  const [activePage, setActivePage] = useState("home");
+  const [navigation, setNavigation] = useState(readNavigation);
+  const activePage =
+    navigation.page === "admin" &&
+    currentUser?.role !== "admin"
+      ? "home"
+      : navigation.page;
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const { notify } = useNotification();
+
+  useEffect(() => {
+    if (checkingAuth) return;
+
+    if (!currentUser) {
+      sessionStorage.removeItem(NAVIGATION_KEY);
+      return;
+    }
+
+    sessionStorage.setItem(
+      NAVIGATION_KEY,
+      JSON.stringify({
+        page: activePage,
+        history: navigation.history.filter(
+          (page) =>
+            page !== "admin" ||
+            currentUser.role === "admin"
+        ),
+      })
+    );
+  }, [
+    activePage,
+    navigation.history,
+    currentUser,
+    checkingAuth,
+  ]);
 
   useEffect(() => {
     let cancelled = false;
@@ -158,7 +231,11 @@ function App() {
 
       setResult(data);
 
-      if (data.saved_to_history && data.analysis_id) {
+      if (data.nutrition_status === "no_food_detected") {
+        // Thông báo tại khung kết quả, không báo thành công.
+      } else if (data.nutrition_status === "nutrition_unavailable") {
+        // Hiển thị dữ liệu thiếu tại khung kết quả.
+      } else if (data.saved_to_history && data.analysis_id) {
         notify(
           "Phân tích thành công! Kết quả đã được lưu vào lịch sử.",
           "success"
@@ -185,7 +262,12 @@ function App() {
   async function handleLogin({ email, password }) {
     const data = await loginUser(email, password);
     setCurrentUser(data.user);
-    setActivePage("home");
+    setNavigation({
+      page: "home",
+      history: [],
+    });
+
+    sessionStorage.removeItem(NAVIGATION_KEY);
     setSidebarOpen(false);
   }
 
@@ -196,7 +278,12 @@ function App() {
   function handleLogout() {
     logoutUser();
     setCurrentUser(null);
-    setActivePage("home");
+    setNavigation({
+      page: "home",
+      history: [],
+    });
+
+    sessionStorage.removeItem(NAVIGATION_KEY);
     setSidebarOpen(false);
     setFile(null);
     setResult(null);
@@ -204,11 +291,64 @@ function App() {
   }
 
   function handleNavigate(page) {
-    if (page) {
-      setActivePage(page);
+    if (!page) {
+      setSidebarOpen(false);
+      return;
     }
 
+    if (!VALID_PAGES.includes(page)) return;
+
+    if (
+      page === "admin" &&
+      currentUser?.role !== "admin"
+    ) {
+      return;
+    }
+
+    setNavigation((previous) => {
+      if (page === previous.page) {
+        return previous;
+      }
+
+      return {
+        page,
+        history: [
+          ...previous.history,
+          activePage,
+        ].slice(-50),
+      };
+    });
+
     setSidebarOpen(false);
+
+    window.scrollTo({
+      top: 0,
+      behavior: "instant",
+    });
+  }
+
+  function handleGoBack() {
+    setNavigation((previous) => {
+      const history = previous.history.filter(
+        (page) =>
+          page !== "admin" ||
+          currentUser?.role === "admin"
+      );
+
+      const previousPage = history.pop() || "home";
+
+      return {
+        page: previousPage,
+        history,
+      };
+    });
+
+    setSidebarOpen(false);
+
+    window.scrollTo({
+      top: 0,
+      behavior: "instant",
+    });
   }
 
   // ==========================================
@@ -242,6 +382,11 @@ function App() {
     <div className="app">
       <Header
         showMenu
+        showBack={
+          activePage !== "home" ||
+          navigation.history.length > 0
+        }
+        onBackClick={handleGoBack}
         onMenuClick={() =>
           setSidebarOpen((current) => !current)
         }
@@ -264,6 +409,12 @@ function App() {
       </div>
 
         <main className="container">
+        <Suspense fallback={
+          <div className="nutrition-diary-state" role="status"
+            style={{ padding: "40px", textAlign: "center" }}>
+            Đang tải trang...
+          </div>
+        }>
 
           {activePage === "profile" && (
             <Profile
@@ -277,45 +428,18 @@ function App() {
           )}
 
           {activePage === "analyze" && (
-            <>
-              <div className="page-actions">
-                <button
-                  type="button"
-                  className="page-navigation-button"
-                  onClick={() => handleNavigate("history")}
-                >
-                  Xem lịch sử phân tích →
-                </button>
+            <div className="am-page">
+              <section className="am-hero">
+                <div><span className="am-kicker"><ScanLine size={18}/> AI FOOD ANALYSIS</span>
+                <h1>Phân tích món ăn bằng AI</h1>
+                <p>Hiểu rõ dinh dưỡng trong từng bữa ăn chỉ từ một hình ảnh.</p></div>
+                <button type="button" onClick={() => handleNavigate("history")}><History size={19}/> Lịch sử phân tích</button>
+              </section>
+              <div className="main-grid">
+                <ImageUpload file={file} preview={preview} result={result} loading={loading} error={error} onFileChange={handleFileChange} onCapture={handleCapture} onAnalyze={handleAnalyze}/>
+                <NutritionResult result={result} loading={loading} />
               </div>
-        <section className="hero">
-
-          <h1>
-            Khám phá dinh dưỡng
-            <br />
-            <span>trong từng bữa ăn</span>
-          </h1>
-
-          <p>
-            Tải ảnh món ăn lên để AI nhận diện thực phẩm,
-            ước lượng khối lượng và tính toán dinh dưỡng.
-          </p>
-        </section>
-
-        <div className="main-grid">
-          <ImageUpload
-            file={file}
-            preview={preview}
-            result={result}
-            loading={loading}
-            error={error}
-            onFileChange={handleFileChange}
-            onCapture={handleCapture}
-            onAnalyze={handleAnalyze}
-          />
-
-          <NutritionResult result={result} />
-        </div>
-          </>
+            </div>
         )}
 
         {activePage === "history" && (
@@ -334,6 +458,8 @@ function App() {
           currentUser?.role === "admin" && (
             <AdminDashboard />
           )}
+
+        </Suspense>
 
         <footer className="footer">
           FoodCalorieAI · Hệ thống nhận diện món ăn

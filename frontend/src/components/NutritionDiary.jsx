@@ -1,4 +1,6 @@
 import "./NutritionDiary.css";
+import "./DiaryModern.css";
+import { BookOpen, ChevronLeft, ChevronRight, Flame, Beef, Wheat, Droplet, Sunrise, Sun, Moon, Apple, Plus, Utensils, Pencil, Trash2 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import {
@@ -8,9 +10,10 @@ import {
   updateNutritionDiaryEntry,
   deleteNutritionDiaryEntry,
   searchFoodNames,
+  getNutritionGoalProgress,
 } from "../services/api";
 
-import { useNotification } from "./NotificationProvider";
+import { useNotification } from "./useNotification";
 
 
 const MEAL_LABELS = {
@@ -38,12 +41,41 @@ function formatNumber(value) {
   });
 }
 
+function getDiaryDateLabel(selectedDate) {
+  const today = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Ho_Chi_Minh",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
+
+  const yesterday = new Date(today + "T12:00:00Z");
+  yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+
+  const tomorrow = new Date(today + "T12:00:00Z");
+  tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+
+  if (selectedDate === today) {
+    return "Hôm nay";
+  }
+
+  if (selectedDate === yesterday.toISOString().slice(0, 10)) {
+    return "Hôm qua";
+  }
+
+  if (selectedDate === tomorrow.toISOString().slice(0, 10)) {
+    return "Ngày mai";
+  }
+
+  return selectedDate.split("-").reverse().join("/");
+}
 
 function NutritionDiary() {
   const [selectedDate, setSelectedDate] = useState(
     getTodayLocal
   );
 
+  const [goalResult, setGoalData] = useState(null);
   const [entries, setEntries] = useState([]);
   const [summary, setSummary] = useState(null);
   const [mealTypes, setMealTypes] = useState(null);
@@ -56,6 +88,25 @@ function NutritionDiary() {
   const [savingMeal, setSavingMeal] = useState(false);
   const [formError, setFormError] = useState("");
   const [refreshKey, setRefreshKey] = useState(0);
+
+  const goalData =
+    goalResult?.date === selectedDate &&
+    goalResult?.version === refreshKey
+      ? goalResult.data
+      : null;
+
+  useEffect(() => {
+    let cancelled = false;
+    getNutritionGoalProgress(selectedDate).then(data => {
+      if (!cancelled) setGoalData({
+        date: selectedDate,
+        version: refreshKey,
+        data
+      });
+    }).catch(() => {});
+    return () => { cancelled = true; };
+  }, [selectedDate, refreshKey]);
+
   const [deletingEntryId, setDeletingEntryId] = useState(null)
 
   const { notify, confirm } = useNotification();
@@ -466,12 +517,19 @@ function NutritionDiary() {
     };
   }, [selectedDate, refreshKey, notify]);
 
+  function shiftDate(offset) {
+    const date = new Date(selectedDate + "T12:00:00");
+    date.setDate(date.getDate() + offset);
+    setSelectedDate(`${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,"0")}-${String(date.getDate()).padStart(2,"0")}`);
+  }
+  const mealIcons = { breakfast: Sunrise, lunch: Sun, dinner: Moon, snack: Apple };
+  const metrics = [ ["Năng lượng", "calories", "kcal", Flame], ["Protein", "protein", "g", Beef], ["Carbs", "carbs", "g", Wheat], ["Chất béo", "fat", "g", Droplet] ];
   return (
-    <section className="nutrition-diary-page">
+    <section className="nutrition-diary-page dm-page">
 
       <div className="nutrition-diary-header">
         <div>
-          <h1>Nhật ký dinh dưỡng</h1>
+          <span className="dm-kicker"><BookOpen size={18}/> NHẬT KÝ CÁ NHÂN</span><h1>Nhật ký dinh dưỡng</h1>
           <p>
             Theo dõi các bữa ăn và lượng dinh dưỡng
             bạn đã tiêu thụ mỗi ngày.
@@ -479,6 +537,7 @@ function NutritionDiary() {
         </div>
 
         <div className="nutrition-diary-date">
+          <button type="button" onClick={() => shiftDate(-1)} aria-label="Ngày trước"><ChevronLeft size={20}/></button>
           <label htmlFor="diary-date">
             Chọn ngày
           </label>
@@ -488,9 +547,18 @@ function NutritionDiary() {
             type="date"
             value={selectedDate}
             onChange={(event) =>
-              setSelectedDate(event.target.value)
+              event.target.value && setSelectedDate(event.target.value)
             }
           />
+          <button type="button" onClick={() => shiftDate(1)} aria-label="Ngày sau"><ChevronRight size={20}/></button>
+          <button
+            type="button"
+            onClick={() => setSelectedDate(getTodayLocal())}
+            title="Quay về ngày hôm nay"
+            aria-label="Quay về ngày hôm nay"
+          >
+            {getDiaryDateLabel(selectedDate)}
+          </button>
         </div>
       </div>
 
@@ -508,40 +576,20 @@ function NutritionDiary() {
 
       {!loading && !error && (
         <>
-          <div className="nutrition-diary-summary">
-
-            <div className="diary-summary-card">
-              <span>Tổng calories</span>
-              <strong>
-                {formatNumber(summary?.total_calories)}
-                <small> kcal</small>
-              </strong>
-            </div>
-
-            <div className="diary-summary-card">
-              <span>Protein</span>
-              <strong>
-                {formatNumber(summary?.total_protein)}
-                <small> g</small>
-              </strong>
-            </div>
-
-            <div className="diary-summary-card">
-              <span>Carbs</span>
-              <strong>
-                {formatNumber(summary?.total_carbs)}
-                <small> g</small>
-              </strong>
-            </div>
-
-            <div className="diary-summary-card">
-              <span>Fat</span>
-              <strong>
-                {formatNumber(summary?.total_fat)}
-                <small> g</small>
-              </strong>
-            </div>
-
+          <div className="dm-dashboard">
+            {metrics.map(([label,key,unit,Icon],index) => {
+              const value = Number(summary?.[`total_${key}`] || 0);
+              const target = Number(goalData?.goal?.[`daily_${key}`]);
+              const valid = Number.isFinite(target) && target > 0;
+              const percent = valid ? Math.max(0, Math.min(100, value / target * 100)) : 0;
+              return <article className={`dm-metric dm-metric-${index}`} key={key}>
+                <span className="dm-metric-label"><Icon size={21}/> {label}</span>
+                {index === 0 && <svg className="dm-ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="49" fill="none" stroke="#e2eee7" strokeWidth="10"/><circle cx="60" cy="60" r="49" fill="none" stroke="currentColor" strokeWidth="10" pathLength="100" strokeDasharray={`${percent} 100`} strokeLinecap="round" transform="rotate(-90 60 60)"/><text x="60" y="65" textAnchor="middle" fill="currentColor" fontSize="18" fontWeight="700">{valid ? `${Math.round(value/target*100)}%` : "—"}</text></svg>}
+                <strong>{formatNumber(value)} <small>{unit}</small></strong>
+                <span>{valid ? `${goalData.goal.is_configured ? "Mục tiêu" : "Mục tiêu mặc định"}: ${formatNumber(target)} ${unit}` : "Chưa tải được mục tiêu"}</span>
+                {index !== 0 && <div className="dm-track"><div style={{width: `${percent}%`}}/></div>}
+              </article>;
+            })}
           </div>
 
           <div className="nutrition-diary-meal-overview">
@@ -551,7 +599,7 @@ function NutritionDiary() {
                   className="diary-meal-overview-card"
                   key={type}
                 >
-                  <span>{label}</span>
+                  <span className="dm-meal-label">{(() => { const Icon = mealIcons[type]; return <Icon size={24}/>; })()}{label}</span>
 
                   <strong>
                     {formatNumber(
@@ -589,7 +637,7 @@ function NutritionDiary() {
                   setShowAddForm(true);
                 }}
               >
-                + Thêm bữa ăn
+                <Plus size={18}/> Thêm bữa ăn
               </button>
             </div>
           </div>
@@ -606,7 +654,7 @@ function NutritionDiary() {
 
                 <div className="diary-form-heading">
                   <div className="diary-form-heading-icon" aria-hidden="true">
-                    🍽️
+                    <Utensils size={24}/>
                   </div>
 
                   <div className="diary-form-heading-text">
@@ -707,7 +755,7 @@ function NutritionDiary() {
                         <div className="diary-food-card-header">
                           <div className="diary-food-card-title">
                             <span className="diary-food-card-icon" aria-hidden="true">
-                              🍽️
+                              <Utensils size={20}/>
                             </span>
 
                             <strong>
@@ -878,7 +926,7 @@ function NutritionDiary() {
                           onClick={() => openEditForm(entry)}
                           disabled={deletingEntryId !== null}
                         >
-                          Chỉnh sửa
+                          <Pencil size={15}/> Chỉnh sửa
                         </button>
 
                         <button
@@ -887,7 +935,7 @@ function NutritionDiary() {
                           onClick={() => handleDeleteMeal(entry)}
                           disabled={deletingEntryId !== null}
                         >
-                          {deletingEntryId === entry.id
+                          <Trash2 size={15}/> {deletingEntryId === entry.id
                             ? "Đang xóa..."
                             : "Xóa"}
                         </button>

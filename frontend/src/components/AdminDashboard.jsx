@@ -8,6 +8,7 @@ import AdminOverview from "./AdminOverview";
 import AdminGoals from "./AdminGoals";
 import "./NutritionGoals.css";
 import "./AdminStatistics.css";
+import "./AdminModern.css";
 
 const TABS = [
   { id: "overview", label: "Tổng quan", Icon: LayoutDashboard },
@@ -20,9 +21,9 @@ export default function AdminDashboard() {
 
   return (
     <section className="as-shell">
-      <div className="ng-hero">
+      <div className="ng-hero am-hero">
         <div>
-          <span className="ng-eyebrow">ADMIN CONTROL CENTER</span>
+          <span className="ng-eyebrow">TRUNG TÂM QUẢN TRỊ</span>
           <h1>Quản trị hệ thống</h1>
           <p>Quản lý người dùng và theo dõi hoạt động FoodCalorieAI.</p>
         </div>
