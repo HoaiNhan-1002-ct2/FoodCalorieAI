@@ -1,4 +1,3 @@
-
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -6,7 +5,6 @@ from pathlib import Path
 import jwt
 from dotenv import load_dotenv
 from pwdlib import PasswordHash
-
 
 # Đọc file .env từ thư mục gốc dự án
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -25,14 +23,9 @@ if not JWT_SECRET_KEY or len(JWT_SECRET_KEY) < 32:
 
 password_hasher = PasswordHash.recommended()
 
-
-# ==========================================
-# MÃ HÓA MẬT KHẨU
-# ==========================================
-
+# Mã hóa mật khẩu
 def hash_password(password: str) -> str:
     return password_hasher.hash(password)
-
 
 def verify_password(
     plain_password: str,
@@ -43,11 +36,7 @@ def verify_password(
         hashed_password
     )
 
-
-# ==========================================
-# TẠO JWT ACCESS TOKEN
-# ==========================================
-
+# Tạo JWT Access token
 def create_access_token(user_id: int) -> str:
     now = datetime.now(timezone.utc)
 
@@ -68,11 +57,7 @@ def create_access_token(user_id: int) -> str:
         algorithm=JWT_ALGORITHM
     )
 
-
-# ==========================================
-# GIẢI MÃ VÀ XÁC MINH JWT
-# ==========================================
-
+# Giải mã và xác minh JWT
 def decode_access_token(token: str) -> dict:
     payload = jwt.decode(
         token,

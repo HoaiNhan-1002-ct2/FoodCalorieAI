@@ -1,4 +1,4 @@
-/* FOODCALORIEAI - MODERN DESIGN SYSTEM */
+/* FoodCalorieAI - Modern Design System */
 
 :root {
   --fc-primary: #16a34a;
@@ -32,8 +32,7 @@ body {
   width: min(1280px, calc(100% - 48px));
 }
 
-/* HEADER */
-
+/* Header */
 .header {
   position: sticky;
   top: 0;
@@ -95,8 +94,7 @@ body {
   font-weight: 700;
 }
 
-/* SIDEBAR */
-
+/* Sidebar */
 .app-sidebar {
   background: #ffffff;
   border-right: 1px solid var(--fc-border);
@@ -148,8 +146,7 @@ body {
   box-shadow: 0 5px 15px rgba(22, 101, 52, .15);
 }
 
-/* COMMON CARDS */
-
+/* Common Cards */
 .panel,
 .history-section,
 .admin-dashboard,
@@ -168,8 +165,7 @@ button:focus-visible {
   outline-offset: 3px;
 }
 
-/* FOOTER */
-
+/* Footer */
 .footer {
   margin-top: 48px;
   padding: 28px 16px;
@@ -184,8 +180,7 @@ button:focus-visible {
   padding-bottom: 8px;
 }
 
-/* RESPONSIVE */
-
+/* Responsive */
 @media (max-width: 600px) {
   .container {
     width: calc(100% - 28px);
@@ -225,10 +220,8 @@ button:focus-visible {
     transform: none;
   }
 }
-/* ========================================
-   HEADER BACK BUTTON
-======================================== */
 
+/* Header Back Button */
 .header-back-button {
   display: inline-flex;
   align-items: center;

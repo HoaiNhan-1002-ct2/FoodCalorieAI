@@ -609,11 +609,7 @@ export async function searchFoodNames(query = "") {
   );
 }
 
-
-// ============================================
-// NUTRITION GOALS
-// ============================================
-
+// Nutrition Goals
 export async function getNutritionGoal() {
   return authenticatedRequest("/api/goals");
 }
@@ -641,10 +637,7 @@ export async function getNutritionGoalProgress(mealDate) {
 }
 
 
-// ============================================
-// ADMIN STATISTICS
-// ============================================
-
+// Admin Statistics
 export async function getAdminDashboard(days = 7) {
   const params = new URLSearchParams({
     days: String(days),
@@ -686,10 +679,7 @@ export async function getAdminGoalDetail(userId, mealDate) {
   );
 }
 
-// ============================================
-// PERSONAL PROFILE
-// ============================================
-
+// Personal Profile
 export async function uploadMyAvatar(file) {
   const allowedTypes = [
     "image/jpeg",

@@ -19,10 +19,7 @@ function ImageUpload({
   const [cameraOpen, setCameraOpen] = useState(false);
   const [cameraError, setCameraError] = useState("");
 
-  // ==========================================
-  // DỪNG CAMERA
-  // ==========================================
-
+  // Dừng camera
   function stopCamera() {
     if (streamRef.current) {
       streamRef.current
@@ -39,10 +36,7 @@ function ImageUpload({
     setCameraOpen(false);
   }
 
-  // ==========================================
-  // MỞ CAMERA
-  // ==========================================
-
+  // Mở camera
   async function openCamera() {
     setCameraError("");
 
@@ -73,10 +67,7 @@ function ImageUpload({
     }
   }
 
-  // ==========================================
-  // GẮN VIDEO STREAM
-  // ==========================================
-
+  // Gắn video stream
   useEffect(() => {
     if (
       cameraOpen &&
@@ -88,10 +79,7 @@ function ImageUpload({
     }
   }, [cameraOpen]);
 
-  // ==========================================
-  // DỌN CAMERA KHI COMPONENT BỊ HỦY
-  // ==========================================
-
+  // Dọn camera khi component bị hủy
   useEffect(() => {
     return () => {
       if (streamRef.current) {
@@ -102,10 +90,7 @@ function ImageUpload({
     };
   }, []);
 
-  // ==========================================
-  // CHỤP ẢNH TỪ CAMERA
-  // ==========================================
-
+  // Chụp ảnh từ camera
   function capturePhoto() {
     const video = videoRef.current;
 
@@ -157,10 +142,7 @@ function ImageUpload({
     );
   }
 
-  // ==========================================
-  // CHỌN ẢNH TỪ FILE
-  // ==========================================
-
+  // Chọn ảnh từ file
   function handleUpload(event) {
     stopCamera();
     setCameraError("");

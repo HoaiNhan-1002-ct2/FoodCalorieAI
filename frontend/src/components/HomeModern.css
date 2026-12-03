@@ -1,5 +1,3 @@
-/* FOODCALORIEAI - MODERN HOME */
-
 .modern-home {
   padding-top: 24px;
   animation: mh-enter .65s ease both;
@@ -214,7 +212,7 @@
   text-align: center;
 }
 
-/* FEATURES */
+/* Features */
 
 .mh-section {
   padding: 76px 0 25px;
@@ -320,7 +318,7 @@
   line-height: 1.8;
 }
 
-/* HOW IT WORKS */
+/* How it works */
 
 .mh-steps {
   display: grid;
@@ -351,7 +349,7 @@
   font-weight: 800;
 }
 
-/* CALL TO ACTION */
+/* Call to action */
 
 .mh-cta {
   margin-top: 45px;
@@ -378,7 +376,7 @@
   line-height: 1.8;
 }
 
-/* ANIMATIONS */
+/* Animations */
 
 @keyframes mh-enter {
   from {
@@ -412,7 +410,7 @@
   }
 }
 
-/* RESPONSIVE */
+/* Responsive */
 
 @media (max-width: 900px) {
   .mh-hero {
@@ -509,7 +507,7 @@
     transition: none;
   }
 }
-/* STEP 135.3.5 - HERO REFINEMENT */
+/* Hero refinement */
 
 .mh-hero-visual {
   margin: 0;

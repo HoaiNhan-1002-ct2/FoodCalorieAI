@@ -1,4 +1,3 @@
-
 const FOOD_NAMES_VI = {
   rice: "Cơm trắng",
   "pork cutlet on rice": "Cơm thịt heo chiên xù",

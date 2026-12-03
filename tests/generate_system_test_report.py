@@ -23,10 +23,7 @@ plt.rcParams.update({
     "axes.spines.right": False,
 })
 
-# ==========================================
 # 1. Read actual test results
-# ==========================================
-
 api_path = SOURCE / "api_results.xml"
 ai_path = SOURCE / "ai_pipeline_results.json"
 
@@ -74,14 +71,7 @@ print("API tests:", api_passed, "/", api_total)
 print("AI tests:", ai["passed"], "/", ai["total_tests"])
 print("Total:", total_passed, "/", total_tests)
 
-# ==========================================
 # 2. Confirmed historical results
-# ==========================================
-
-# Group counts from the completed API test run.
-# Manual regression result confirmed by user.
-# Frontend values from Vite and Oxlint logs.
-
 groups = [
     ("Authentication", 10, 10),
     ("Security and authorization", 22, 22),
@@ -117,10 +107,7 @@ manual = {
     "source": "User-confirmed manual regression",
 }
 
-# ==========================================
 # 3. Export CSV
-# ==========================================
-
 with (OUTPUT / "test_cases_summary.csv").open(
     "w", encoding="utf-8-sig", newline=""
 ) as f:
@@ -164,10 +151,7 @@ with (OUTPUT / "frontend_optimization.csv").open(
             name, before, after, unit, reduction
         ])
 
-# ==========================================
 # 4. Export JSON summary
-# ==========================================
-
 summary = {
     "project": "FoodCalorieAI",
     "automated_tests": {
@@ -219,10 +203,7 @@ summary = {
     encoding="utf-8"
 )
 
-# ==========================================
 # 5. Test results chart
-# ==========================================
-
 ordered = sorted(groups, key=lambda row: row[1])
 
 fig, ax = plt.subplots(figsize=(10, 6))
@@ -255,10 +236,7 @@ fig.savefig(
 )
 plt.close(fig)
 
-# ==========================================
 # 6. AI detection distribution
-# ==========================================
-
 labels = [
     "No detection",
     "Single food",
@@ -305,10 +283,7 @@ fig.savefig(
 )
 plt.close(fig)
 
-# ==========================================
 # 7. AI response time
-# ==========================================
-
 labels = [
     "Minimum", "Median", "Mean", "P95", "Maximum"
 ]
@@ -349,10 +324,7 @@ fig.savefig(
 )
 plt.close(fig)
 
-# ==========================================
 # 8. Frontend optimization chart
-# ==========================================
-
 metrics = frontend[:3]
 
 fig, ax = plt.subplots(figsize=(10, 5.5))
@@ -406,10 +378,7 @@ fig.savefig(
 )
 plt.close(fig)
 
-# ==========================================
 # 9. Generate Markdown report
-# ==========================================
-
 lines = [
     "# FoodCalorieAI - System Test Report",
     "",
@@ -491,10 +460,7 @@ lines.extend([
     encoding="utf-8"
 )
 
-# ==========================================
 # 10. Verify generated files
-# ==========================================
-
 expected = [
     "SYSTEM_TEST_REPORT.md",
     "system_test_summary.json",

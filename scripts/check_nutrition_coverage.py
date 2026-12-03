@@ -1,4 +1,3 @@
-
 from ultralytics import YOLO
 
 from backend.core.config import YOLO_MODEL_PATH

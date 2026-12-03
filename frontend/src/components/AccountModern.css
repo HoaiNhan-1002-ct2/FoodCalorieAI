@@ -1,7 +1,6 @@
-/* FOODCALORIEAI - ACCOUNT DESIGN */
+/* FoodCalorieAI - Account Design */
 
-/* AUTHENTICATION */
-
+/* Authentication */
 .auth-page.modern-auth {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -191,8 +190,7 @@
   box-shadow: 0 10px 24px #16a34a30;
 }
 
-/* PROFILE */
-
+/* Profile */
 .panel.profile-page {
   width: 100%;
   max-width: 1050px;
@@ -334,8 +332,7 @@
   background: #dcfce7;
 }
 
-/* ANIMATION */
-
+/* Animation */
 @keyframes am-enter {
   from {
     opacity: 0;
@@ -348,8 +345,7 @@
   }
 }
 
-/* RESPONSIVE */
-
+/* Responsive */
 @media (max-width: 850px) {
   .auth-page.modern-auth {
     grid-template-columns: 1fr;

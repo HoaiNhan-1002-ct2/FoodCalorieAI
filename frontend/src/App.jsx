@@ -69,9 +69,7 @@ function readNavigation() {
 }
 
 function App() {
-  // ==========================================
-  // QUẢN LÝ TRẠNG THÁI
-  // ==========================================
+  // Quản lý trạng thái
 
   const [file, setFile] = useState(null);
   const [preview, setPreview] = useState("");
@@ -148,10 +146,7 @@ function App() {
     };
   }, []);
 
-  // ==========================================
-  // TẠO URL XEM TRƯỚC ẢNH
-  // ==========================================
-
+  // Tạo URL xem trước ảnh
   useEffect(() => {
     if (!file) {
       setPreview("");
@@ -166,9 +161,7 @@ function App() {
     };
   }, [file]);
 
-  // ==========================================
-  // XỬ LÝ CHỌN ẢNH
-  // ==========================================
+  // Xử lý chọn ảnh
 
   function handleFileChange(event) {
     const selected = event.target.files?.[0];
@@ -204,21 +197,14 @@ function App() {
     setFile(selected);
   }
 
-
-  // ==========================================
-  // NHẬN ẢNH CHỤP TỪ CAMERA
-  // ==========================================
-
+  // Nhận ảnh chụp từ camera
   function handleCapture(capturedFile) {
     setFile(capturedFile);
     setResult(null);
     setError("");
   }
 
-  // ==========================================
-  // PHÂN TÍCH MÓN ĂN
-  // ==========================================
-
+  // Phân tích món ăn
   async function handleAnalyze() {
     if (!file || loading) return;
 
@@ -351,10 +337,7 @@ function App() {
     });
   }
 
-  // ==========================================
-  // GIAO DIỆN
-  // ==========================================
-
+  // Giao diện
   if (checkingAuth) {
     return (
       <div className="app">

@@ -1,7 +1,4 @@
-
-/* ============================================
-   FOODCALORIEAI - GLOBAL LAYOUT
-============================================ */
+/* FoodCalorieAI - Global Layout */
 
 * {
   box-sizing: border-box;
@@ -18,10 +15,7 @@
   margin: 0 auto;
 }
 
-/* ============================================
-   HEADER
-============================================ */
-
+/* Header */
 .header {
   background: #ffffff;
   border-bottom: 1px solid #e5e7eb;
@@ -72,10 +66,7 @@
   font-weight: 700;
 }
 
-/* ============================================
-   HERO
-============================================ */
-
+/* Hero */
 .hero {
   padding: 56px 0 42px;
   text-align: center;
@@ -114,10 +105,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   MAIN GRID
-============================================ */
-
+/* Main Grid */
 .main-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -151,10 +139,7 @@
   font-size: 13px;
 }
 
-/* ============================================
-   UPLOAD ZONE
-============================================ */
-
+/* Upload Zone */
 .upload-zone {
   position: relative;
   display: flex;
@@ -225,10 +210,7 @@
   font-size: 12px;
 }
 
-/* ============================================
-   IMAGE PREVIEW + YOLO BOUNDING BOX
-============================================ */
-
+/* Image Preview + Yolo Bounding Box */
 .image-result-wrapper {
   position: relative;
   display: block;
@@ -263,10 +245,7 @@
   overflow-wrap: anywhere;
 }
 
-/* ============================================
-   ANALYZE BUTTON
-============================================ */
-
+/* Analyze Button */
 .analyze-button {
   display: flex;
   align-items: center;
@@ -326,10 +305,7 @@
   text-align: center;
 }
 
-/* ============================================
-   EMPTY RESULT
-============================================ */
-
+/* Empty Result */
 .empty-state {
   display: flex;
   min-height: 310px;
@@ -367,10 +343,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   RESULTS
-============================================ */
-
+/* Results */
 .results-content {
   display: flex;
   flex-direction: column;
@@ -419,10 +392,7 @@
   font-weight: 750;
 }
 
-/* ============================================
-   FOOD DETECTION ITEMS
-============================================ */
-
+/* Food Detection Items */
 .food-item {
   display: flex;
   align-items: center;
@@ -465,10 +435,7 @@
   text-align: center;
 }
 
-/* ============================================
-   NUTRITION CARDS
-============================================ */
-
+/* Nutrition Cards */
 .nutrition-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -515,10 +482,7 @@
   color: #15803d;
 }
 
-/* ============================================
-   INFORMATION MESSAGES
-============================================ */
-
+/* Information Messages */
 .info-message {
   margin: 0;
   padding: 15px;
@@ -530,10 +494,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   FOOTER
-============================================ */
-
+/* Footer */
 .footer {
   padding: 45px 0 28px;
   color: #94a3b8;
@@ -542,10 +503,7 @@
   text-align: center;
 }
 
-/* ============================================
-   RESPONSIVE TABLET
-============================================ */
-
+/* Responsive Tablet */
 @media (max-width: 900px) {
   .main-grid {
     grid-template-columns: 1fr;
@@ -560,10 +518,7 @@
   }
 }
 
-/* ============================================
-   RESPONSIVE MOBILE
-============================================ */
-
+/* Responsive Mobile */
 @media (max-width: 600px) {
   .container {
     width: min(100% - 24px, 1180px);
@@ -649,10 +604,7 @@
   }
 }
 
-/* ============================================
-   THIẾT LẬP KHỐI LƯỢNG MÓN ĂN
-============================================ */
-
+/* Thiết Lập Khối Lượng Món Ăn */
 .weight-settings {
   background: #ffffff;
   border: 1px solid #e2e8e4;
@@ -749,10 +701,7 @@
   }
 }
 
-/* ============================================
-   CAMERA VÀ TẢI ẢNH
-============================================ */
-
+/* Camera Và Tải Ảnh */
 .image-source-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -839,10 +788,7 @@
 }
 
 
-/* ============================================
-   FOODCALORIEAI - AUTHENTICATION
-============================================ */
-
+/* FoodCalorieAI - Authentication */
 .auth-page {
   min-height: calc(100vh - 76px);
   display: flex;
@@ -1037,10 +983,7 @@
   }
 }
 
-/* ============================================
-   USER TOOLBAR
-============================================ */
-
+/* User Toolbar */
 .user-toolbar {
   display: flex;
   align-items: center;
@@ -1072,10 +1015,7 @@
 }
 
 
-/* ============================================
-   LỊCH SỬ PHÂN TÍCH MÓN ĂN
-============================================ */
-
+/* Lịch Sử Phân Tích Món Ăn */
 .history-section {
   margin: 28px 0 40px;
   padding: 28px;
@@ -1303,10 +1243,7 @@
   }
 }
 
-/* ============================================
-   ĐIỀU HƯỚNG ỨNG DỤNG
-============================================ */
-
+/* Điều Hướng Ứng Dụng */
 .app-navigation {
   display: flex;
   flex-wrap: wrap;
@@ -1351,10 +1288,7 @@
 }
 
 
-/* ============================================
-   ADMIN DASHBOARD
-============================================ */
-
+/* Admin Dashboard */
 .admin-dashboard {
   margin: 28px 0 40px;
   padding: 28px;
@@ -1518,7 +1452,6 @@
 }
 
 /* Trạng thái tài khoản */
-
 .admin-status {
   display: inline-block;
   padding: 6px 10px;
@@ -1539,7 +1472,6 @@
 }
 
 /* Responsive */
-
 @media (max-width: 768px) {
   .admin-dashboard {
     padding: 18px;
@@ -1562,10 +1494,7 @@
   }
 }
 
-/* ============================================
-   ADMIN - KHÓA / MỞ KHÓA TÀI KHOẢN
-============================================ */
-
+/* Admin - Khóa / Mở Khóa Tài Khoản */
 .admin-action-button {
   padding: 9px 14px;
   border: 1px solid transparent;
@@ -1605,14 +1534,12 @@
   color: #94a3b8;
 }
 
-/* FOODCALORIEAI - HOME PAGE */
-
+/* FoodCalorieAI - Home Page */
 .home-page {
   animation: homeFadeIn 0.65s ease both;
 }
 
-/* HERO BACKGROUND */
-
+/* Hero Background */
 .home-hero {
   position: relative;
   display: flex;
@@ -1839,8 +1766,7 @@
   line-height: 1.85;
 }
 
-/* BOTTOM CTA */
-
+/* Bottom Call-to-Action */
 .home-bottom-cta {
   margin: 10px 0 50px;
   padding: 55px 25px;
@@ -1868,8 +1794,7 @@
   line-height: 1.8;
 }
 
-/* ANIMATIONS */
-
+/* Animations */
 @keyframes homeFadeIn {
   from {
     opacity: 0;
@@ -1892,8 +1817,7 @@
   }
 }
 
-/* RESPONSIVE */
-
+/* Responsive */
 @media (max-width: 1000px) {
   .home-feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1934,8 +1858,7 @@
   }
 }
 
-/* ACCESSIBILITY */
-
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
   .home-page,
   .home-hero-content {
@@ -1951,12 +1874,8 @@
 }
 
 
-/* ============================================
-   FOODCALORIEAI - UI ENHANCEMENTS
-============================================ */
-
+/* FoodCalorieAI - UI Enhancements */
 /* Header */
-
 .header {
   position: relative;
   z-index: 10;
@@ -1973,7 +1892,6 @@
 }
 
 /* Navigation */
-
 .app-navigation button {
   transition:
     background-color 0.2s ease,
@@ -1991,7 +1909,6 @@
 }
 
 /* Panels */
-
 .panel,
 .weight-settings,
 .history-section,
@@ -2008,7 +1925,6 @@
 }
 
 /* Upload */
-
 .upload-zone {
   transition:
     background-color 0.25s ease,
@@ -2021,7 +1937,6 @@
 }
 
 /* Food results */
-
 .food-item {
   transition:
     transform 0.2s ease,
@@ -2036,7 +1951,6 @@
 }
 
 /* Nutrition cards */
-
 .nutrition-card {
   transition:
     transform 0.25s ease,
@@ -2049,7 +1963,6 @@
 }
 
 /* Buttons */
-
 .auth-submit,
 .analyze-button,
 .logout-button,
@@ -2084,14 +1997,12 @@
 }
 
 /* Focus accessibility */
-
 button:focus-visible {
   outline: 3px solid #86efac;
   outline-offset: 3px;
 }
 
 /* Motion accessibility */
-
 @media (prefers-reduced-motion: reduce) {
   .logo-icon,
   .app-navigation button,
@@ -2118,10 +2029,7 @@ button:focus-visible {
 }
 
 
-/* ============================================
-   CUSTOM TOAST
-============================================ */
-
+/* Custom Toast */
 .custom-toast {
   position: fixed;
   top: 24px;
@@ -2213,10 +2121,7 @@ button:focus-visible {
   }
 }
 
-/* ============================================
-   CUSTOM CONFIRM MODAL
-============================================ */
-
+/* Custom Confirm Modal */
 .custom-modal-backdrop {
   position: fixed;
   inset: 0;
@@ -2376,10 +2281,7 @@ button:focus-visible {
 }
 
 
-/* ============================================
-   CHỈNH SỬA KHỐI LƯỢNG TỪNG MÓN
-============================================ */
-
+/* Chỉnh sửa khối lượng từng món */
 .food-portion-input {
   display: flex;
   flex-direction: column;
@@ -2464,10 +2366,7 @@ button:focus-visible {
   line-height: 1.6;
 }
 
-/* ================================
-   HEADER MENU
-================================ */
-
+/* Header Menu */
 .header-brand {
   display: flex;
   align-items: center;
@@ -2491,10 +2390,7 @@ button:focus-visible {
   transform: translateY(-2px);
 }
 
-/* ================================
-   SIDEBAR
-================================ */
-
+/* Sidebar*/
 .sidebar-overlay {
   position: fixed;
   inset: 0;
@@ -2603,10 +2499,7 @@ button:focus-visible {
   background: #fee2e2;
 }
 
-/* ================================
-   PAGE NAVIGATION
-================================ */
-
+/* Page Navigation */
 .page-actions {
   display: flex;
   justify-content: flex-end;
@@ -2629,10 +2522,7 @@ button:focus-visible {
   transform: translateY(-2px);
 }
 
-/* ================================
-   PROFILE PAGE
-================================ */
-
+/* Profile Page */
 .profile-page {
   margin: 28px 0;
   padding: 32px;
@@ -2668,10 +2558,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   PROFILE PAGE
-========================================== */
-
+/* Profile Page */
 .profile-page {
   max-width: 760px;
   margin: 24px auto;
@@ -2760,10 +2647,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116 - FOOD ANALYSIS UI
-========================================== */
-
+/* Food Analysis UI*/
 .analysis-eyebrow {
   display: inline-block;
   margin-bottom: 10px;
@@ -2907,10 +2791,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.2 - NUTRITION RESULTS
-========================================== */
-
+/* Nutrition Results*/
 .nutrition-section-header {
   display: flex;
   align-items: center;
@@ -3043,10 +2924,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.3 - ANALYSIS HISTORY
-========================================== */
-
+/* Analysis History */
 .history-section {
   width: 100%;
   max-width: 1120px;
@@ -3348,10 +3226,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.3.1 - HISTORY FIXES
-========================================== */
-
+/* History Fixes */
 .history-record-group {
   display: flex;
   flex-direction: column;
@@ -3455,8 +3330,7 @@ button:focus-visible {
   border-color: #115e59;
 }
 
-/* STEP 116.3.2 - HISTORY ERROR STATE */
-
+/* History Error State */
 .history-retry-button {
   margin-top: 12px;
   padding: 11px 20px;
@@ -3480,8 +3354,7 @@ button:focus-visible {
 }
 
 
-/* STEP 116.3.2.3 - DETAIL ERROR */
-
+/* Detail Error */
 .history-detail-error {
   margin-top: 0;
   padding: 18px 22px;
@@ -3498,10 +3371,7 @@ button:focus-visible {
   line-height: 1.6;
 }
 
-/* ========================================
-   ADMIN - SEARCH & FILTER
-======================================== */
-
+/* Admin - Search & Filter */
 .admin-filters {
   display: flex;
   flex-direction: column;
@@ -3514,7 +3384,6 @@ button:focus-visible {
 }
 
 /* Các trường nhập liệu */
-
 .admin-filter-fields {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
@@ -3557,7 +3426,6 @@ button:focus-visible {
 }
 
 /* Hai nút nằm ngang bên phải */
-
 .admin-filter-actions {
   display: flex;
   justify-content: flex-end;
@@ -3600,7 +3468,6 @@ button:focus-visible {
 }
 
 /* Responsive */
-
 @media (max-width: 768px) {
   .admin-filter-fields {
     grid-template-columns: 1fr;
@@ -3622,10 +3489,8 @@ button:focus-visible {
     padding: 0 10px;
   }
 }
-/* ========================================
-   ADMIN - STATISTICS CARDS
-======================================== */
 
+/* Admin - Statistics Cards */
 .admin-stats .admin-stat-card {
   border-radius: 14px;
   padding: 20px;
@@ -3668,10 +3533,8 @@ button:focus-visible {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
 }
-/* ========================================
-   ADMIN - TABLE ACTION BUTTONS
-======================================== */
 
+/* Admin - Table Action Buttons */
 .admin-row-actions {
   display: flex;
   align-items: center;
@@ -3688,8 +3551,7 @@ button:focus-visible {
 .admin-action-detail:hover {
   background: #dbeafe;
 }
-/* ADMIN - USER DETAIL MODAL */
-
+/* Admin - User Detail Modal */
 .admin-detail-overlay {
   position: fixed;
   inset: 0;
@@ -3861,10 +3723,8 @@ button:focus-visible {
     grid-template-columns: 1fr;
   }
 }
-/* ========================================
-   ADMIN - PAGINATION
-======================================== */
 
+/* Admin - Pagination */
 .admin-pagination {
   display: flex;
   justify-content: flex-end;
@@ -3926,8 +3786,8 @@ button:focus-visible {
     justify-content: center;
   }
 }
-/* Admin - Loading state */
 
+/* Admin - Loading state */
 .admin-loading-state {
   display: flex;
   flex-direction: column;
@@ -3967,7 +3827,6 @@ button:focus-visible {
 }
 
 /* Admin - Error state */
-
 .admin-error-state {
   display: flex;
   flex-direction: column;
@@ -4007,8 +3866,8 @@ button:focus-visible {
 .admin-error-state button:hover {
   background: #166534;
 }
-/* Admin - Detail modal loading */
 
+/* Admin - Detail modal loading */
 .admin-detail-loading {
   display: flex;
   flex-direction: column;
@@ -4026,7 +3885,6 @@ button:focus-visible {
 }
 
 /* Admin - Detail modal error */
-
 .admin-detail-error {
   display: flex;
   flex-direction: column;
@@ -4068,8 +3926,7 @@ button:focus-visible {
 }
 
 
-/* STICKY HEADER */
-
+/* Sticky Header */
 .header {
   position: sticky;
   top: 0;

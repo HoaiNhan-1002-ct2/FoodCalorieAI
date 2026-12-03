@@ -1,30 +1,16 @@
 from dotenv import load_dotenv
 import os
-
 from pathlib import Path
 
-
-# ============================================
-# ĐƯỜNG DẪN GỐC DỰ ÁN
-# ============================================
-
+# Đường dẫn gốc dự án
 BASE_DIR = Path(__file__).resolve().parents[2]
-
 load_dotenv(BASE_DIR / ".env")
 
-
-# ============================================
-# THƯ MỤC DỮ LIỆU VÀ MÔ HÌNH
-# ============================================
-
+# Thư mục dữ liệu và mô hình
 MODELS_DIR = BASE_DIR / "models"
 DATA_DIR = BASE_DIR / "data"
 
-
-# ============================================
-# ĐƯỜNG DẪN CÁC MÔ HÌNH AI
-# ============================================
-
+# Đường dẫn các mô hình AI
 YOLO_MODEL_PATH = (
     MODELS_DIR / "foodcalorie_yolo26n_50classes_best.pt"
 )
@@ -38,19 +24,12 @@ RESNET18_WEIGHT_MODEL_PATH = (
 )
 
 
-# ============================================
-# DỮ LIỆU DINH DƯỠNG
-# ============================================
-
+# Dữ liệu dinh dưỡng
 NUTRITION_CSV_PATH = (
     DATA_DIR / "nutrition.csv"
 )
 
-
-# ============================================
-# CẤU HÌNH API
-# ============================================
-
+# Cấu hình API
 ALLOWED_ORIGINS = [
     origin.strip().rstrip("/")
     for origin in os.getenv(

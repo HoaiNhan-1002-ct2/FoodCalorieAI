@@ -1,15 +1,9 @@
-
-/* ==========================================
-   FOODCALORIEAI - NUTRITION DIARY
-   STEP 119.6.5
-========================================== */
-
 .nutrition-diary-page {
   margin: 28px 0 40px;
   animation: diaryFadeIn 0.35s ease;
 }
 
-/* HEADER */
+/* Header */
 
 .nutrition-diary-header {
   display: flex;
@@ -64,7 +58,7 @@
   box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
 }
 
-/* NUTRITION SUMMARY */
+/* Nutrition Summary */
 
 .nutrition-diary-summary {
   display: grid;
@@ -121,7 +115,7 @@
   font-weight: 500;
 }
 
-/* MEAL OVERVIEW */
+/* Meal Overview */
 
 .nutrition-diary-meal-overview {
   display: grid;
@@ -158,7 +152,7 @@
   font-size: 12px;
 }
 
-/* LIST HEADER */
+/* List header */
 
 .nutrition-diary-list-header {
   display: flex;
@@ -185,7 +179,7 @@
   font-weight: 700;
 }
 
-/* MEAL ENTRIES */
+/* Meal Entries */
 
 .nutrition-diary-list {
   display: flex;
@@ -236,7 +230,7 @@
   font-weight: 800;
 }
 
-/* FOOD ROWS */
+/* Food Rows */
 
 .diary-entry-foods {
   display: flex;
@@ -272,7 +266,7 @@
   text-align: right;
 }
 
-/* ENTRY FOOTER */
+/* Entry Footer */
 
 .diary-entry-footer {
   display: flex;
@@ -288,7 +282,7 @@
   line-height: 1.7;
 }
 
-/* LOADING, ERROR, EMPTY */
+/* Loading, Error, Empty */
 
 .nutrition-diary-state,
 .nutrition-diary-empty {
@@ -319,7 +313,7 @@
   color: #b91c1c;
 }
 
-/* ANIMATION */
+/* Animation */
 
 @keyframes diaryFadeIn {
   from {
@@ -333,7 +327,7 @@
   }
 }
 
-/* RESPONSIVE TABLET */
+/* Responsive tablet */
 
 @media (max-width: 900px) {
   .nutrition-diary-summary,
@@ -342,7 +336,7 @@
   }
 }
 
-/* RESPONSIVE MOBILE */
+/* Responsive mobile */
 
 @media (max-width: 600px) {
   .nutrition-diary-page {
@@ -422,10 +416,7 @@
   }
 }
 
-/* ==========================================
-   119.6.5.2 - PHÂN BIỆT MÀU CÁC THẺ
-========================================== */
-
+/* Phân biệt màu các thẻ */
 /* 4 thẻ dinh dưỡng */
 
 .nutrition-diary-page .diary-summary-card {
@@ -525,9 +516,7 @@
   color: #15803d;
 }
 
-/* ==========================================
-   119.6.6 - ADD MEAL FORM
-========================================== */
+/* Add Meal Form */
 
 .diary-list-actions {
   display: flex;
@@ -649,9 +638,7 @@
     padding: 20px;
   }
 }
-/* ==========================================
-   119.6.6.2 - MEAL FORM FIELDS
-========================================== */
+/* Meal Form Fields */
 
 .diary-form-fields {
   display: flex;
@@ -779,7 +766,7 @@
   }
 }
 
-/* 119.6.6.2.1 - DATE PICKER */
+/* Date Picker */
 
 .diary-form-field input[type="date"] {
   min-height: 46px;
@@ -798,7 +785,7 @@
 .diary-form-field input[type="date"]:hover {
   border-color: #86efac;
 }
-/* 119.6.6.3 - SAVE MEAL */
+/* Save Meal */
 
 .diary-form-error {
   margin-top: 18px;
@@ -822,9 +809,7 @@
   cursor: not-allowed;
 }
 
-/* ==========================================
-   119.6.6.4 - EDIT MEAL BUTTON
-========================================== */
+/* Edit Meal Button */
 
 .diary-entry-heading-actions {
   display: flex;
@@ -941,9 +926,7 @@
   padding: 12px 14px;
 }
 
-/* ==========================================
-   119.7.2 - MODERN MEAL FORM
-========================================== */
+/* Modern Meal Form */
 
 .diary-form-backdrop {
   padding: 24px;
@@ -1034,9 +1017,7 @@
   }
 }
 
-/* ==========================================
-   119.7.3.2 - MEAL FORM INFORMATION
-========================================== */
+/* Meal Form Information */
 
 .diary-form-heading {
   display: flex;
@@ -1171,9 +1152,7 @@
   }
 }
 
-/* ==========================================
-   119.7.3.3 - MODERN FOOD CARDS
-========================================== */
+/* Modern Food Cards */
 
 .diary-form-food-section {
   padding-top: 20px;
@@ -1333,7 +1312,7 @@
   }
 }
 
-/* 119.7.3.3.3 - FOOD CARD HEADER */
+/* Food Card Header */
 
 .diary-food-card-header {
   grid-column: 1 / -1;
@@ -1362,9 +1341,7 @@
   font-size: 18px;
 }
 
-/* ==========================================
-   119.7.3.3.4 - FOOD CARD LAYOUT
-========================================== */
+/* Food Card Layout */
 
 .diary-form-food-row {
   grid-template-columns: minmax(0, 1fr) 160px;
@@ -1396,9 +1373,7 @@
   }
 }
 
-/* ==========================================
-   119.7.3.3.4.1 - FIX FOOD CARD GRID
-========================================== */
+/* Fix Food Card Grid */
 
 .diary-form-food-row {
   display: grid;

@@ -1,8 +1,5 @@
 
-/* ============================================
-   FOODCALORIEAI - GLOBAL LAYOUT
-============================================ */
-
+/* Global Layout */
 * {
   box-sizing: border-box;
 }
@@ -18,10 +15,7 @@
   margin: 0 auto;
 }
 
-/* ============================================
-   HEADER
-============================================ */
-
+/* Header */
 .header {
   background: #ffffff;
   border-bottom: 1px solid #e5e7eb;
@@ -72,10 +66,7 @@
   font-weight: 700;
 }
 
-/* ============================================
-   HERO
-============================================ */
-
+/* Hero */
 .hero {
   padding: 56px 0 42px;
   text-align: center;
@@ -114,10 +105,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   MAIN GRID
-============================================ */
-
+/* Main grid */
 .main-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -151,10 +139,7 @@
   font-size: 13px;
 }
 
-/* ============================================
-   UPLOAD ZONE
-============================================ */
-
+/* Upload Zone */
 .upload-zone {
   position: relative;
   display: flex;
@@ -225,10 +210,7 @@
   font-size: 12px;
 }
 
-/* ============================================
-   IMAGE PREVIEW + YOLO BOUNDING BOX
-============================================ */
-
+/* Image Preview + Yolo Bounding Box*/
 .image-result-wrapper {
   position: relative;
   display: block;
@@ -263,10 +245,7 @@
   overflow-wrap: anywhere;
 }
 
-/* ============================================
-   ANALYZE BUTTON
-============================================ */
-
+/* Analyze Button */
 .analyze-button {
   display: flex;
   align-items: center;
@@ -326,10 +305,7 @@
   text-align: center;
 }
 
-/* ============================================
-   EMPTY RESULT
-============================================ */
-
+/* Empty Result */
 .empty-state {
   display: flex;
   min-height: 310px;
@@ -367,10 +343,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   RESULTS
-============================================ */
-
+/* Results */
 .results-content {
   display: flex;
   flex-direction: column;
@@ -419,10 +392,7 @@
   font-weight: 750;
 }
 
-/* ============================================
-   FOOD DETECTION ITEMS
-============================================ */
-
+/* Food Detection Items */
 .food-item {
   display: flex;
   align-items: center;
@@ -465,10 +435,7 @@
   text-align: center;
 }
 
-/* ============================================
-   NUTRITION CARDS
-============================================ */
-
+/* Nutrition Cards */
 .nutrition-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -515,10 +482,7 @@
   color: #15803d;
 }
 
-/* ============================================
-   INFORMATION MESSAGES
-============================================ */
-
+/* Information Messages */
 .info-message {
   margin: 0;
   padding: 15px;
@@ -530,10 +494,7 @@
   line-height: 1.8;
 }
 
-/* ============================================
-   FOOTER
-============================================ */
-
+/* Footer */
 .footer {
   padding: 45px 0 28px;
   color: #94a3b8;
@@ -542,10 +503,7 @@
   text-align: center;
 }
 
-/* ============================================
-   RESPONSIVE TABLET
-============================================ */
-
+/* Responsive Tablet */
 @media (max-width: 900px) {
   .main-grid {
     grid-template-columns: 1fr;
@@ -560,10 +518,7 @@
   }
 }
 
-/* ============================================
-   RESPONSIVE MOBILE
-============================================ */
-
+/* Responsive Mobile */
 @media (max-width: 600px) {
   .container {
     width: min(100% - 24px, 1180px);
@@ -649,10 +604,7 @@
   }
 }
 
-/* ============================================
-   THIẾT LẬP KHỐI LƯỢNG MÓN ĂN
-============================================ */
-
+/* Thiết Lập Khối Lượng Món Ăn */
 .weight-settings {
   background: #ffffff;
   border: 1px solid #e2e8e4;
@@ -749,10 +701,7 @@
   }
 }
 
-/* ============================================
-   CAMERA VÀ TẢI ẢNH
-============================================ */
-
+/* Camera và Tải Ảnh */
 .image-source-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -839,10 +788,7 @@
 }
 
 
-/* ============================================
-   FOODCALORIEAI - AUTHENTICATION
-============================================ */
-
+/* FoodCalorieAI - Authentication */
 .auth-page {
   min-height: calc(100vh - 76px);
   display: flex;
@@ -1037,10 +983,7 @@
   }
 }
 
-/* ============================================
-   USER TOOLBAR
-============================================ */
-
+/* User Toolbar */
 .user-toolbar {
   display: flex;
   align-items: center;
@@ -1072,10 +1015,7 @@
 }
 
 
-/* ============================================
-   LỊCH SỬ PHÂN TÍCH MÓN ĂN
-============================================ */
-
+/* Lịch sử phân tích món ăn */
 .history-section {
   margin: 28px 0 40px;
   padding: 28px;
@@ -1302,10 +1242,7 @@
   }
 }
 
-/* ============================================
-   ĐIỀU HƯỚNG ỨNG DỤNG
-============================================ */
-
+/* Điều hướng Ứng dụng */
 .app-navigation {
   display: flex;
   flex-wrap: wrap;
@@ -1350,10 +1287,7 @@
 }
 
 
-/* ============================================
-   ADMIN DASHBOARD
-============================================ */
-
+/* Admin Dashboard */
 .admin-dashboard {
   margin: 28px 0 40px;
   padding: 28px;
@@ -1406,7 +1340,6 @@
 }
 
 /* Thống kê tài khoản */
-
 .admin-stats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1437,7 +1370,6 @@
 }
 
 /* Danh sách người dùng */
-
 .admin-users-heading {
   display: flex;
   justify-content: space-between;
@@ -1496,7 +1428,6 @@
 }
 
 /* Vai trò */
-
 .admin-role {
   display: inline-block;
   padding: 6px 10px;
@@ -1517,7 +1448,6 @@
 }
 
 /* Trạng thái tài khoản */
-
 .admin-status {
   display: inline-block;
   padding: 6px 10px;
@@ -1538,7 +1468,6 @@
 }
 
 /* Responsive */
-
 @media (max-width: 768px) {
   .admin-dashboard {
     padding: 18px;
@@ -1561,10 +1490,7 @@
   }
 }
 
-/* ============================================
-   ADMIN - KHÓA / MỞ KHÓA TÀI KHOẢN
-============================================ */
-
+/* Admin - Khóa / Mở khóa tài khoản */
 .admin-action-button {
   padding: 9px 14px;
   border: 1px solid transparent;
@@ -1616,16 +1542,12 @@
 }
 
 
-/* ============================================
-   FOODCALORIEAI - HOME PAGE
-============================================ */
-
+/* FoodCalorieAI - Home Page */
 .home-page {
   animation: homeFadeIn 0.65s ease both;
 }
 
-/* HERO BACKGROUND */
-
+/* Hero Background */
 .home-hero {
   position: relative;
   display: flex;
@@ -1705,8 +1627,7 @@
   line-height: 1.9;
 }
 
-/* START BUTTON */
-
+/* Start Button */
 .home-start-button {
   display: inline-flex;
   align-items: center;
@@ -1762,8 +1683,7 @@
   transform: translateX(5px);
 }
 
-/* FEATURES */
-
+/* Features */
 .home-features {
   padding: 85px 0 70px;
 }
@@ -1852,8 +1772,7 @@
   line-height: 1.85;
 }
 
-/* BOTTOM CTA */
-
+/* Bottom Call-to-Action */
 .home-bottom-cta {
   margin: 10px 0 50px;
   padding: 55px 25px;
@@ -1881,8 +1800,7 @@
   line-height: 1.8;
 }
 
-/* ANIMATIONS */
-
+/* Animations */
 @keyframes homeFadeIn {
   from {
     opacity: 0;
@@ -1905,8 +1823,7 @@
   }
 }
 
-/* RESPONSIVE */
-
+/* Responsive */
 @media (max-width: 1000px) {
   .home-feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1947,8 +1864,7 @@
   }
 }
 
-/* ACCESSIBILITY */
-
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
   .home-page,
   .home-hero-content {
@@ -1964,12 +1880,8 @@
 }
 
 
-/* ============================================
-   FOODCALORIEAI - UI ENHANCEMENTS
-============================================ */
-
+/* FoodCalorieAI - UI Enhancements */
 /* Header */
-
 .header {
   position: relative;
   z-index: 10;
@@ -1986,7 +1898,6 @@
 }
 
 /* Navigation */
-
 .app-navigation button {
   transition:
     background-color 0.2s ease,
@@ -2004,7 +1915,6 @@
 }
 
 /* Panels */
-
 .panel,
 .weight-settings,
 .history-section,
@@ -2021,7 +1931,6 @@
 }
 
 /* Upload */
-
 .upload-zone {
   transition:
     background-color 0.25s ease,
@@ -2034,7 +1943,6 @@
 }
 
 /* Food results */
-
 .food-item {
   transition:
     transform 0.2s ease,
@@ -2049,7 +1957,6 @@
 }
 
 /* Nutrition cards */
-
 .nutrition-card {
   transition:
     transform 0.25s ease,
@@ -2062,7 +1969,6 @@
 }
 
 /* Buttons */
-
 .auth-submit,
 .analyze-button,
 .logout-button,
@@ -2097,14 +2003,12 @@
 }
 
 /* Focus accessibility */
-
 button:focus-visible {
   outline: 3px solid #86efac;
   outline-offset: 3px;
 }
 
 /* Motion accessibility */
-
 @media (prefers-reduced-motion: reduce) {
   .logo-icon,
   .app-navigation button,
@@ -2131,10 +2035,7 @@ button:focus-visible {
 }
 
 
-/* ============================================
-   CUSTOM TOAST
-============================================ */
-
+/* Custom Toast */
 .custom-toast {
   position: fixed;
   top: 24px;
@@ -2226,10 +2127,7 @@ button:focus-visible {
   }
 }
 
-/* ============================================
-   CUSTOM CONFIRM MODAL
-============================================ */
-
+/* Custom Confirm Modal */
 .custom-modal-backdrop {
   position: fixed;
   inset: 0;
@@ -2389,10 +2287,7 @@ button:focus-visible {
 }
 
 
-/* ============================================
-   CHỈNH SỬA KHỐI LƯỢNG TỪNG MÓN
-============================================ */
-
+/* Chỉnh sửa khối lượng từng món */
 .food-portion-input {
   display: flex;
   flex-direction: column;
@@ -2477,10 +2372,7 @@ button:focus-visible {
   line-height: 1.6;
 }
 
-/* ================================
-   HEADER MENU
-================================ */
-
+/* Header Menu */
 .header-brand {
   display: flex;
   align-items: center;
@@ -2504,10 +2396,7 @@ button:focus-visible {
   transform: translateY(-2px);
 }
 
-/* ================================
-   SIDEBAR
-================================ */
-
+/* Sidebar */
 .sidebar-overlay {
   position: fixed;
   inset: 0;
@@ -2616,10 +2505,7 @@ button:focus-visible {
   background: #fee2e2;
 }
 
-/* ================================
-   PAGE NAVIGATION
-================================ */
-
+/* Page Navigation */
 .page-actions {
   display: flex;
   justify-content: flex-end;
@@ -2642,10 +2528,7 @@ button:focus-visible {
   transform: translateY(-2px);
 }
 
-/* ================================
-   PROFILE PAGE
-================================ */
-
+/* Profile Page */
 .profile-page {
   margin: 28px 0;
   padding: 32px;
@@ -2681,10 +2564,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   PROFILE PAGE
-========================================== */
-
+/* Profile Page */
 .profile-page {
   max-width: 760px;
   margin: 24px auto;
@@ -2773,10 +2653,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116 - FOOD ANALYSIS UI
-========================================== */
-
+/* Food Analysis UI */
 .analysis-eyebrow {
   display: inline-block;
   margin-bottom: 10px;
@@ -2920,10 +2797,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.2 - NUTRITION RESULTS
-========================================== */
-
+/* Nutrition Results */
 .nutrition-section-header {
   display: flex;
   align-items: center;
@@ -3056,10 +2930,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.3 - ANALYSIS HISTORY
-========================================== */
-
+/* Analysis History */
 .history-section {
   width: 100%;
   max-width: 1120px;
@@ -3408,10 +3279,7 @@ button:focus-visible {
 }
 
 
-/* ==========================================
-   STEP 116.3.1 - HISTORY FIXES
-========================================== */
-
+/* History Fixes */
 .history-record-group {
   display: flex;
   flex-direction: column;
@@ -3475,10 +3343,7 @@ button:focus-visible {
   }
 }
 
-/* ==========================================
-   MÀU NỀN CHI TIẾT LỊCH SỬ PHÂN TÍCH
-   ========================================== */
-
+/* Màu nến chi tiết lịch sử phân tích*/
 .history-inline-detail {
   background: #f3faf7;
   border-top: 1px solid #dcefe7;

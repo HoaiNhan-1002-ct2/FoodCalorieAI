@@ -1,4 +1,3 @@
-
 export function formatNumber(value, digits = 2) {
   if (value == null) return "—";
 

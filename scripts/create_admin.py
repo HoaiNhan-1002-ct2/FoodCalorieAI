@@ -1,4 +1,3 @@
-
 import getpass
 
 from pydantic import EmailStr, TypeAdapter, ValidationError

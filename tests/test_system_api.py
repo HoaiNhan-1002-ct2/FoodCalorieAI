@@ -206,10 +206,7 @@ def analysis(account):
         return item.id, item.foods[0].id
 
 
-# ==========================================
-# AUTHENTICATION
-# ==========================================
-
+# Authentication
 def test_auth_register(client):
     user = register(client)
     assert user["role"] == "user"
@@ -306,11 +303,7 @@ def test_auth_cannot_register_as_admin(client):
     else:
         assert response.status_code == 422
 
-
-# ==========================================
-# TOKEN AND AUTHORIZATION
-# ==========================================
-
+# Token And Authorization
 @pytest.mark.parametrize("path", [
     "/api/auth/me",
     "/api/auth/me/avatar",
@@ -403,11 +396,7 @@ def test_security_user_cannot_lock_account(
         403,
     )
 
-
-# ==========================================
-# PROFILE
-# ==========================================
-
+# Profile
 def test_profile_get_me(client, account):
     user, headers = account
 
@@ -558,10 +547,7 @@ def test_profile_statistics(client, account):
     assert isinstance(result, dict)
 
 
-# ==========================================
-# DIARY
-# ==========================================
-
+# Diary
 def test_diary_create(client, diary):
     assert diary["total_foods"] == 2
     assert diary["total_calories"] > 0
@@ -683,10 +669,7 @@ def test_diary_data_isolation(client, diary):
     )
 
 
-# ==========================================
-# NUTRITION GOALS
-# ==========================================
-
+# Nutrition Goals
 def test_goals_get_default(client, account):
     _, headers = account
 
@@ -772,10 +755,7 @@ def test_goals_progress(client, account, diary):
     assert result["has_diary_data"] is True
 
 
-# ==========================================
-# HISTORY
-# ==========================================
-
+# History
 def test_history_list(client, account, analysis):
     _, headers = account
     analysis_id, _ = analysis
@@ -885,10 +865,7 @@ def test_history_delete(client, account, analysis):
         assert count == 0
 
 
-# ==========================================
-# ADMIN
-# ==========================================
-
+# Admin
 def test_admin_list_users(client, admin):
     _, headers = admin
 
@@ -1033,11 +1010,7 @@ def test_admin_goals(client, admin, account):
         200,
     )
 
-
-# ==========================================
-# NUTRITION AND SYSTEM
-# ==========================================
-
+# Nutrition And System
 def test_nutrition_calculate(client):
     result = assert_status(
         client.post(

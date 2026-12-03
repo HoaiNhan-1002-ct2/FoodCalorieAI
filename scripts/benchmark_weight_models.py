@@ -36,11 +36,7 @@ print("Device:", DEVICE)
 print("PyTorch:", torch.__version__)
 print("CPU threads:", torch.get_num_threads())
 
-
-# ==========================================
-# 1. IMAGE PREPROCESSING
-# ==========================================
-
+# 1. Image Preprocessing
 transform = transforms.Compose([
     transforms.Resize((224, 224)),
     transforms.ToTensor(),
@@ -50,11 +46,7 @@ transform = transforms.Compose([
     )
 ])
 
-
-# ==========================================
-# 2. LOAD TEST IMAGES
-# ==========================================
-
+# 2. Load Test Images
 extensions = {".jpg", ".jpeg", ".png", ".webp"}
 
 image_dirs = [
@@ -109,11 +101,7 @@ for path in image_paths:
 
 print("\nTest images:", len(samples))
 
-
-# ==========================================
-# 3. BUILD MODEL ARCHITECTURE
-# ==========================================
-
+# 3. Build Model Architecture
 def build_model(model_name):
 
     if model_name == "EfficientNet-B0":
@@ -149,11 +137,7 @@ def build_model(model_name):
 
     return model
 
-
-# ==========================================
-# 4. BENCHMARK FUNCTION
-# ==========================================
-
+# 4. Benchmark Function
 @torch.inference_mode()
 def benchmark(model_name, checkpoint_path):
 
@@ -281,11 +265,7 @@ def benchmark(model_name, checkpoint_path):
 
     return result, predictions
 
-
-# ==========================================
-# 5. RUN BOTH MODELS
-# ==========================================
-
+# 5. Run Both Models
 models = [
     (
         "EfficientNet-B0",
@@ -310,11 +290,7 @@ for model_name, checkpoint_path in models:
     results.append(result)
     all_predictions.extend(predictions)
 
-
-# ==========================================
-# 6. EXPORT RESULTS
-# ==========================================
-
+# 6. Export Results
 json_path = OUTPUT_DIR / "benchmark_results.json"
 
 with json_path.open("w", encoding="utf-8") as f:
@@ -352,11 +328,7 @@ with prediction_path.open(
     writer.writeheader()
     writer.writerows(all_predictions)
 
-
-# ==========================================
-# 7. PRINT COMPARISON
-# ==========================================
-
+# 7. Print Comparison
 print("\n" + "=" * 60)
 print("FINAL BENCHMARK COMPARISON")
 print("=" * 60)
